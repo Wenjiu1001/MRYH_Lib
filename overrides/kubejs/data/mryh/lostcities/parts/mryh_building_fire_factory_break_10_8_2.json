@@ -1,0 +1,215 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "鸡",
+        "block": "immersiveengineering:alu_post[horizontal_offset\u003dnone,post_slave\u003d0,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "挣",
+        "block": "doomsday_decoration:constanttemperatureincubator[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 20,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -49,
+          "Items": [],
+          "z": -507,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "吾",
+        "block": "immersiveengineering:connector_hv[facing\u003ddown,waterlogged\u003dfalse]",
+        "tag": {
+          "toMachine": {
+            "energy": 0
+          },
+          "toNet": {
+            "energy": 0
+          },
+          "x": 7,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -45,
+          "z": -523,
+          "id": "immersiveengineering:hv_conn"
+        }
+      },
+      {
+        "char": "侠",
+        "block": "immersiveengineering:alu_post[horizontal_offset\u003dnone,post_slave\u003d1,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "累",
+        "block": "immersiveengineering:alu_post[horizontal_offset\u003dnone,post_slave\u003d2,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "扇",
+        "block": "immersiveengineering:alu_post[horizontal_offset\u003dwest,post_slave\u003d3,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "互",
+        "block": "immersiveengineering:alu_post[horizontal_offset\u003dnone,post_slave\u003d3,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "琼",
+        "block": "immersiveengineering:alu_post[horizontal_offset\u003deast,post_slave\u003d3,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "雅",
+        "block": "minecraft:chain[axis\u003dz,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "逾",
+        "block": "immersiveengineering:connector_mv[facing\u003ddown,waterlogged\u003dfalse]",
+        "tag": {
+          "toMachine": {
+            "energy": 0
+          },
+          "toNet": {
+            "energy": 0
+          },
+          "x": 10,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -45,
+          "z": -527,
+          "id": "immersiveengineering:mv_conn"
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa鸡aaa挣aaa",
+      "aaaaaa吾aaa鸡aaaaa",
+      "aaaaaa吾aaaaa挣aaa",
+      "aaaaaa吾aaaaaaaaa",
+      "aaaaaaaaaa鸡a挣aaa",
+      "aaaaaaaa鸡aaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa侠aaa吾aaa",
+      "aaaaaaaaaa侠aaaaa",
+      "aaaaaaaaaaaa吾aaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaa侠a吾aaa",
+      "aaaaaaaa侠aaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa累aaaaaaa",
+      "aaaaaaaaaa累aaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaa累aaaaa",
+      "aaaaaaaa累aaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaa扇互aaaaaa扇",
+      "aaaaaaaaa扇互琼aaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaa扇互琼aaaa",
+      "aaaaaaa扇互aaaaaa扇",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaa吾鸡aaaaaa吾",
+      "aaaaaaa雅a吾逾吾aaa雅",
+      "aaaaaaa雅a雅雅雅aaa雅",
+      "aaaaaaa雅a雅雅雅aaa雅",
+      "aaaaaaa雅a吾逾吾aaa雅",
+      "aaaaaaa吾鸡aaaaaa吾",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa侠aaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa侠aaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

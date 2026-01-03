@@ -1,0 +1,93 @@
+{
+    "armorSetName": "United_States_Army",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:usa_armor_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:usa_armor_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:usa_armor_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:usa_armor_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 10,
+            "modifierUUID": "9750a398-3741-4542-800d-f8851146f85f",
+            "description": "tooltips.mryh.armor.United_States_Army.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.attack_damage",
+            "value": 0.4,
+            "modifierUUID": "11475285-e543-4ad5-bb9e-9c7a752d7fb9",
+            "description": "tooltips.mryh.armor.United_States_Army.2",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.United_States_Army.3",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": 5,
+            "modifierUUID": "7a28c3bb-00a7-4fec-b98a-58a071c587e9",
+            "description": "tooltips.mryh.armor.United_States_Army.4",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": 4,
+            "modifierUUID": "bf464b2f-7676-42b6-ba8b-d7415f658def",
+            "description": "tooltips.mryh.armor.United_States_Army.5",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:strength",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.United_States_Army.6",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.United_States_Army",
+        "tooltips.mryh.armor.United_States_Army_1",
+        "tooltips.mryh.armor.United_States_Army_2"
+    ]
+}

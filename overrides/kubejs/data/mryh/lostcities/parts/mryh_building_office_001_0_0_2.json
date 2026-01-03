@@ -1,0 +1,475 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:light_gray_terracotta"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_terracotta"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:sea_lantern"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:chiseled_quartz_block"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:gray_stained_glass"
+      },
+      {
+        "char": "Ѽ",
+        "mob": "mryh:mryh_easymobs",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "574s",
+          "x": -252,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -111,
+          "z": 563,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "g",
+        "block": "minecraft:black_carpet"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:gray_carpet"
+      },
+      {
+        "char": "Й",
+        "block": "minecraft:oak_log[axis\u003dy]"
+      },
+      {
+        "char": "哪",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dcorner_left]"
+      },
+      {
+        "char": "场",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dmiddle]"
+      },
+      {
+        "char": "目",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dright]"
+      },
+      {
+        "char": "Ж",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "较",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:oak_storage_cabinet[facing\u003deast,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "x": -241,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -111,
+          "Items": [],
+          "z": 586,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "数",
+        "block": "refurbished_furniture:white_sofa[facing\u003dwest,shape\u003dmiddle]"
+      },
+      {
+        "char": "民",
+        "block": "refurbished_furniture:white_sofa[facing\u003dwest,shape\u003ddefault]"
+      },
+      {
+        "char": "ӈ",
+        "block": "minecraft:oak_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "曾",
+        "block": "refurbished_furniture:white_sofa[facing\u003dwest,shape\u003dleft]"
+      },
+      {
+        "char": "它",
+        "block": "refurbished_furniture:birch_table[east\u003dfalse,north\u003dfalse,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "做",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:oak_storage_cabinet[facing\u003deast,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "x": -241,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -45,
+          "Items": [],
+          "z": 588,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "j",
+        "block": "minecraft:white_carpet"
+      },
+      {
+        "char": "Н",
+        "block": "minecraft:white_stained_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:white_stained_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "支",
+        "block": "minecraft:acacia_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Е",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:oak_crate[open\u003dfalse]",
+        "tag": {
+          "x": -231,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -44,
+          "Items": [],
+          "z": 567,
+          "id": "refurbished_furniture:crate"
+        }
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "统",
+        "block": "refurbished_furniture:white_toilet[facing\u003dnorth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": -245,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -99,
+          "z": 572,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "在",
+        "block": "minecraft:birch_wall_sign[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "is_waxed": "0b",
+          "x": -241,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            },
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "y": -51,
+          "z": 574,
+          "id": "minecraft:sign",
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "М",
+        "block": "minecraft:blue_carpet"
+      },
+      {
+        "char": "才",
+        "block": "minecraft:light_blue_carpet"
+      },
+      {
+        "char": "心",
+        "loot": "mryh:loot_apartment",
+        "block": "supplementaries:urn[treasure\u003dfalse,waterlogged\u003dfalse]",
+        "tag": {
+          "x": -253,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -69,
+          "Items": [],
+          "z": 578,
+          "id": "supplementaries:urn"
+        }
+      },
+      {
+        "char": "走",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:light_freezer[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "MaxProcessTime": 0,
+          "ProcessTime": 0,
+          "Enabled": "0b",
+          "NodePos": "-68994352287801L",
+          "Energy": 0,
+          "x": -251,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": 574,
+          "id": "refurbished_furniture:freezer",
+          "Powered": "0b"
+        }
+      },
+      {
+        "char": "化",
+        "block": "minecraft:birch_door[facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "快",
+        "block": "minecraft:smooth_stone_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "И",
+        "block": "minecraft:quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "К",
+        "block": "minecraft:oak_leaves[distance\u003d1,persistent\u003dtrue,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ӊ",
+        "block": "minecraft:heavy_weighted_pressure_plate[power\u003d0]"
+      },
+      {
+        "char": "四",
+        "block": "minecraft:potted_blue_orchid"
+      },
+      {
+        "char": "万",
+        "block": "minecraft:acacia_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "常",
+        "block": "minecraft:terracotta"
+      },
+      {
+        "char": "友",
+        "block": "minecraft:stone_button[face\u003dwall,facing\u003deast,powered\u003dfalse]"
+      },
+      {
+        "char": "容",
+        "block": "refurbished_furniture:light_fridge[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "x": -251,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -104,
+          "Items": [],
+          "z": 574,
+          "id": "refurbished_furniture:fridge"
+        }
+      },
+      {
+        "char": "直",
+        "block": "minecraft:birch_door[facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Л",
+        "block": "minecraft:oak_leaves[distance\u003d2,persistent\u003dtrue,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "外",
+        "block": "minecraft:polished_andesite_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "    eaaaaaaaaeee",
+      "   baaaaaaaaaaaa",
+      "  eaaaaaaaaaaaaa",
+      "  aaaaaaaaaaaaaa",
+      "  aaaanaaaaaaaaa",
+      "  aaaaaaaaanaaaa",
+      "  aaaaaaaaaaaaaa",
+      "  aaaaaaaaaaaaaa",
+      "  aaaaaaaaaaaaaa",
+      "  aaaanaaccccchh",
+      "  aaaaaaaclllchl",
+      "  eaaaaaaclnlchl",
+      "  eaaaaaacalachl",
+      "  eaaaaaaclllchh"
+    ],
+    [
+      "                ",
+      "                ",
+      "    eaaaaaaaaeee",
+      "   baaaaaaaaaaaa",
+      "  eaaaaaaaaaaaaa",
+      "  aaaaaaaaaaaaaa",
+      "  aaaanaaaaaaaaa",
+      "  aaaaaaaaanaaaa",
+      "  aaaaaaaaaaaaaa",
+      "  aaaaaaaaaaaaaa",
+      "  aaaaaaaaaaaaaa",
+      "  aaaanaaccccchh",
+      "  aaaaaaaclllchl",
+      "  eaaaaaaclnlchl",
+      "  eaaaaaacalachl",
+      "  eaaaaaaclllchh"
+    ],
+    [
+      "                ",
+      "                ",
+      "    edadadadaddd",
+      "   bѼgiibgggЙ   ",
+      "  eg哪场目ibЖggg  较",
+      "  dg数giibЖggg 民ӈ",
+      "  ag曾g它ibgggg  做",
+      "  dgggiibgggg   ",
+      "  aЙggiiijjjjНkk",
+      "  dgggiiijjjjjii",
+      "  ac支cciijjjjjii",
+      "  d  Еcffccccchh",
+      "  a  Еcffc 统Еch在",
+      "  d   cffcМ才Еch ",
+      "  d心 走cffcc化cch在",
+      "  d心 快cffcММИchh"
+    ],
+    [
+      "                ",
+      "                ",
+      "    edadadadaddd",
+      "   b    b   К   ",
+      "  e     bЖ      ",
+      "  d     b      Ӊ",
+      "  a     Ж      四",
+      "  d     b       ",
+      "  aК         Нkk",
+      "  d             ",
+      "  ac万cc         ",
+      "  d  Еc  ccccchh",
+      "  a   c  c   c常友",
+      "  d   c  c  Еch ",
+      "  d  容c  cc直cc常友",
+      "  d   c  c   chh"
+    ],
+    [
+      "                ",
+      "                ",
+      "    edadadadaddd",
+      "   b    b   Л   ",
+      "  e     b       ",
+      "  d     b       ",
+      "  a     b       ",
+      "  d     b       ",
+      "  aЛ         Нkk",
+      "  d             ",
+      "  acccc         ",
+      "  d   c  ccccchh",
+      "  a   c  c   ch ",
+      "  d   c  c   ch在",
+      "  d  外c  ccccch ",
+      "  d  外c  c   chh"
+    ],
+    [
+      "                ",
+      "                ",
+      "    edadadadaddd",
+      "   b    b       ",
+      "  e     b       ",
+      "  d     b       ",
+      "  a     b       ",
+      "  d     b       ",
+      "  a          Нkk",
+      "  d             ",
+      "  acccc         ",
+      "  d   c  ccccchh",
+      "  a   c  c   chИ",
+      "  d   c  c   chИ",
+      "  d   c  ccccchИ",
+      "  d   c  c   chh"
+    ]
+  ]
+}

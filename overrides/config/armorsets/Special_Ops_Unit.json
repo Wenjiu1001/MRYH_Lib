@@ -1,0 +1,82 @@
+{
+    "armorSetName": "Special_Ops_Unit",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:juggernaut_helmet",
+        "mixAndMatch": [
+        ]
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:juggernaut_chestplate",
+        "mixAndMatch": [
+        ]
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:juggernaut_leggings",
+        "mixAndMatch": [
+        ]
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:juggernaut_boots",
+        "mixAndMatch": [
+        ]
+    },
+    "partialBonusRequiredAmount": 3,
+    "partialSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 2.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Special_Ops_Unit.1",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "puffish_attributes:player.melee_damage",
+            "value": 0.4,
+            "modifierUUID": "da63e750-85f4-491b-97d1-6de7af8c205a",
+            "description": "tooltips.mryh.armor.Special_Ops_Unit.2",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:absorption",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Special_Ops_Unit.3",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:speed",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Special_Ops_Unit.4",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:strength",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Special_Ops_Unit.5",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Special_Ops_Unit",
+        "tooltips.mryh.armor.Special_Ops_Unit_1",
+        "tooltips.mryh.armor.Special_Ops_Unit_2"
+    ]
+}

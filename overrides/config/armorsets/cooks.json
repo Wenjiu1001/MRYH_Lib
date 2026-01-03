@@ -1,0 +1,49 @@
+{
+    "armorSetName": "cooks",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:cowboy_hat_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:civilian_body_vest_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "cold_sweat:hoglin_trousers",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:us_army_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 5,
+            "modifierUUID": "5aa5ab58-a9e4-461c-a97d-240133ee560d",
+            "description": "tooltips.mryh.armor.cooks.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:luck",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.cooks.2",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.cooks"
+    ]
+}

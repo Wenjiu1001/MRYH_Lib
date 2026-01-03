@@ -1,0 +1,331 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "行",
+        "block": "apocalypsenow:ventblock"
+      },
+      {
+        "char": "袋",
+        "block": "refurbished_furniture:white_basin[facing\u003dnorth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 523,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -9,
+          "z": -78,
+          "id": "refurbished_furniture:basin"
+        }
+      },
+      {
+        "char": "c",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "川",
+        "loot": "mryh:chest_loot_oil_rig",
+        "block": "apocalypsenow:iron_locker[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 509,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -19,
+          "Items": [],
+          "z": -50,
+          "id": "apocalypsenow:iron_locker"
+        }
+      },
+      {
+        "char": "尖",
+        "block": "minecraft:orange_bed[facing\u003deast,occupied\u003dfalse,part\u003dfoot]",
+        "tag": {
+          "x": 524,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -12,
+          "z": -106,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "阐",
+        "block": "minecraft:orange_bed[facing\u003deast,occupied\u003dfalse,part\u003dhead]",
+        "tag": {
+          "x": 525,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -9,
+          "z": -102,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "惯",
+        "block": "doomsday_decoration:whitecurtains[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "召",
+        "block": "doomsday_decoration:ladder_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "股",
+        "block": "doomsday_decoration:whitecurtains[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "猜",
+        "block": "doomsday_decoration:whitecurtains[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "啡",
+        "block": "refurbished_furniture:white_toilet[facing\u003dsouth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 520,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -19,
+          "z": -92,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "捉",
+        "block": "refurbished_furniture:white_kitchen_drawer[facing\u003dsouth,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 508,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -19,
+          "Items": [],
+          "z": -57,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "面",
+        "block": "minecraft:orange_bed[facing\u003dwest,occupied\u003dfalse,part\u003dhead]",
+        "tag": {
+          "x": 509,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -17,
+          "z": -42,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "陪",
+        "block": "minecraft:orange_bed[facing\u003dwest,occupied\u003dfalse,part\u003dfoot]",
+        "tag": {
+          "x": 517,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -19,
+          "z": -55,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "拒",
+        "block": "doomsday_decoration:ladder_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "港",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "undead_revamp2:thesmoker"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "148s",
+          "x": 581,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -19,
+          "z": -95,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaaabaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaaabaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa  aaaaaa",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaaabaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaddddddd",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaa dbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaa行行行行行行行行",
+      "aaaaaaaa行ddddddd",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa行dbbbbbb",
+      "aaaaaaaa dbbbbbb",
+      "aaaaaaaaadbbbbbb",
+      "aaaaaaaaadbbbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaddddddd",
+      "aaaaaaaaad袋c川川尖阐",
+      "aaaaaaaaadaa惯a召股",
+      "aaaaaaaaadaca猜猜a",
+      "aaaaaaaaad啡c捉面陪拒",
+      "aaaaaaaaadcccccc",
+      "aaaaaaaaad袋c川川尖阐",
+      "aaaaaaaaadaa惯a召股",
+      "aaaaaaaaad港ca猜猜a",
+      "aaaaaaaa行d啡c捉面陪拒",
+      "aaaaaaaa dcccccc",
+      "aaaaaaaaad袋c川川尖阐",
+      "aaaaaaaaadaa惯a召股"
+    ]
+  ]
+}

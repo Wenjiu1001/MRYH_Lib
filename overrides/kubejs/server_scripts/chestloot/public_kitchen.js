@@ -1,0 +1,186 @@
+// 武器装备战利品表
+ServerEvents.chestLootTables(event => {
+    event.modify('mryh:public_kitchen', loot => {
+        loot.addPool(pool => {
+            // 压缩饼干与应急口粮
+            pool.addItem('zombiekit:compressed_biscuit').weight(45);
+            pool.addItem('zombiekit:canned_luncheon_meat').weight(35);
+            pool.addItem('zombiekit:canned_yellow_peach').weight(30);
+            pool.addItem('zombiekit:canned_bread').weight(40);
+            pool.addItem('zombiekit:canned_beans').weight(38);
+            pool.addItem('zombiekit:canned_beef_hotpot').weight(25);
+            pool.addItem('zombiekit:canned_tomatoes').weight(36);
+            pool.addItem('zombiekit:canned_fish_in_black_bean_sauce').weight(28);
+            pool.addItem('zombiekit:chocolate').weight(50);
+            pool.addItem('apocalypsenow:canned_rabbit_soup').weight(32);
+            pool.addItem('apocalypsenow:canned_corn').weight(34);
+            pool.addItem('apocalypsenow:canned_tomatos').weight(36);
+            pool.addItem('apocalypsenow:canned_carrot').weight(37);
+            pool.addItem('apocalypsenow:canned_chili').weight(30);
+            pool.addItem('apocalypsenow:canned_beans').weight(38);
+            pool.addItem('apocalypsenow:canned_melon').weight(33);
+            pool.addItem('apocalypsenow:canned_strawberry').weight(31);
+            pool.addItem('apocalypsenow:canned_pork').weight(35);
+            pool.addItem('apocalypsenow:canned_soup').weight(35);
+            pool.addItem('apocalypsenow:canned_beetroot').weight(36);
+            pool.addItem('apocalypsenow:canned_food').weight(37);
+            pool.addItem('apocalypsenow:canned_fish').weight(34);
+            pool.addItem('apocalypsenow:dogs_food').weight(25);
+            pool.addItem('apocalypsenow:mre').weight(20);
+            pool.addItem('apocalypsenow:canned_water').weight(60);
+            pool.addItem('apocalypsenow:vitamins').weight(15);
+            pool.addItem('apocalypsenow:nutrition_bar').weight(42);
+            pool.addItem('zombie_extreme:canned_fruit').weight(32);
+            pool.addItem('zombie_extreme:canned_soup').weight(34);
+            pool.addItem('zombie_extreme:canned_apples').weight(33);
+            pool.addItem('zombie_extreme:canned_beans').weight(38);
+            pool.addItem('zombie_extreme:canned_food').weight(36);
+            pool.addItem('zombie_extreme:canned_stew').weight(30);
+
+            // 生肉 / 生食
+            pool.addItem('minecraft:tropical_fish').weight(25);
+            pool.addItem('minecraft:mutton').weight(40);
+            pool.addItem('minecraft:cod').weight(35);
+            pool.addItem('minecraft:chicken').weight(45);
+            pool.addItem('minecraft:rabbit').weight(30);
+            pool.addItem('minecraft:porkchop').weight(42);
+            pool.addItem('minecraft:beef').weight(44);
+            pool.addItem('minecraft:potato').weight(50);
+            pool.addItem('minecraft:carrot').weight(48);
+            pool.addItem('minecraft:beetroot').weight(46);
+            pool.addItem('minecraft:melon_slice').weight(45);
+            pool.addItem('farmersdelight:cabbage').weight(47);
+            pool.addItem('farmersdelight:onion').weight(46);
+            pool.addItem('farmersdelight:tomato').weight(47);
+            pool.addItem('farmersdelight:pumpkin_slice').weight(44);
+            pool.addItem('farmersdelight:cabbage_leaf').weight(49);
+            pool.addItem('farmersdelight:chicken_cuts').weight(43);
+            pool.addItem('farmersdelight:wheat_dough').weight(41);
+            pool.addItem('farmersdelight:raw_pasta').weight(40);
+            pool.addItem('farmersdelight:minced_beef').weight(38);
+            pool.addItem('farmersdelight:bacon').weight(37);
+            pool.addItem('farmersdelight:mutton_chops').weight(39);
+            pool.addItem('farmersdelight:salmon_slice').weight(36);
+            pool.addItem('farmersdelight:cod_slice').weight(37);
+            pool.addItem('farmersdelight:tomato_sauce').weight(35);
+            pool.addItem('apocalypsenow:tomato').weight(47);
+            pool.addItem('apocalypsenow:lettuce').weight(48);
+            pool.addItem('apocalypsenow:butter').weight(20);
+            pool.addItem('apocalypsenow:orange').weight(45);
+            pool.addItem('minecraft:apple').weight(50);
+            pool.addItem('minecraft:glow_berries').weight(40);
+            pool.addItem('minecraft:bread').weight(55);
+            pool.addItem('minecraft:cookie').weight(52);
+            pool.addItem('supplementaries:candy').weight(48);
+
+            // 即食 / 熟食
+            pool.addItem('minecraft:pumpkin_pie').weight(30);
+            pool.addItem('apocalypsenow:cooked_canned_fish').weight(32);
+            pool.addItem('apocalypsenow:cooked_canned_chilie').weight(30);
+            pool.addItem('apocalypsenow:cooked_canned_pork').weight(31);
+            pool.addItem('apocalypsenow:cooked_canned_rabbit_soup').weight(29);
+            pool.addItem('apocalypsenow:cooked_canned_food').weight(33);
+            pool.addItem('apocalypsenow:cooked_canned_beans').weight(34);
+            pool.addItem('apocalypsenow:cooked_canned_soup').weight(32);
+            pool.addItem('apocalypsenow:cooked_chicken_wing').weight(28);
+            pool.addItem('apocalypsenow:macandcheese').weight(26);
+            pool.addItem('apocalypsenow:chocolate_bar').weight(46);
+            pool.addItem('apocalypsenow:donut').weight(43);
+            pool.addItem('apocalypsenow:chips').weight(41);
+            pool.addItem('apocalypsenow:cereal').weight(40);
+            pool.addItem('apocalypsenow:chicken_wing').weight(27);
+            pool.addItem('farmersdelight:cooked_rice').weight(45);
+            pool.addItem('farmersdelight:cooked_chicken_cuts').weight(42);
+            pool.addItem('farmersdelight:cooked_cod_slice').weight(40);
+            pool.addItem('farmersdelight:cooked_salmon_slice').weight(38);
+            pool.addItem('farmersdelight:cooked_mutton_chops').weight(37);
+            pool.addItem('farmersdelight:cooked_bacon').weight(39);
+            pool.addItem('farmersdelight:fried_egg').weight(44);
+            pool.addItem('farmersdelight:beef_patty').weight(36);
+            pool.addItem('farmersdelight:beef_stew').weight(34);
+            pool.addItem('farmersdelight:chicken_soup').weight(35);
+            pool.addItem('farmersdelight:chicken_sandwich').weight(33);
+            pool.addItem('farmersdelight:cod_roll').weight(32);
+            pool.addItem('farmersdelight:salmon_roll').weight(31);
+            pool.addItem('farmersdelight:fish_stew').weight(30);
+            pool.addItem('farmersdelight:dumplings').weight(29);
+            pool.addItem('farmersdelight:noodle_soup').weight(28);
+            pool.addItem('farmersdelight:mutton_wrap').weight(27);
+            pool.addItem('farmersdelight:pasta_with_meatballs').weight(26);
+            pool.addItem('farmersdelight:pasta_with_mutton_chop').weight(25);
+            pool.addItem('farmersdelight:stuffed_potato').weight(24);
+            pool.addItem('farmersdelight:bacon_and_eggs').weight(23);
+            pool.addItem('farmersdelight:bacon_sandwich').weight(22);
+            pool.addItem('farmersdelight:egg_sandwich').weight(21);
+            pool.addItem('farmersdelight:hamburger').weight(20);
+            pool.addItem('farmersdelight:apple_pie_slice').weight(19);
+            pool.addItem('farmersdelight:chocolate_pie_slice').weight(18);
+            pool.addItem('farmersdelight:glow_berry_custard').weight(17);
+            pool.addItem('farmersdelight:cabbage_rolls').weight(16);
+            pool.addItem('farmersdelight:pumpkin_soup').weight(15);
+            pool.addItem('farmersdelight:vegetable_soup').weight(14);
+            pool.addItem('farmersdelight:nether_salad').weight(13);
+            pool.addItem('farmersdelight:mixed_salad').weight(12);
+            pool.addItem('farmersdelight:fruit_salad').weight(11);
+            pool.addItem('farmersdelight:bone_broth').weight(10);
+            pool.addItem('farmersdelight:kelp_roll').weight(9);
+            pool.addItem('farmersdelight:kelp_roll_slice').weight(8);
+            pool.addItem('farmersdelight:barbecue_stick').weight(7);
+            pool.addItem('farmersdelight:smoked_ham').weight(6);
+            pool.addItem('farmersdelight:baked_cod_stew').weight(5);
+            pool.addItem('farmersdelight:fried_rice').weight(4);
+
+            // 饮品
+            pool.addItem('apocalypsenow:large_soda').weight(42);
+            pool.addItem('apocalypsenow:beer').weight(35);
+            pool.addItem('apocalypsenow:coffee').weight(40);
+            pool.addItem('apocalypsenow:coke').weight(43);
+            pool.addItem('apocalypsenow:vodka').weight(25);
+            pool.addItem('apocalypsenow:porpsi').weight(41);
+            pool.addItem('apocalypsenow:orange_juice').weight(44);
+            pool.addItem('apocalypsenow:milk').weight(45);
+            pool.addItem('apocalypsenow:wine').weight(22);
+            pool.addItem('apocalypsenow:sugar_free_soda').weight(38);
+            pool.addItem('apocalypsenow:nonalcoholic_beer').weight(36);
+            pool.addItem('apocalypsenow:marmalade').weight(37);
+            pool.addItem('farmersdelight:hot_cocoa').weight(39);
+            pool.addItem('farmersdelight:apple_cider').weight(32);
+            pool.addItem('farmersdelight:melon_juice').weight(34);
+            pool.addItem('farmersdelight:melon_popsicle').weight(33);
+            pool.addItem('zombie_extreme:whiskey').weight(20);
+            pool.addItem('zombie_extreme:vodka').weight(24);
+            pool.addItem('zombie_extreme:soda').weight(41);
+
+            // 打开后的罐头 / 半成品
+            pool.addItem('apocalypsenow:open_canned_pork').weight(28);
+            pool.addItem('apocalypsenow:open_canned_melon').weight(29);
+            pool.addItem('apocalypsenow:open_canned_beetroot').weight(30);
+            pool.addItem('apocalypsenow:open_canned_tomatos').weight(31);
+            pool.addItem('apocalypsenow:open_canned_carrot').weight(32);
+            pool.addItem('apocalypsenow:open_canned_strawberry').weight(27);
+            pool.addItem('apocalypsenow:open_canned_beans').weight(33);
+            pool.addItem('apocalypsenow:open_canned_chili').weight(26);
+            pool.addItem('apocalypsenow:open_canned_food').weight(34);
+            pool.addItem('apocalypsenow:open_canned_rabbit_soup').weight(25);
+            pool.addItem('apocalypsenow:open_canned_corn').weight(28);
+            pool.addItem('apocalypsenow:open_canned_soup').weight(27);
+            pool.addItem('apocalypsenow:open_dogs_food').weight(15);
+            pool.addItem('farmersdelight:pie_crust').weight(37);
+            pool.addItem('farmersdelight:cake_slice').weight(35);
+            pool.addItem('farmersdelight:honey_cookie').weight(36);
+            pool.addItem('farmersdelight:sweet_berry_cookie').weight(34);
+            pool.addItem('farmersdelight:sweet_berry_cheesecake_slice').weight(30);
+
+            // 特殊
+            pool.addItem('apocalypsenow:contaminated_water').weight(20);
+            pool.addItem('mryh:deradiationsickness').weight(10);
+            pool.addItem('zombie_extreme:cat_food').weight(12);
+            pool.addItem('zombie_extreme:dog_food').weight(12);
+            pool.addItem('zombie_extreme:rotten_apple').weight(15);
+            pool.addItem('zombie_extreme:green_apple').weight(40);
+
+            pool.addEmpty(200);
+            pool.rolls = 5;
+        })
+    })
+})

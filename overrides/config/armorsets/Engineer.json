@@ -1,0 +1,91 @@
+{
+    "armorSetName": "Engineer",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:army_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:army_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:army_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:army_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 3,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": 5,
+            "modifierUUID": "fadcb81a-16c4-4185-9bc0-f99817bebe31",
+            "description": "tooltips.mryh.armor.Engineer.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.movement_speed",
+            "value": 0.1,
+            "modifierUUID": "ac96de40-9f82-4e74-9c43-231204107de4",
+            "description": "tooltips.mryh.armor.Engineer.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 10,
+            "modifierUUID": "5cbc6395-5d2d-4c2b-b544-d466e8e76767",
+            "description": "tooltips.mryh.armor.Engineer.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 2.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Engineer.4",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:haste",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Engineer.5",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:luck",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Engineer.6",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Engineer",
+        "tooltips.mryh.armor.Engineer_1",
+        "tooltips.mryh.armor.Engineer_2"
+    ]
+}

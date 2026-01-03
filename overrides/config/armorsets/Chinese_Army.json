@@ -1,0 +1,124 @@
+{
+    "armorSetName": "Chinese_Army",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:chinese_army_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:chinese_army_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:chinese_army_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:chinese_army_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.attack_damage",
+            "value": 6,
+            "modifierUUID": "ab726cdf-db67-4d18-aa17-e84811f74107",
+            "description": "tooltips.mryh.armor.Chinese_Army.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.attack_speed",
+            "value": 0.3,
+            "modifierUUID": "c797862c-dfe2-4728-8ae6-b0d7c7d3b8e1",
+            "description": "tooltips.mryh.armor.Chinese_Army.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Chinese_Army.3",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 0.1,
+            "modifierUUID": "c2b7c81e-9cea-40bd-9c33-511736c39cd1",
+            "description": "tooltips.mryh.armor.Chinese_Army.4",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": 5,
+            "modifierUUID": "1590f4de-f686-409e-9b89-825330c9eb43",
+            "description": "tooltips.mryh.armor.Chinese_Army.5",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": 4,
+            "modifierUUID": "d6f02251-e2a2-4a26-af5b-3779f104a5fb",
+            "description": "tooltips.mryh.armor.Chinese_Army.6",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:regeneration",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Chinese_Army.7",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 4,
+            "modifierUUID": "61486a9f-cc05-4115-9376-d9366677d851",
+            "description": "tooltips.mryh.armor.Chinese_Army.8",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:absorption",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Chinese_Army.9",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Chinese_Army",
+        "tooltips.mryh.armor.Chinese_Army_1",
+        "tooltips.mryh.armor.Chinese_Army_2"
+    ]
+}

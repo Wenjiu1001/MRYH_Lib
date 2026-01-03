@@ -1,0 +1,320 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:grass_block[snowy\u003dfalse]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "洒",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "south": {},
+          "north": {},
+          "x": -44,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "z": -259,
+          "id": "create:fluid_pipe"
+        }
+      },
+      {
+        "char": "琵",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "south": {},
+          "north": {},
+          "x": -39,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -60,
+          "z": -256,
+          "up": {},
+          "id": "create:fluid_pipe"
+        }
+      },
+      {
+        "char": "p",
+        "block": "apocalypsenow:ventblock"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "炮",
+        "block": "create:fluid_pipe[down\u003dtrue,east\u003dfalse,north\u003dfalse,south\u003dfalse,up\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "x": -89,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "z": -240,
+          "up": {},
+          "id": "create:fluid_pipe",
+          "down": {
+            "OpenEnd": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty",
+              "Location": {
+                "Face": "DOWN",
+                "Pos": {
+                  "X": -89,
+                  "Y": -53,
+                  "Z": -240
+                }
+              },
+              "Pulling": "0b"
+            }
+          }
+        }
+      },
+      {
+        "char": "i",
+        "block": "immersiveengineering:sheetmetal_colored_light_gray"
+      },
+      {
+        "char": "萤",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dsouth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "A",
+        "block": "doomsday_decoration:pole[axis\u003dz,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "干",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "脖",
+        "block": "immersiveengineering:item_batcher[facing\u003dnorth]",
+        "tag": {
+          "redstoneColors": [
+            "I",
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "batchMode": "1b",
+          "x": -37,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -253,
+          "id": "immersiveengineering:itembatcher"
+        }
+      },
+      {
+        "char": "话",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "T",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "泊",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dtrue,north\u003dfalse,south\u003dfalse,up\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "east": {},
+          "west": {
+            "OpenEnd": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty",
+              "Location": {
+                "Face": "WEST",
+                "Pos": {
+                  "X": -79,
+                  "Y": -44,
+                  "Z": -246
+                }
+              },
+              "Pulling": "0b"
+            }
+          },
+          "x": -79,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -44,
+          "z": -246,
+          "id": "create:fluid_pipe"
+        }
+      },
+      {
+        "char": "j",
+        "block": "immersiveengineering:sheetmetal_iron"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bbbbbbbbbbbbbbbn",
+      "bbbbbbbbbbbbbbbn",
+      "bbbbbbbbbbbbbbbn",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "bbbnnnn洒 琵nnnbbb",
+      "bbbnnnn洒 洒nnnbbb",
+      "bbbnnnnp pnnnbbb",
+      "bbbnnnnnnnnnnbbb",
+      "bbbnnnnnnnnnnbbb",
+      "bbbnnnnnnnnnnbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "bbnapaaaa炮aianbb",
+      "bbniii萤aaaaAanbb",
+      "bbniii干炮a炮aianbb",
+      "bbnaaaaaaaa脖anbb",
+      "bbnaaaaaaaaaanbb",
+      "bbnaaaaiiaaaanbb",
+      "bbbnnnnnnnnnnbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "bbna炮aiii干a炮anbb",
+      "bbniii话aaaaaanbb",
+      "bbniiiTiii萤aanbb",
+      "bbnaaaaiii干aanbb",
+      "bbnaaaaaaaaaanbb",
+      "bbnaaaaiiaaaanbb",
+      "bbbnnnnnnnnnnbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "bbnap泊iiiTapanbb",
+      "bbna洒aaaaaaaanbb",
+      "bbnap泊泊iii话aanbb",
+      "bbnaaaaiiiTaanbb",
+      "bbnaaaaaaaaaanbb",
+      "bbnaaaaa炮aaaanbb",
+      "bbbnnnnnnnnnnbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "bbnaaaajjaaaanbb",
+      "bbnaaaaaaaaaanbb",
+      "bbnaaaajjaaaanbb",
+      "bbnaaaaaaaaaanbb",
+      "bbnaaaaaaaaaanbb",
+      "bbnaaaajjaaaanbb",
+      "bbbnnnnnnnnnnbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ]
+  ]
+}

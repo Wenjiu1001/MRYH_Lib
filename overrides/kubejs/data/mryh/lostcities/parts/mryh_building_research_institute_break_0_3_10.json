@@ -1,0 +1,628 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "港",
+        "block": "refurbished_furniture:oak_kitchen_cabinetry[facing\u003dwest,shape\u003ddefault]"
+      },
+      {
+        "char": "馒",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "refurbished_furniture:light_freezer[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "MaxProcessTime": 0,
+          "ProcessTime": 0,
+          "Enabled": "0b",
+          "NodePos": "41781441597406L",
+          "Energy": 0,
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -34,
+          "Items": [],
+          "z": -64,
+          "id": "refurbished_furniture:freezer",
+          "Powered": "0b"
+        }
+      },
+      {
+        "char": "伦",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "refurbished_furniture:white_kitchen_drawer[facing\u003dwest,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 162,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -34,
+          "Items": [],
+          "z": -41,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "徘",
+        "block": "refurbished_furniture:white_kitchen_sink[facing\u003deast]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -10,
+          "z": -63,
+          "id": "refurbished_furniture:kitchen_sink"
+        }
+      },
+      {
+        "char": "复",
+        "block": "refurbished_furniture:white_kitchen_cabinetry[facing\u003dwest,shape\u003ddefault]"
+      },
+      {
+        "char": "ҹ",
+        "block": "refurbished_furniture:oak_chair[facing\u003dnorth,tucked\u003dfalse]"
+      },
+      {
+        "char": "尝",
+        "block": "refurbished_furniture:oak_kitchen_cabinetry[facing\u003deast,shape\u003ddefault]"
+      },
+      {
+        "char": "官",
+        "block": "doomsday_decoration:tabletop[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "爆",
+        "block": "doomsday_decoration:tabletop_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "邻",
+        "block": "doomsday_decoration:tabletop[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ҹ",
+        "block": "refurbished_furniture:oak_chair[facing\u003dsouth,tucked\u003dfalse]"
+      },
+      {
+        "char": "窟",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "refurbished_furniture:oak_kitchen_drawer[facing\u003dwest,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 245,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 25,
+          "Items": [],
+          "z": -50,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "懋",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "refurbished_furniture:light_stove[facing\u003deast,lit\u003dfalse,open\u003dfalse,powered\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "TotalProcessingTime": 0,
+          "Enabled": "0b",
+          "Processing": "0b",
+          "NodePos": "41781441621988L",
+          "ProcessingTime": 0,
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -28,
+          "Items": [],
+          "z": -58,
+          "id": "refurbished_furniture:stove",
+          "CookingSpaces": [
+            {
+              "CookingTime": 0,
+              "Position": 0,
+              "TotalCookingTime": 0
+            },
+            {
+              "CookingTime": 0,
+              "Position": 1,
+              "TotalCookingTime": 0
+            },
+            {
+              "CookingTime": 0,
+              "Position": 2,
+              "TotalCookingTime": 0
+            }
+          ]
+        }
+      },
+      {
+        "char": "最",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "undead_revamp2:thegliter"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 188,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -34,
+          "z": -104,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "扼",
+        "block": "refurbished_furniture:oak_kitchen_cabinetry[facing\u003dwest,shape\u003dinside_corner_left]"
+      },
+      {
+        "char": "囚",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "refurbished_furniture:oak_kitchen_drawer[facing\u003dsouth,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 2,
+          "Items": [],
+          "z": -56,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "钗",
+        "block": "doomsday_decoration:waterdispenser[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "坪",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "minecraft:barrel[facing\u003dup,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 242,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -10,
+          "Items": [],
+          "z": -45,
+          "id": "minecraft:barrel"
+        }
+      },
+      {
+        "char": "罣",
+        "block": "create:framed_glass_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": 159,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 2,
+          "z": -51,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "d",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "俯",
+        "block": "refurbished_furniture:light_fridge[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -21,
+          "Items": [],
+          "z": -64,
+          "id": "refurbished_furniture:fridge"
+        }
+      },
+      {
+        "char": "奠",
+        "block": "doomsday_decoration:coffee_machine[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "裴",
+        "block": "farmersdelight:cutting_board[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "IsItemCarved": "0b",
+          "y": -33,
+          "z": -61,
+          "id": "farmersdelight:cutting_board",
+          "Inventory": {
+            "Items": [],
+            "Size": 1
+          }
+        }
+      },
+      {
+        "char": "霭",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "refurbished_furniture:light_microwave[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "MaxProcessTime": 0,
+          "ProcessTime": 0,
+          "Enabled": "0b",
+          "Processing": "0b",
+          "NodePos": "41781441613797L",
+          "Energy": 0,
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -27,
+          "Items": [],
+          "z": -60,
+          "id": "refurbished_furniture:microwave",
+          "Powered": "0b"
+        }
+      },
+      {
+        "char": "钊",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "farmersdelight:cooking_pot[facing\u003dwest,support\u003dnone,waterlogged\u003dfalse]",
+        "tag": {
+          "CookTime": 0,
+          "Container": {
+            "Count": "1b",
+            "id": "minecraft:air",
+            "tag": {
+              "picked": "1b"
+            }
+          },
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -33,
+          "z": -59,
+          "id": "farmersdelight:cooking_pot",
+          "CookTimeTotal": 0,
+          "Inventory": {
+            "Items": [],
+            "Size": 9
+          },
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "翱",
+        "block": "refurbished_furniture:frying_pan[facing\u003dsouth,lit\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "NeedsFlipping": "0b",
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "Flipped": "0b",
+          "y": 3,
+          "Items": [],
+          "z": -58,
+          "id": "refurbished_furniture:frying_pan",
+          "Rotation": 0
+        }
+      },
+      {
+        "char": "悔",
+        "block": "minecraft:oak_leaves[distance\u003d7,persistent\u003dtrue,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "酪",
+        "block": "create:framed_glass_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "欣",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "refurbished_furniture:brown_kitchen_storage_cabinet[facing\u003deast,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 4,
+          "Items": [],
+          "z": -64,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "箫",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "refurbished_furniture:white_kitchen_storage_cabinet[facing\u003deast,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -26,
+          "Items": [],
+          "z": -63,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "耘",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "refurbished_furniture:white_kitchen_storage_cabinet[facing\u003deast,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -32,
+          "Items": [],
+          "z": -62,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "跤",
+        "block": "refurbished_furniture:light_range_hood[facing\u003deast,powered\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "NodePos": "41781441622002L",
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -14,
+          "z": -58,
+          "id": "refurbished_furniture:range_hood"
+        }
+      },
+      {
+        "char": "滩",
+        "block": "doomsday_decoration:monitor[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "准",
+        "block": "minecraft:ochre_froglight[axis\u003dz]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "Ӂ",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "意",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dwest,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bfaaa港a馒f伦aaaaaa",
+      "bfaaa港a徘f复ҹҹҹaҹҹ",
+      "bfaaa港a尝f复官爆官a邻爆",
+      "bfaaa港a尝f复ҸҸҸaҸҸ",
+      "bfaaa港a尝f复aaaaaa",
+      "bfaaa窟a懋f伦ҹҹҹaҹҹ",
+      "bfaaa港a懋f复官爆官a邻爆",
+      "bfaaa港aaf最ҸҸҸaҸҸ",
+      "bfaaa扼囚囚f伦ҹҹҹaҹҹ",
+      "bfaaaaaaaa官爆官f邻爆",
+      "bfaaaaaaaaҸҸҸaҸҸ",
+      "bf钗aaaaaaaaaaaaa",
+      "bf坪aaaaaaaaaaaaa",
+      "bffffffffffffff罣",
+      "bbbbbbbbbbbbbbfa",
+      "bbbbbbbbbbbbbbfa"
+    ],
+    [
+      "bdaaaaa俯daaaaaaa",
+      "bdaaaaaadaaaaaaa",
+      "bdaaaaa奠daaaaaaa",
+      "bdaaaaa裴daaaaaaa",
+      "bdaaaaa霭daaaaaaa",
+      "bdaaaaa钊daaaaaaa",
+      "bdaaaaa翱daaaaaaa",
+      "bdaaaaaadaaaaaaa",
+      "bdaaaaaadaaaaaaa",
+      "bdaaaaaaaaaaadaa",
+      "bdaaaaaaaaaaaaaa",
+      "bdaaaaaaaaaaaaaa",
+      "bd悔aaaaaaaaaaaaa",
+      "bdddddddddddddd酪",
+      "bbbbbbbbbbbbbbda",
+      "bbbbbbbbbbbbbbda"
+    ],
+    [
+      "bdaaaaa欣daaaaaaa",
+      "bdaaaaa箫daaaaaaa",
+      "bdaaaaa耘daaaaaaa",
+      "bdaaaaaadaaaaaaa",
+      "bdaaaaaadaaaaaaa",
+      "bdaaaaa跤daaaaaaa",
+      "bdaaaaa跤daaaaaaa",
+      "bdaaaaaadaaaaaaa",
+      "bdaaaaaadaaaaaaa",
+      "bdaaaaaaaaaaadaa",
+      "bdaaaaaaaaaaaaaa",
+      "bdaaaaaaaaaaaaaa",
+      "bd悔aaaaaaaaaaaaa",
+      "bddddddddddddddf",
+      "bbbbbbbbbbbbbbda",
+      "bbbbbbbbbbbbbbda"
+    ],
+    [
+      "bdaaadaadaaaaaaa",
+      "bdaaadaadaaaaaaa",
+      "bdaaadaadaaaaaaa",
+      "bdaaadaadaaaaaaa",
+      "bdaaadaadaaaaaaa",
+      "bdaaadaadaaaaaaa",
+      "bdaaadaadaaaaaaa",
+      "bdaaadaadaaaaaaa",
+      "bdaaaddddaaaaaaa",
+      "bdaaaaaaaaaaadaa",
+      "bdaaaaaaaaaaaaaa",
+      "bdaaaaaaaaaaaaaa",
+      "bdaaa滩aaaaaa滩aaa",
+      "bddddddddddddddd",
+      "bbbbbbbbbbbbbbd准",
+      "bbbbbbbbbbbbbbd准"
+    ],
+    [
+      "bhaaadaadaaӁaaaa",
+      "bhaaada意daaaaaaa",
+      "bhaaada意daaaaaaa",
+      "bhaaada意daaaaaaa",
+      "bhaaadaadaaӁaaaa",
+      "bha意adaadaaӁaaaa",
+      "bha意adaadaaaaaaa",
+      "bhaaada最daaaaaaa",
+      "bhaaaddddaaaaaaa",
+      "bhaaaaaaaaaaahaa",
+      "bhaaaaaӁaaaaaaaa",
+      "bhaaaaaӁaaaaaaaa",
+      "bhaaaaaaaaaaaaaa",
+      "bhhhhhhhhhhhhhhd",
+      "bbbbbbbbbbbbbbhd",
+      "bbbbbbbbbbbbbbhd"
+    ],
+    [
+      "bhdddfddddddhddd",
+      "bhdddfddddddhddd",
+      "bhdddfddddddhddd",
+      "bhdddfddddddhddd",
+      "bhdddfddddddhddd",
+      "bhdddfddddddhddd",
+      "bhdddfddddddhddd",
+      "bhdddfddddddhddd",
+      "bhdddfffddddhddd",
+      "bhdddddddddddhdd",
+      "bhdddddddddddhdd",
+      "bhdddddddddddhdd",
+      "bhdddddddddddhdd",
+      "bhhhhhhhhhhhhhhh",
+      "bbbbbbbbbbbbbbhd",
+      "bbbbbbbbbbbbbbhd"
+    ]
+  ]
+}

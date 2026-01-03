@@ -1,0 +1,113 @@
+{
+    "armorSetName": "Mechanical_Sentinel",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "zombie_extreme:exo_suit_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "zombie_extreme:exo_suit_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "zombie_extreme:exo_suit_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "zombie_extreme:exo_suit_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.movement_speed",
+            "value": 0.06,
+            "modifierUUID": "c8f51b62-6a71-490d-a014-749897d3118e",
+            "description": "tooltips.mryh.armor.Mechanical_Sentinel.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": -3,
+            "modifierUUID": "a81846b1-8ee0-4174-9051-57b694d18174",
+            "description": "tooltips.mryh.armor.Mechanical_Sentinel.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": -5,
+            "modifierUUID": "3b3f5061-66e0-4382-ac7e-a42ab8440ab1",
+            "description": "tooltips.mryh.armor.Mechanical_Sentinel.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": -6,
+            "modifierUUID": "12fade33-6f98-4e86-a7d5-6dcc00868036",
+            "description": "tooltips.mryh.armor.Mechanical_Sentinel.4",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "puffish_attributes:player.melee_damage",
+            "value": 0.15,
+            "modifierUUID": "cb0cf3f8-010b-436a-b02a-d04b3a7110c7",
+            "description": "tooltips.mryh.armor.Mechanical_Sentinel.5",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 2.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Mechanical_Sentinel.6",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:speed",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Mechanical_Sentinel.7",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:night_vision",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Mechanical_Sentinel.8",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Mechanical_Sentinel",
+        "tooltips.mryh.armor.Mechanical_Sentinel_1",
+        "tooltips.mryh.armor.Mechanical_Sentinel_2"
+    ]
+}

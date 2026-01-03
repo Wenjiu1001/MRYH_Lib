@@ -1,0 +1,47 @@
+{
+  "armorSetName": "Outcast_3",
+  "performanceMode": true,
+  "head": {
+    "itemKey": "zombie_extreme:hazmat_suit_helmet",
+    "mixAndMatch": []
+  },
+  "chest": {
+    "itemKey": "zombie_extreme:hazmat_suit_chestplate",
+    "mixAndMatch": []
+  },
+  "legs": {
+    "itemKey": "zombie_extreme:hazmat_suit_leggings",
+    "mixAndMatch": []
+  },
+  "boots": {
+    "itemKey": "zombie_extreme:hazmat_suit_boots",
+    "mixAndMatch": []
+  },
+  "partialBonusRequiredAmount": 2,
+  "partialSetBonuses": [
+    {
+      "type": "effect",
+      "name": "minecraft:jump_boost",
+      "value": 0.0,
+      "interactionType": "self",
+      "interactionDuration": 300,
+      "description": "tooltips.mryh.armor.Outcast_3.1",
+      "hideBonusDescription": false
+    }
+  ],
+  "fullSetBonuses": [
+    {
+      "type": "effect",
+      "name": "minecraft:slow_falling",
+      "value": 0.0,
+      "interactionType": "self",
+      "interactionDuration": 300,
+      "description": "tooltips.mryh.armor.Outcast_3.2",
+      "hideBonusDescription": false
+    }
+  ],
+  "hideGeneratedTooltip": false,
+  "customTooltips": [
+    "tooltips.mryh.armor.Outcast"
+  ]
+}

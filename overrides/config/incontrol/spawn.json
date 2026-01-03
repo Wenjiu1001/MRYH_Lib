@@ -1,0 +1,670 @@
+[
+  {
+    "mob": [
+      "minecraft:ender_dragon"
+    ],
+    "result": "default"
+  },
+  {
+    "mod": "tacz_npc",
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "seesky": false,
+    "hostile": true,
+    "random": 0.8,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "hostile": true,
+    "minlight": 7,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "passive": true,
+    "mincount": 30,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "minecraft:zombie",
+    "baby": true,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:proto",
+      "undead_revamp2:thesmoker"
+    ],
+    "mincount": 4,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:inf_evoker"
+    ],
+    "mincount": 4,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "undead_revamp2:thelurker",
+      "undead_revamp2:thehunter",
+      "zombie_extreme:explosive_infected",
+      "undead_revamp2:thesomnolence",
+      "spore:specter",
+      "minecraft:iron_golem",
+      "touhou_little_maid:fairy",
+      "undead_revamp2:coppertar"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "dispenser",
+      "patrol",
+      "mob_summoned",
+      "command",
+      "spawn_egg"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "hostile": true,
+    "dimension": "minecraft:overworld",
+    "mincount": 300,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "hostile": true,
+    "dimension": "lostcities:lostcity",
+    "mincount": 200,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "hostile": true,
+    "dimension": "minecraft:the_end",
+    "mincount": 100,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "maxdaycount": 5,
+    "hostile": true,
+    "mintime": 0,
+    "maxtime": 18000,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "minecraft:cave_spider",
+      "minecraft:creeper",
+      "minecraft:enderman",
+      "minecraft:evoker",
+      "minecraft:guardian",
+      "minecraft:ravager",
+      "minecraft:silverfish",
+      "minecraft:skeleton",
+      "minecraft:skeleton_horse",
+      "minecraft:slime",
+      "minecraft:spider",
+      "minecraft:stray",
+      "minecraft:vex",
+      "minecraft:vindicator",
+      "minecraft:warden",
+      "minecraft:witch"
+    ],
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:braiomil",
+      "spore:knight",
+      "spore:griefer",
+      "spore:spitter",
+      "spore:leaper",
+      "spore:slasher",
+      "spore:howler",
+      "spore:stalker",
+      "spore:brute",
+      "spore:volatile",
+      "spore:hallucination",
+      "spore:inquisitor",
+      "spore:lacerator",
+      "spore:brotkatze",
+      "spore:plagued",
+      "spore:mound",
+      "spore:verwahrung",
+      "spore:howitzer",
+      "spore:sieger",
+      "spore:scamper",
+      "spore:vervathorn",
+      "spore:womb",
+      "spore:hindenburg",
+      "spore:wendigo",
+      "spore:vigil",
+      "spore:gazenbreacher",
+      "spore:scent",
+      "spore:delusioner",
+      "spore:specter",
+      "spore:jagdhund",
+      "spore:ogre",
+      "spore:infested_construct",
+      "spore:bloater",
+      "spore:tendril",
+      "spore:nuckelave",
+      "spore:hexenmeister",
+      "spore:nuke",
+      "spore:axtwerfer",
+      "spore:hohlfresser",
+      "spore:bioblob",
+      "spore:saugling",
+      "spore:inebrieter",
+      "spore:protector",
+      "spore:mephetic",
+      "spore:proto",
+      "spore:reconstructor",
+      "spore:gastgaber",
+      "spore:usurper",
+      "spore:umarmed",
+      "spore:verva",
+      "spore:thorn",
+      "spore:nuclea"
+    ],
+    "dimension": "minecraft:overworld",
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:inf_human",
+      "spore:inf_villager",
+      "spore:inf_wanderer",
+      "spore:inf_witch",
+      "spore:inf_pillager",
+      "spore:inf_player",
+      "spore:inf_hazmat",
+      "spore:inf_drowned",
+      "spore:inf_husk",
+      "spore:inf_wandering_trader",
+      "spore:inf_evoker",
+      "spore:inf_vindicator"
+    ],
+    "biome": "biomesoplenty:wasteland",
+    "when": "onjoin",
+    "result": "allow"
+  },
+  {
+    "mob": [
+      "spore:inf_human",
+      "spore:inf_villager",
+      "spore:inf_wanderer",
+      "spore:inf_witch",
+      "spore:inf_pillager",
+      "spore:inf_player",
+      "spore:inf_hazmat",
+      "spore:inf_drowned",
+      "spore:inf_husk",
+      "spore:inf_wandering_trader",
+      "spore:inf_evoker",
+      "spore:inf_vindicator"
+    ],
+    "dimension": "minecraft:overworld",
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:busser",
+      "spore:scavenger",
+      "undead_revamp2:sucker"
+    ],
+    "minheight": 200,
+    "when": "onjoin",
+    "result": "allow"
+  },
+  {
+    "mob": [
+      "spore:busser",
+      "spore:scavenger",
+      "undead_revamp2:sucker"
+    ],
+    "maxheight": 200,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:infected",
+      "zombie_extreme:parasite",
+      "undead_revamp2:the_moonflower"
+    ],
+    "maxdaycount": 0,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:runner",
+      "zombie_extreme:devestated",
+      "undead_revamp2:thehorrorsdecoys",
+      "undead_revamp2:thegliter",
+      "undead_revamp2:therod",
+      "undead_revamp2:axestrom",
+      "undead_revamp2:thesmoker"
+    ],
+    "maxdaycount": 10,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:crawler",
+      "zombie_extreme:infected_police",
+      "zombie_extreme:infected_hazmat",
+      "undead_revamp2:theswarmer",
+      "undead_revamp2:thepregnant",
+      "undead_revamp2:thebidy",
+      "undead_revamp2:theskeeper"
+    ],
+    "maxdaycount": 20,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:military",
+      "zombie_extreme:inflated",
+      "zombie_extreme:divided",
+      "undead_revamp2:thespectre",
+      "undead_revamp2:crackleball",
+      "undead_revamp2:invisiimmortal",
+      "undead_revamp2:theimmortal"
+    ],
+    "maxdaycount": 30,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:infected_military",
+      "undead_revamp2:thebeartamer",
+      "undead_revamp2:thewolf"
+    ],
+    "maxdaycount": 40,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:clicker",
+      "zombie_extreme:boomer",
+      "zombie_extreme:revived",
+      "undead_revamp2:thespitter",
+      "undead_revamp2:invisiblebidy",
+      "undead_revamp2:thebidyupside",
+      "undead_revamp2:deadclogger",
+      "undead_revamp2:theordure",
+      "undead_revamp2:clogger",
+      "undead_revamp2:invisiclogger",
+      "undead_revamp2:bomber"
+    ],
+    "maxdaycount": 50,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:assasin_black_ops",
+      "zombie_extreme:chainsaw",
+      "zombie_extreme:infected_juggernaut",
+      "undead_revamp2:thebeartamer",
+      "mutantmonsters:mutant_zombie",
+      "mutantmonsters:mutant_skeleton",
+      "mutantmonsters:mutant_enderman",
+      "mutantmonsters:mutant_creeper"
+    ],
+    "maxdaycount": 60,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:faceless",
+      "zombie_extreme:ram",
+      "undead_revamp2:slaveman"
+    ],
+    "maxdaycount": 70,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:fetus",
+      "zombie_extreme:night_hunter",
+      "zombie_extreme:goon",
+      "undead_revamp2:theheavy",
+      "undead_revamp2:thehorrors"
+    ],
+    "maxdaycount": 80,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:rat_king",
+      "zombie_extreme:demolisher",
+      "zombie_extreme:zero_patient"
+    ],
+    "maxdaycount": 90,
+    "spawntype": [
+      "natural",
+      "chunk_generation",
+      "spawner",
+      "structure",
+      "breeding",
+      "mob_summoned",
+      "jockey",
+      "event",
+      "conversion",
+      "reinforcement",
+      "triggered",
+      "bucket",
+      "command",
+      "dispenser",
+      "patrol",
+      "spawn_egg"
+    ],
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "apocalypsenow:cockroach",
+      "minecraft:bat"
+    ],
+    "mincount": 10,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "minspawndist": 20000,
+    "maxspawndist": 30000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 80,
+    "maxcount": 170
+  },
+  {
+    "minspawndist": 30000,
+    "maxspawndist": 50000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 100,
+    "maxcount": 175
+  },
+  {
+    "minspawndist": 50000,
+    "maxspawndist": 100000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 120,
+    "maxcount": 180
+  },
+  {
+    "hostile": true,
+    "difficulty": "easy",
+    "potion": [
+      "minecraft:slowness,2400,0",
+      "minecraft:weakness,2400,1"
+    ],
+    "mintime": 0,
+    "maxtime": 11999,
+    "when": "onjoin",
+    "result": "allow"
+  },
+  {
+    "hostile": true,
+    "difficulty": "normal",
+    "potion": [
+      "minecraft:slowness,2400,0"
+    ],
+    "mintime": 0,
+    "maxtime": 11999,
+    "when": "onjoin",
+    "result": "allow"
+  },
+  {
+    "hostile": true,
+    "difficulty": "hard",
+    "potion": [
+      "minecraft:speed,2400,0",
+      "minecraft:strength,2400,0"
+    ],
+    "mintime": 12000,
+    "maxtime": 24000,
+    "when": "onjoin",
+    "result": "allow"
+  }
+]

@@ -1,0 +1,950 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7888832CC1049890"
+	group: "3E291F6D711037EB"
+	icon: "create:wrench"
+	id: "7888832CC1049890"
+	images: [{
+		height: 9.0d
+		image: "create:textures/gui/logo.png"
+		rotation: 0.0d
+		width: 9.0d
+		x: -9.2d
+		y: 0.6d
+	}]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5C2A32A9833BC056"]
+			id: "546CD8CE595243A7"
+			subtitle: "对着黄铜机壳使用坚固板来制造一个机壳"
+			tasks: [{
+				id: "75E1855942D822B1"
+				item: "create:railway_casing"
+				type: "item"
+			}]
+			x: -2.0999999999999996d
+			y: -4.2d
+		}
+		{
+			dependencies: ["3E6B1BE6FF1E0311"]
+			id: "5C2A32A9833BC056"
+			subtitle: "对着去皮的原木使用黄铜来制造一个机壳"
+			tasks: [{
+				id: "7E1F9D8F97A910C6"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			x: -0.5999999999999996d
+			y: -5.7d
+		}
+		{
+			dependencies: ["223DA1EC4C1FCF05"]
+			hide: true
+			id: "3E6B1BE6FF1E0311"
+			subtitle: "对着去皮的原木使用安山合金来制造一个机壳"
+			tasks: [{
+				id: "3ABB3B32839262CB"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			x: -0.5999999999999996d
+			y: -4.2d
+		}
+		{
+			dependencies: ["4073BA7FAF555F7E"]
+			description: ["安山合金是机械动力的第一步，为此你需要大量的安山岩来制作安山合金"]
+			id: "223DA1EC4C1FCF05"
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "7BA73DBD77602FB3"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: -4.2d
+		}
+		{
+			dependencies: ["223DA1EC4C1FCF05"]
+			description: [
+				"机械动力配备了名为&6思索&r的教学模式。你可以在某些机器和物品上发现它的痕迹。"
+				""
+				"按照提示将&2鼠标放在物品上长按[w]&r，你便可以看到一个非常详细的&2互动式讲解&r。在绝大多数情况下，你的问题会通过思索得到解决。"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							2057057594
+							315442754
+							-1794541338
+							-223248024
+						]
+						Name: "FlyFIsh0417"
+						Properties: {
+							textures: [{
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTcyNjM2OTAzODM0MywKICAicHJvZmlsZUlkIiA6ICI3YTljMzUzYTEyY2Q0NjQyOTUwOTc4ZTZmMmIxODE2OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJGbHlGSXNoMDQxNyIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9hYTY1MTU0NzU0YjIzMDQwNDgxYWQ0NGE2N2Q1NjdhZTg2MGY4ZDQ2MWI1ZWE4ZDA1NmI5ZDJhNWQwZjEwNTlkIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2I0MGE5MmUzMmI1N2ZkNzMyYTAwZmMzMjVlN2FmYjAwYTdjYTc0OTM2YWQ1MGQ4ZTg2MDE1MmU0ODJjZmJkZSIKICAgIH0KICB9Cn0="
+							}]
+						}
+					}
+				}
+			}
+			id: "56E60F61F4EECDFF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "43BD773003CF0B63"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			shape: "square"
+			size: 2.0d
+			subtitle: "&d多多使用模组自带教程！"
+			tasks: [{
+				id: "3631154B207B3C1B"
+				title: "机械动力自带教学：思索"
+				type: "checkmark"
+			}]
+			x: 3.9000000000000004d
+			y: -4.2d
+		}
+		{
+			dependencies: ["0A6411C1495B7B96"]
+			description: [
+				"可以与&2动力辊压机&f和&a动力搅拌器&f配合使用，内部的物品和流体会作为相关配方的原材料。也可以储存一定量的任意物品和流体。岩浆和水可以水火相容"
+				""
+				"可以存储九种物品，每种最多可以在里面保存一组。可以使用物流系统输入物品，一种物品只能输入16个；物品以掉落物形式进入工作盆时，可以输入64个。"
+				""
+				"可以通过流体系统输入或输出流体，并存储两种各1000mb的流体。"
+				"{@pagebreak}"
+				"工作盆侧面有一个过滤器插槽，可以同于设定工作盆加工的产品（流体产品可使用对应的瓶装流体标记）。可以直接使用单个物品标记，也可以使用机械动力的 过滤器 和 属性过滤器 标记多种物品。标记后工作盆只会生产标记的产品。"
+				""
+				"手持海绵右击工作盆可以清空其中所有的流体。岩浆也可以"
+				"{@pagebreak}"
+				"工作盆在侧面没有阻挡并且斜下方有开放式的容器时，会出现一个 输出龙头/开口 并尝试自动输出物品或流体产物。下图是所有被判定为可自动输出的元件。可以使用 扳手 调节输出龙头的位置或打开/关闭输出龙头。"
+			]
+			id: "4BC73FA53A868445"
+			tasks: [{
+				id: "563007348FEBED29"
+				item: "create:basin"
+				type: "item"
+			}]
+			x: 2.9000000000000004d
+			y: -2.7d
+		}
+		{
+			dependencies: ["0A6411C1495B7B96"]
+			id: "5E9314778B021FF8"
+			tasks: [{
+				id: "0B750E3FDE8834A1"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			x: -0.09999999999999964d
+			y: -2.7d
+		}
+		{
+			dependencies: ["5C2A32A9833BC056"]
+			id: "1E1FF8563AFAF35C"
+			subtitle: "对着去皮的原木使用铜锭来制造一个机壳"
+			tasks: [{
+				id: "351E9216C9C5AC2E"
+				item: "create:copper_casing"
+				type: "item"
+			}]
+			x: -2.0999999999999996d
+			y: -5.7d
+		}
+		{
+			dependencies: ["439B713667A1926A"]
+			description: [
+				"鼓风机的作用之一为产生气流推动实体（生物、物品等），当为其提供顺时针旋力时，其会产生吹力；逆时针旋力会使其产生吸力。"
+				""
+				"风力的大小取决于转速的大小，大部分方块会阻挡气流。"
+				"{@pagebreak}"
+				"鼓风机也可以与熔岩、水等介质组合使用，对物品进行加工。"
+				"当鼓风机的风经过&b水、&4熔岩、&c火焰类方块（火，篝火等）、&9灵魂火类方块（灵魂火、灵魂篝火等）&f时，会转变成对应的加工风场，加工风场可对其中的物品进行对应的加工。"
+				""
+				"通过jei可以查询对应的配方表"
+			]
+			id: "59C26CDA4F3961E1"
+			tasks: [{
+				id: "374229EBB9276024"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			x: -1.5999999999999996d
+			y: 0.2999999999999998d
+		}
+		{
+			dependencies: ["59C26CDA4F3961E1"]
+			description: [
+				"消耗应力的机器，可在侧边（有传动杆贴图的侧边）接入应力。可通过漏斗从侧面、上面输入物品，轧机也会自动吸取其上方的掉落物，通过漏斗可从下方输出物品。"
+				""
+				"轧机可将金属板制成金属线，将金属锭制成金属棒"
+			]
+			id: "5FD937D6E73FE20F"
+			tasks: [{
+				id: "4474887A709DC7C9"
+				item: "createaddition:rolling_mill"
+				type: "item"
+			}]
+			x: -1.5999999999999996d
+			y: 1.7999999999999998d
+		}
+		{
+			dependencies: ["5FD937D6E73FE20F"]
+			description: [
+				"手持吸管右击烈焰人燃烧室可以消耗吸管，将其转变为带吸管的烈焰人燃烧室，为烈焰人燃烧室增加使用可燃液体做燃料的能力。"
+				""
+				"液体可以手动输入（手持可燃液体桶右击），也可通过液体管道输入，烈焰人燃烧室无 GUI，内部缓存为 4 桶（4 B）。"
+				""
+				"使用吸管后，烈焰人燃烧室依旧可以使用普通燃料投喂。"
+			]
+			id: "48AB759A4C3F978E"
+			tasks: [{
+				id: "516D41F2177CB32F"
+				item: "createaddition:straw"
+				type: "item"
+			}]
+			x: -1.5999999999999996d
+			y: 3.3d
+		}
+		{
+			dependencies: ["0EECECB23C7E4F94"]
+			description: [
+				"为了制作它，你需要通过序列组装的方式在传送带上制作。"
+				""
+				"按照序列组装上的顺序放置对应的工作方块来制作"
+			]
+			id: "6A962DB6818F45CF"
+			tasks: [{
+				id: "1B98EBC2DF556D0A"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			x: -4.6d
+			y: 0.2999999999999998d
+		}
+		{
+			dependencies: ["6A962DB6818F45CF"]
+			description: [
+				"动力臂是机械动力模组内最灵活的物流方式，可以在工作范围内的任意两点间移动物品。"
+				""
+				"动力臂需要用齿轮驱动进行供能，转速越快工作速度越快，其工作范围大约是半径为 4 的球形。（立体空间）"
+				""
+				"动力臂一次可以移动一组物品。"
+				"{@pagebreak}"
+				"使用动力臂需要设定输入与输出目标，动力臂会在输入端拿取物品并在输出端放置物品，方法如下："
+				""
+				"手持动力臂，右击要设定的位置，右击一次设为输入端（蓝色），右击两次设为输出端（黄色），可设置多个输入端或输出端。设定完毕后放置动力臂即可，在动力臂工作范围外的目标会被自动移除。在设定过程中左键点击可以取消设定。动力臂的所有输出 / 输入端口与动力臂的距离必须在 5 米以内。"
+				""
+				"需要注意的是，动力臂只能设定“开放式存储空间”为目标，例如传送带、置物台、溜槽等，普通的箱子等容器不能被设定为目标。"
+			]
+			id: "23C236FF77BF6630"
+			tasks: [{
+				id: "530B599A21543D52"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			x: -4.6d
+			y: -1.2000000000000002d
+		}
+		{
+			dependencies: ["498B3CC5EC0F1E22"]
+			description: [
+				"动力合成的速度与转速有关，通常5*5四角缺损就可以满足绝大部分合成需求"
+				""
+				"给动力合成器红石脉冲就可以强制开始合成"
+			]
+			id: "0EECECB23C7E4F94"
+			tasks: [{
+				id: "4E7334FEA6CB1484"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			x: -3.0999999999999996d
+			y: 1.7999999999999998d
+		}
+		{
+			dependencies: ["0EECECB23C7E4F94"]
+			description: [
+				"在背包有可发射的物品时，手持土豆加农炮按右键将物品射出，发射物品后土豆加农炮需要经过一段装填时间才能再次发射，具体耗时根据发射物品决定；若长按右键，则会在每次装填完毕后立即发射，即连续射击。"
+				""
+				"若玩家装备了 铜制背罐 且其中有可用的压缩空气，则在使用时优先消耗压缩空气而非本身耐久。"
+				""
+				"鼓风机 可以影响物品的飞行轨迹，但通常由于物品碰撞箱过小或飞行速度过快，鼓风机对轨迹影响有限。"
+				""
+				"黏液块 与 蜂蜜块 无法反弹或减缓发射出的子弹，蜘蛛网 无法使发射出的子弹减速。"
+			]
+			id: "1A3CD7ACCBE613C2"
+			subtitle: "把你精心培育的蔬菜当作子弹打在敌人脸上吧！"
+			tasks: [{
+				id: "2DC77628AC221509"
+				item: {
+					Count: 1
+					id: "create:potato_cannon"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.0999999999999996d
+			y: 4.8d
+		}
+		{
+			dependencies: ["0EECECB23C7E4F94"]
+			description: [
+				"用于给物品充电，在朝下的特斯拉线圈下放置物台，便可以给置物台上的物品充能。"
+				""
+				"特斯拉线圈有 40 kFE 的电能缓存，为其充能的速度为 10 kFE/t 。"
+				"{@pagebreak}"
+				"特斯拉线圈在未安装其他模组的情况下，可以为未涂蜡的锈蚀铜制方块除锈，每回退一级锈蚀程度需要消耗 4 kFE 电能，速度为 0.2 kFE/t 。还可以为书充能以制造引雷附魔书，需要消耗 10 MFE 电能，速度为 2 kFE/t 。"
+				""
+				"特斯拉线圈通电时，用红石信号激活可持续使周围生物获得 1 秒的触电 I 效果，并且每 1 秒触电的生物都会受到 3 点（）伤害。"
+			]
+			id: "229E84DAD21E44B1"
+			tasks: [{
+				id: "2B225AC1430EFFF3"
+				item: "createaddition:tesla_coil"
+				type: "item"
+			}]
+			x: -3.0999999999999996d
+			y: 6.3d
+		}
+		{
+			dependencies: ["0EECECB23C7E4F94"]
+			description: [
+				"大幅增加使用者的主手触碰距离和击退距离。"
+				""
+				"放到副手栏可以配合主手物品一起使用。"
+				""
+				"主副手同时持有伸缩机械手会进一步增加触碰距离及击退距离。"
+				""
+				"共有 200 点耐久度，每次使用消耗 1 点。如装备了 铜背罐 或下界合金背罐且内部有压缩空气供应时，则在使用时改为消耗压缩空气而非本身耐久。"
+			]
+			id: "0EB8820A25BADC52"
+			tasks: [{
+				id: "0571A0DD122F184D"
+				item: {
+					Count: 1
+					id: "create:extendo_grip"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.0999999999999996d
+			y: 3.3d
+		}
+		{
+			dependencies: ["7DE4DDA6DBA38054"]
+			id: "498B3CC5EC0F1E22"
+			tasks: [{
+				id: "77E3839AA4501706"
+				item: "create:electron_tube"
+				type: "item"
+			}]
+			x: -3.0999999999999996d
+			y: 0.2999999999999998d
+		}
+		{
+			dependencies: ["439B713667A1926A"]
+			id: "7DE4DDA6DBA38054"
+			tasks: [{
+				id: "625746EE030F5786"
+				item: "create:polished_rose_quartz"
+				type: "item"
+			}]
+			x: -3.0999999999999996d
+			y: -1.2000000000000002d
+		}
+		{
+			dependencies: ["439B713667A1926A"]
+			id: "0247E4970108A521"
+			tasks: [{
+				id: "1A4C6FF832A8E24B"
+				item: "create:mechanical_saw"
+				type: "item"
+			}]
+			x: -1.5999999999999996d
+			y: -2.7d
+		}
+		{
+			dependencies: ["0A6411C1495B7B96"]
+			description: [
+				"动力辊压机是用于以&b压力加工物品&f的动力元件。"
+				""
+				"动力辊压机可以执行“金属压片”、“压块塑形”和“自动打包”配方。"
+				"{@pagebreak}"
+				"&e金属压片&f"
+				"通过使用动力辊压机加工掉落物或 传送带/置物台 上的物品的配方，主要用于将金属锭加工为金属板"
+				""
+				"&e压块塑形&f"
+				"通过使用动力辊压机加工 工作盆 内的物品的配方，用于将多种原料加工为成品。"
+				""
+				"&e自动打包&f"
+				"通过使用动力辊压机加工 工作盆 内的物品的配方，用于执行 2*2 或 3*3 的单一材料合成配方。"
+			]
+			id: "439B713667A1926A"
+			rewards: [{
+				id: "7805585643BDBA85"
+				item: "create:iron_sheet"
+				type: "item"
+			}]
+			tasks: [{
+				id: "03B7ED71C18A38C2"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			x: -1.5999999999999996d
+			y: -1.2000000000000002d
+		}
+		{
+			dependencies: ["439B713667A1926A"]
+			description: [
+				"未安装鼓风机时，溜槽会从从顶部抽取物品（类似于原版漏斗，但其只能吸取紧贴在溜槽表面的掉落物），再向下将物品传输到底部的容器或将物品作为掉落物掉落，传输速度略慢于掉落物受重力掉落速度."
+				""
+				"对着其侧面放置会在其斜上方添加一个分支，分叉位的溜槽体积会增大。当有两个竖直平面内斜向摆放、一条棱相邻且未连接的溜槽时，手持溜槽对着下方的溜槽使用可以把它们连接起来。"
+				""
+				"溜槽可以给智能溜槽添加斜向分支，但反过来不可以。"
+				"{@pagebreak}"
+				"当在上/下开口处安装鼓风机并激活时，鼓风机的气流会穿过溜槽，且溜槽内物品传输方向会受鼓风机气流的影响。此时其物品传输速度随鼓风机速度而定，并且无论鼓风机的转速多小，溜槽长度多长都可以垂直运输。（包括各分支），即鼓风机只起到类似于传送带的作用。安装了鼓风机的溜槽除在上/下开口处提取物品外，还会吸取紧挨着溜槽侧壁的物品。"
+				"{@pagebreak}"
+				"溜槽是一种容器，拥有 64 个物品 / 1物品栏的存储空间，其中已有物品时无法再继续存放物品。溜槽自身单次最多只能吸收 16 个物品，但可以被动输入超过 16 个物品（如：使用传送带向溜槽内传入 64 个物品），玩家使用溜槽可直接将物品取出。"
+			]
+			id: "3B976FE60A756D4F"
+			subtitle: "溜槽是一种用于垂直/斜向传输物品的容器。"
+			tasks: [{
+				id: "646AB3E297A75D0D"
+				item: "create:chute"
+				type: "item"
+			}]
+			x: -3.0999999999999996d
+			y: -2.7d
+		}
+		{
+			dependencies: ["223DA1EC4C1FCF05"]
+			description: [
+				"如你所见，Create作为一款科技类Mod，其也有着属于自己的能源。但区别于其他各种用电用热量的Mod，机械动力使用的是一种被称作&6应力&r的“能源”。&2它不可以被存储，只能在被产生的时候实时消耗&r。"
+				""
+				"如同电压、电流的概念一样，&2扭矩&r和&2转速&r则是用于描述应力的概念。所谓扭矩可以理解为旋转的动力，而转速则是旋转的速度。不同的机器会对这些参数有不同的需求，因此当机器无法正常运行时，可以从动力源的角度进行排查是否是应力本身供应不足。"
+				""
+				"传动杆可以用来传递&6应力"
+			]
+			id: "0A6411C1495B7B96"
+			rewards: [{
+				icon: "apocalypsenow:money"
+				id: "2CEB678FFFC1A1C0"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "284A40C920F4433B"
+				item: "create:shaft"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: -1.7000000000000002d
+		}
+		{
+			dependencies: ["0A6411C1495B7B96"]
+			description: [
+				"通过使用&e小齿轮+大齿轮&r的组合，可以将转速&2降低/提高&r。你可以在齿轮的&2思索&r中学习到具体的摆放方法。"
+				""
+				"这是前期最常用的一种转速变换方式，值得注意的是，如果转速之间发生冲突，齿轮就会掉落，同时大齿轮的转速上限要低于小齿轮。"
+			]
+			id: "2533D2D2EAF35A22"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F5D629B6A77B14D"
+				table_id: 2817020068662278935L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "2FFFB7548E0B0708"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "26ECCA80360562F8"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			title: "&6变速原理"
+			x: 4.4d
+			y: -1.2000000000000002d
+		}
+		{
+			dependencies: ["2533D2D2EAF35A22"]
+			description: ["转速控制器可以让你&a精确设定转速和旋转方向&f，这是十分好用的东西"]
+			id: "7C8D802D0598C86B"
+			tasks: [{
+				id: "085F85DB3514E877"
+				item: "create:rotation_speed_controller"
+				type: "item"
+			}]
+			x: 5.9d
+			y: -1.2000000000000002d
+		}
+		{
+			dependencies: ["7C8D802D0598C86B"]
+			description: [
+				"对容器直接使用漏斗可放置而不会打开容器，此时漏斗默认为取出状态。"
+				""
+				"漏斗可以被放置到方块的各个方向上。与其它元件相似，在潜行时放置可以改变其放置方向。"
+				"{@pagebreak}"
+				"安山漏斗一般只能一次传输一个物品，独立使用和传送带挂载均是如此。"
+				""
+				"当安山漏斗处于向容器输入状态时，手持物品右键安山漏斗的门帘部分会使手持物品通过安山漏斗进入容器。"
+				""
+				"吸收模式没有限制。"
+				"{@pagebreak}"
+				"用方式与安山岩漏斗几乎一致，区别在于黄铜漏斗可以设置物品过滤器和传输的物品数量。"
+				""
+				"在输出模式下看向过滤器插槽时滚动滚轮来调节一次传输的物品数量，最多64个。"
+			]
+			id: "469519AE9CA16700"
+			subtitle: "漏斗是一种常用的物流元件，用于在世界与容器间运输物品，分为安山岩漏斗及黄铜漏斗。"
+			tasks: [
+				{
+					id: "268FADD7C6A101AF"
+					item: "create:andesite_funnel"
+					type: "item"
+				}
+				{
+					id: "3D8D43CD4CE665E6"
+					item: "create:brass_funnel"
+					type: "item"
+				}
+			]
+			title: "漏斗"
+			x: 5.9d
+			y: 0.2999999999999998d
+		}
+		{
+			dependencies: ["469519AE9CA16700"]
+			description: [
+				"右键打开配置 GUI，可在上方物品栏标记物品，下方按钮从左到右分别为：黑/白名单、匹配/忽略NBT、清除、确认。"
+				""
+				"若标记了带有信息的过滤器/属性过滤器，则会读取内部标记信息通过逻辑运算产生过滤逻辑。"
+				"{@pagebreak}"
+				"属性过滤器可以依据物品的一些“属性”进行过滤，相比一般的过滤器更加灵活，用于自动化加工中能获得比普通过滤器更智能的效果（普通过滤器仍不可被替代）。"
+				""
+				"手持并使用属性过滤器可以打开它的配置 GUI。要添加过滤条件，需要放入一件参考物品，之后 GUI 中间会显示出该物品的所有“属性”，玩家可以使用鼠标滚轮进行选择。选择完成后，点击右侧的 [  +  ] 或 [  +!  ] 可将该属性添加为正向过滤或反向过滤。正向过滤会匹配带有这一属性的物品，反向过滤会匹配不带有这项属性的物品。玩家可以在同一个属性过滤器中添加多个过滤条件，在 GUI 的左下可以设置多个标签的匹配逻辑。"
+			]
+			id: "3379892C7F377689"
+			subtitle: "以更高的复杂度控制设备的输出和输入过滤。"
+			tasks: [
+				{
+					id: "67C6C51FF1346C60"
+					item: "create:filter"
+					type: "item"
+				}
+				{
+					id: "39754E0ACC810832"
+					item: "create:attribute_filter"
+					type: "item"
+				}
+			]
+			title: "过滤器"
+			x: 5.9d
+			y: 1.7999999999999998d
+		}
+		{
+			dependencies: ["0A6411C1495B7B96"]
+			description: [
+				"&6羊毛&r或者&6风帆&r都可以增加风车的应力，而风帆以外的方块都必须经过&5强力胶&f的连接，成为一个整体后被风车带动"
+				""
+				"当然你也可以连接一些毫不相干的东西，只要你喜欢,它都会随着风车转动"
+				""
+				"强力胶可以将方块连接起来"
+			]
+			id: "6F0DBBC410F5264F"
+			rewards: [{
+				id: "328245E2E56DA115"
+				item: {
+					Count: 1
+					id: "create:super_glue"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "一个风车轴承最多提供8192应力"
+			tasks: [
+				{
+					id: "4B066A6A85B00473"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "768057CBBD480A90"
+					item: "create:white_sail"
+					type: "item"
+				}
+			]
+			x: -0.09999999999999964d
+			y: -0.20000000000000018d
+		}
+		{
+			dependencies: ["0A6411C1495B7B96"]
+			description: ["为了生产应力，最简单的方式便是使用&6手摇曲柄&r来人工产生应力。当然，这只是一个临时的方案。"]
+			id: "51C1030A3CBEB909"
+			rewards: [{
+				count: 8
+				id: "568C74A36ED5DF72"
+				item: "minecraft:cooked_porkchop"
+				type: "item"
+			}]
+			tasks: [{
+				id: "600AC33EEF26CA76"
+				item: "create:hand_crank"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: -0.20000000000000018d
+		}
+		{
+			dependencies: ["0A6411C1495B7B96"]
+			description: ["通过驱动&6水车&r来生产应力是常用的方法，并且它占地较小，可以单元化的放在自动化流程的任何一个角落。"]
+			id: "79CF1CC647449A74"
+			rewards: [{
+				id: "25F467F63CB2E561"
+				item: "create:large_water_wheel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "57E70DA004F227C5"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			x: 2.9000000000000004d
+			y: -0.20000000000000018d
+		}
+		{
+			dependencies: [
+				"6F0DBBC410F5264F"
+				"79CF1CC647449A74"
+				"51C1030A3CBEB909"
+			]
+			description: [
+				"造一个&a应力表&f并接上应力，你可以查看结构中应力消耗情况。"
+				""
+				"为了更加精确的查看，你可以制造一个&6工程师护目镜。"
+				""
+				"扳手是工程师的好工具，拿着它shift+右键可以将机械动力内的物品回收进物品栏"
+			]
+			id: "0FF285A6519E975B"
+			rewards: [{
+				count: 2
+				id: "709D42091E2EF9AF"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "058A14EE0F4A5F99"
+					item: "create:stressometer"
+					type: "item"
+				}
+				{
+					id: "1F688DB67D53B462"
+					item: "create:goggles"
+					type: "item"
+				}
+				{
+					id: "4546972085E5EF4E"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			title: "&6工程师"
+			x: 1.4000000000000004d
+			y: 1.2999999999999998d
+		}
+		{
+			dependencies: ["01A15A73EC87DC86"]
+			description: ["存放大量流体，需要动力泵和流体管道来输入输出流体"]
+			id: "4AD75D1AE30CEE79"
+			tasks: [{
+				id: "095B6520A70877C7"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			x: -0.09999999999999964d
+			y: 1.2999999999999998d
+		}
+		{
+			dependencies: ["0FF285A6519E975B"]
+			description: [
+				"如果需要大量的应力，蒸汽炉占地小应力大是最佳也是上限最大的选择"
+				""
+				"锅炉产生的应力会平均分布在锅炉上每个蒸汽引擎上。单个蒸汽引擎最多能输出 16384su 应力，因此应力大于 16384su 时需要放置更多的蒸汽引擎来输出所有应力，否则剩余的应力会被浪费。安装与锅炉等级同等数量的蒸汽引擎即可完全输出锅炉的应力。"
+			]
+			id: "01A15A73EC87DC86"
+			tasks: [{
+				id: "30A5526BEA3D71C8"
+				item: "create:steam_engine"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: 2.8d
+		}
+		{
+			dependencies: ["01A15A73EC87DC86"]
+			id: "69032B7FAA3C3BC0"
+			tasks: [{
+				id: "4C1E948D858A011C"
+				item: "create:fluid_pipe"
+				type: "item"
+			}]
+			x: 2.9000000000000004d
+			y: 1.2999999999999998d
+		}
+		{
+			dependencies: ["69032B7FAA3C3BC0"]
+			description: [
+				"为流体提供压强（动力）的装置。"
+				""
+				"本身需要通过外界的齿轮提供动力。"
+				""
+				"在接受动力时动力泵会将管道里的流体往一个方向流动，默认情况下动力泵最多能让流体流动 16 格 (经过实际测试，第16格为终点，泵与容器之间最多15格管道，同时泵与泵中间最多30格管道，31格就传递不过去）。"
+				"{@pagebreak}"
+				"当接入动力时，其上的箭头指示流体流向。手持扳手右击动力泵可以改变其本身的方向。"
+				""
+				"动力泵的泵速为0.5mb/t*rpm（是（mb/t）*rpm，其中rpm指圈每分钟，是个数字））。"
+			]
+			id: "784261096269BD89"
+			tasks: [{
+				id: "2269145A95CCC579"
+				item: "create:mechanical_pump"
+				type: "item"
+			}]
+			x: 2.9000000000000004d
+			y: 2.8d
+		}
+		{
+			dependencies: ["6E47DA41CF50FF0C"]
+			description: [
+				"使用电力来产生动能的一种机器，转速范围与调速方式均与创造马达相同，有 5 kFE 的能量缓存空间。"
+				""
+				"产出应力：64 su/RPM"
+			]
+			id: "556E02B2F0A8258D"
+			tasks: [{
+				id: "4E9D9F19F545295D"
+				item: "createaddition:electric_motor"
+				type: "item"
+			}]
+			x: 2.9000000000000004d
+			y: 4.3d
+		}
+		{
+			dependencies: ["01A15A73EC87DC86"]
+			description: [
+				"利用动能来发电，可以配合电动马达使用，需要 32 RPM 及以上的转速才能工作，有 5 kFE 的能量缓存空间。"
+				""
+				"应力消耗：64 su/RPM"
+			]
+			id: "6E47DA41CF50FF0C"
+			tasks: [{
+				id: "1C9F873AA2B68FE4"
+				item: "createaddition:alternator"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: 4.3d
+		}
+		{
+			dependencies: ["6E47DA41CF50FF0C"]
+			description: ["存储 FE 能量的设备，同流体储罐可以搭建成更大的结构"]
+			id: "53238A6DA51EFCDC"
+			tasks: [{
+				id: "14F5890EC9EF2E5D"
+				item: "createaddition:modular_accumulator"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: 5.8d
+		}
+		{
+			dependencies: ["53238A6DA51EFCDC"]
+			id: "0146B8192A17D095"
+			tasks: [{
+				id: "7A75B03355F0B8E9"
+				item: "createaddition:copper_spool"
+				type: "item"
+			}]
+			x: 2.9000000000000004d
+			y: 5.8d
+		}
+		{
+			dependencies: ["53238A6DA51EFCDC"]
+			description: [
+				"同时拥有沉浸工程中接线器和继电器的作用，是传输 FE 能量的方块，通常接在机器的表面，再用铜线轴或有节日灯的铜线轴相互连接。一个连接器最多接出四条线。"
+				""
+				"连接器存在被动、输入、输出三种状态，需要通过扳手进行切换。如果没有正确设置连接器的状态，就可能会出现其连接的设备无法正常工作的状况。"
+			]
+			id: "48CEBF7651E721CA"
+			tasks: [{
+				id: "7F6837BF9B8F22A5"
+				item: "createaddition:connector"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: 7.3d
+		}
+		{
+			dependencies: ["48CEBF7651E721CA"]
+			description: [
+				"同时拥有沉浸工程中接线器和继电器的作用，是传输 FE 能量的方块，通常接在机器的表面，再用金线轴或琥珀金线轴相互连接，无法使用铜线轴与有节日灯的铜线轴。一个连接器最多接出八条线。"
+				""
+				"连接器存在被动、输入、输出三种状态，需要通过扳手进行切换。如果没有正确设置连接器的状态，就可能会出现其连接的设备无法正常工作的状况。"
+			]
+			id: "5936B8F840F824AF"
+			tasks: [{
+				id: "41305C5981CD2C1D"
+				item: "createaddition:large_connector"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: 8.8d
+		}
+		{
+			dependencies: ["2533D2D2EAF35A22"]
+			description: [
+				"动力搅拌器可以执行“混合搅拌”“自动搅拌”和“自动酿造”类型的配方。&a转速至少达到30时才能工作&f"
+				"{@pagebreak}"
+				"“混合搅拌”为机械动力专为动力搅拌器设计的配方。"
+				""
+				"“自动搅拌”为自动适配的工作台无序合成配方（即在工作台中进行，对物品摆放位置没有要求的配方）。"
+				""
+				"“自动酿造”为自动适配的酿造台配方，并且可以用1个原料制作出4瓶药水（使用酿造台为3瓶）。所有自动酿造配方都需要&6烈焰人燃烧室&f的加热。"
+			]
+			id: "46538C2FD4A5B3DB"
+			rewards: [{
+				id: "05A4D33AE751B489"
+				item: "create:basin"
+				type: "item"
+			}]
+			tasks: [{
+				id: "158D5198B64DE63B"
+				item: "create:mechanical_mixer"
+				type: "item"
+			}]
+			x: 4.4d
+			y: 0.2999999999999998d
+		}
+		{
+			dependencies: ["46538C2FD4A5B3DB"]
+			id: "21172A2ECDD59BCE"
+			tasks: [{
+				id: "01368178AF1F6611"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			x: 4.4d
+			y: 1.7999999999999998d
+		}
+		{
+			dependencies: ["21172A2ECDD59BCE"]
+			description: [
+				"只能给烈焰人吃的特殊食品。"
+				""
+				"对烈焰人燃烧室使用会使其进入超级燃烧状态，此时的烈焰人通体会变成蓝色。"
+				""
+				"用于一些需要高温才能完成的配方，本身能支持燃烧室燃烧8200刻，超级燃烧只会维持3200刻。"
+				""
+				"玩家不能食用。"
+			]
+			id: "6A945823EA102AF2"
+			subtitle: "&d让燃烧更剧烈吧"
+			tasks: [{
+				id: "751B13557F672D91"
+				item: "create:blaze_cake"
+				type: "item"
+			}]
+			x: 5.9d
+			y: 3.3d
+		}
+		{
+			dependencies: ["21172A2ECDD59BCE"]
+			id: "6AA2592AEF981FEA"
+			tasks: [{
+				id: "59E0E4F763BA0C1A"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			x: 4.4d
+			y: 3.3d
+		}
+		{
+			dependencies: ["6AA2592AEF981FEA"]
+			description: ["带有一个过滤插槽，可以指定其只流通特定的物品"]
+			id: "27E8A87A3234A733"
+			tasks: [
+				{
+					id: "2AD7891B87A4E40F"
+					item: "create:smart_chute"
+					type: "item"
+				}
+				{
+					id: "013C0C98BA95EC7E"
+					item: "create:smart_fluid_pipe"
+					type: "item"
+				}
+			]
+			x: 4.4d
+			y: 4.8d
+		}
+		{
+			dependencies: ["6AA2592AEF981FEA"]
+			description: [
+				"机械手是用于模拟玩家操作的作业原件。拥有两个模式，可以使用扳手在两个模式之间切换"
+				"{@pagebreak}"
+				"机械手的默认模式为使用/放置模式，即模拟玩家右键点击。此模式下机械手可以放置方块，或操作门、给羊剪毛等"
+				""
+				"此模式可以使用任何能够在生存模式下使用 / 放置的物品以及方块。"
+				""
+				"可给予工具或物品（魔咒生效，消耗耐久）。给予食物能够对生物喂食。"
+				"{@pagebreak}"
+				"可以模拟玩家的左键行为，如攻击生物、破坏方块等，可以给予武器或工具（魔咒生效，但会消耗耐久）。"
+				""
+				"被机械手杀死的生物会被认为是玩家杀死的，会掉落特定物品和经验。"
+				""
+				"机械手的攻击是蓄满力的，与其工作速度无关。"
+			]
+			id: "1D0A84DE7E7EA80D"
+			tasks: [{
+				id: "095B66CA1E90A9DB"
+				item: "create:deployer"
+				type: "item"
+			}]
+			x: 5.9d
+			y: 4.8d
+		}
+		{
+			dependencies: ["2741A057EA90D489"]
+			id: "4073BA7FAF555F7E"
+			tasks: [{
+				id: "7C2ED1789B786927"
+				item: "create:goggles"
+				type: "item"
+			}]
+			x: 1.4000000000000004d
+			y: -7.2d
+		}
+	]
+	title: "机械动力"
+}

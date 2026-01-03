@@ -1,0 +1,300 @@
+[
+  { 
+    "mob": ["minecraft:zombie"],
+    "persecond": 1.0, 
+    "attempts": 5, 
+    "amount": { 
+      "minimum": 1, 
+      "maximum": 2 
+    }, 
+    "conditions": { 
+      "dimension": "minecraft:overworld", 
+      "mindist": 20, 
+      "maxdist": 60, 
+      "norestrictions": true, 
+      "maxthis": 20,
+      "minheight": 64
+    } 
+  },
+ {
+    "mob": "minecraft:villager",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 2,
+      "maximum": 5
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "inwater": true,
+      "mindist": 5,
+      "maxdist": 20,
+      "minheight": 45,
+      "maxheight": 175,
+      "maxthis": 20
+    }
+  },
+ {
+    "phase": "after_day10",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 3
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day20",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 2,
+      "maximum": 5
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day30",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 3,
+      "maximum": 7
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day40",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 4,
+      "maximum": 8
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day50",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 5,
+      "maximum": 9
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day60",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 6,
+      "maximum": 10
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day70",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 7,
+      "maximum": 11
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day80",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 8,
+      "maximum": 12
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day90",
+    "mobsfrombiome": "monster",
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 9,
+      "maximum": 13
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+{
+"mob": ["zombie_extreme:survial","zombie_extreme:survival","zombie_extreme:murku_force_unit","zombie_extreme:militarysoldier","zombie_extreme:heavy_military","zombie_extreme:bombsuitzombie","zombie_extreme:boomerzombie","zombie_extreme:crawler_zombie","zombie_extreme:drawnedzombie","zombie_extreme:explosive_zombie","zombie_extreme:fast_zombie","zombie_extreme:infected_hazmat","zombie_extreme:infected_spec_ops_soldier","zombie_extreme:infectedperson","zombie_extreme:policezombie","zombie_extreme:radioactive_zombie","zombie_extreme:clicker_zombie","zombie_extreme:infected_bear","zombie_extreme:infected_dog","zombie_extreme:zombie_brute","zombie_extreme:revived","zombie_extreme:soldier_zombie","zombie_extreme:parasite","zombie_extreme:demolisher","zombie_extreme:rat_king","zombie_extreme:zero_patient","zombie_extreme:wastland_spider"],
+"minlight": 7,
+"onjoin": true,
+"result": "deny"
+},
+{
+"mob":"zombie_extreme:bomber",
+"onjoin": true,
+"result": "deny"
+},
+{
+    "phase": "after_day10",
+    "mob": ["zombie_extreme:survial","zombie_extreme:survival"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 1,
+      "maximum": 3
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day20",
+    "mob": ["zombie_extreme:murku_force_unit","zombie_extreme:militarysoldier","zombie_extreme:heavy_military"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 2,
+      "maximum": 5
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day30",
+    "mob": ["zombie_extreme:bombsuitzombie","zombie_extreme:boomerzombie","zombie_extreme:crawler_zombie"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 3,
+      "maximum": 7
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day40",
+    "mob": ["zombie_extreme:drawnedzombie","zombie_extreme:explosive_zombie","zombie_extreme:fast_zombie"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 4,
+      "maximum": 8
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day50",
+    "mob": ["zombie_extreme:infected_hazmat","zombie_extreme:infected_spec_ops_soldier","zombie_extreme:infectedperson"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 5,
+      "maximum": 9
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day60",
+    "mob":["zombie_extreme:policezombie","zombie_extreme:radioactive_zombie","zombie_extreme:clicker_zombie"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 6,
+      "maximum": 10
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day70",
+    "mob": ["zombie_extreme:infected_bear","zombie_extreme:infected_dog","zombie_extreme:zombie_brute"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 7,
+      "maximum": 11
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day80",
+    "mob":["zombie_extreme:revived","zombie_extreme:soldier_zombie","zombie_extreme:parasite"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 8,
+      "maximum": 12
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  },
+ {
+    "phase": "after_day90",
+    "mob":["zombie_extreme:demolisher","zombie_extreme:rat_king","zombie_extreme:zero_patient","zombie_extreme:wastland_spider"],
+    "persecond": 0.5,
+    "attempts": 20,
+    "amount": {
+      "minimum": 9,
+      "maximum": 13
+    },
+    "conditions": {
+      "dimension": "minecraft:overworld",
+      "maxhostile": 100
+    }
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "复",
+        "block": "create:display_board[down\u003dfalse,facing\u003deast,up\u003dtrue,waterlogged\u003dfalse]",
+        "tag": {
+          "Speed": "0.0f",
+          "XSize": 1,
+          "Display0": {
+            "Key": "Default",
+            "Sections": [
+              {
+                "Cycle": "alphabet",
+                "Width": "28.0f"
+              }
+            ]
+          },
+          "YSize": 1,
+          "Display1": {
+            "Key": "Default",
+            "Sections": [
+              {
+                "Cycle": "alphabet",
+                "Width": "28.0f"
+              }
+            ]
+          },
+          "x": 47,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -54,
+          "z": -49,
+          "id": "create:flap_display",
+          "Controller": "0b"
+        }
+      },
+      {
+        "char": "趣",
+        "block": "create:display_board[down\u003dtrue,facing\u003deast,up\u003dfalse,waterlogged\u003dfalse]",
+        "tag": {
+          "Speed": "0.0f",
+          "XSize": 8,
+          "Display2": {
+            "Key": "Default",
+            "Sections": [
+              {
+                "Cycle": "alphabet",
+                "Width": "252.0f"
+              }
+            ]
+          },
+          "Display3": {
+            "Key": "Default",
+            "Sections": [
+              {
+                "Cycle": "alphabet",
+                "Width": "252.0f"
+              }
+            ]
+          },
+          "Controller": "1b",
+          "Display0": {
+            "Key": "Default",
+            "Sections": [
+              {
+                "Cycle": "alphabet",
+                "Width": "252.0f"
+              }
+            ]
+          },
+          "YSize": 2,
+          "Display1": {
+            "Key": "Default",
+            "Sections": [
+              {
+                "Cycle": "alphabet",
+                "Width": "252.0f"
+              }
+            ]
+          },
+          "x": 47,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "z": -48,
+          "id": "create:flap_display"
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc"
+    ],
+    [
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccggggggggg",
+      "cccccccgggggggbb",
+      "cccccccgggggggbb",
+      "cccccccgggggggbb",
+      "cccccccgggggggbb",
+      "cccccccgggggggbb",
+      "cccccccgggggggbb",
+      "cccccccgggggggbb",
+      "cccccccgggggggbb"
+    ],
+    [
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccgggggggdd",
+      "cccccccgggggggda",
+      "cccccccgggggggda",
+      "cccccccgggggggda",
+      "cccccccgggggggda",
+      "cccccccgggggggda",
+      "cccccccgggggggda",
+      "cccccccgggggggda",
+      "cccccccgggggggda"
+    ],
+    [
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccgggggggbb",
+      "cccccccgggggggba",
+      "cccccccgggggggba",
+      "cccccccgggggggba",
+      "cccccccgggggggba",
+      "cccccccgggggggba",
+      "cccccccgggggggba",
+      "cccccccgggggggba",
+      "cccccccgggggggba"
+    ],
+    [
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccgggggggbb",
+      "cccccccgggggggba",
+      "cccccccgggggggb复",
+      "cccccccgggggggb复",
+      "cccccccgggggggb复",
+      "cccccccgggggggb复",
+      "cccccccgggggggb复",
+      "cccccccgggggggb复",
+      "cccccccgggggggb复"
+    ],
+    [
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccccccccccc",
+      "cccccccgggggggbb",
+      "cccccccgggggggba",
+      "cccccccgggggggb趣",
+      "cccccccgggggggb趣",
+      "cccccccgggggggb趣",
+      "cccccccgggggggb趣",
+      "cccccccgggggggb趣",
+      "cccccccgggggggb趣",
+      "cccccccgggggggb趣"
+    ]
+  ]
+}

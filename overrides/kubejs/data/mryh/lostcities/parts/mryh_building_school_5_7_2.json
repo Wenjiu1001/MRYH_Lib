@@ -1,0 +1,525 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:quartz_bricks"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "z",
+        "block": "biomesoplenty:willow_vine[east\u003dtrue,north\u003dfalse,south\u003dfalse,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "Ү",
+        "block": "biomesoplenty:willow_vine[east\u003dfalse,north\u003dtrue,south\u003dfalse,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "潭",
+        "block": "doomsday_decoration:rightescalator[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "片",
+        "block": "doomsday_decoration:guardrail[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "迳",
+        "block": "minecraft:dark_oak_door[facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dfalse]"
+      },
+      {
+        "char": "M",
+        "block": "refurbished_furniture:oak_chair[facing\u003dnorth,tucked\u003dfalse]"
+      },
+      {
+        "char": "己",
+        "mob": "mryh:mob_school",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "zombie_extreme:runner"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 569,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -41,
+          "z": 218,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "厕",
+        "loot": "mryh:chest_loot_school",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dnorth,left\u003dtrue,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 502,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -48,
+          "Items": [],
+          "z": 246,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "悦",
+        "loot": "mryh:chest_loot_school",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dnorth,left\u003dtrue,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 526,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -49,
+          "Items": [],
+          "z": 312,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "绵",
+        "loot": "mryh:chest_loot_school",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dnorth,left\u003dfalse,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 523,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -44,
+          "Items": [],
+          "z": 320,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "R",
+        "block": "doomsday_decoration:guardrail[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "慕",
+        "block": "doomsday_decoration:blood[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "嗨",
+        "block": "refurbished_furniture:oak_desk[facing\u003dsouth,left\u003dfalse,right\u003dtrue]"
+      },
+      {
+        "char": "彬",
+        "block": "refurbished_furniture:oak_desk[facing\u003dsouth,left\u003dtrue,right\u003dfalse]"
+      },
+      {
+        "char": "则",
+        "block": "refurbished_furniture:oak_chair[facing\u003dwest,tucked\u003dfalse]"
+      },
+      {
+        "char": "衫",
+        "block": "refurbished_furniture:oak_desk[facing\u003dsouth,left\u003dfalse,right\u003dfalse]"
+      },
+      {
+        "char": "妳",
+        "block": "refurbished_furniture:oak_chair[facing\u003dsouth,tucked\u003dfalse]"
+      },
+      {
+        "char": "铺",
+        "block": "refurbished_furniture:oak_desk[facing\u003dsouth,left\u003dtrue,right\u003dtrue]"
+      },
+      {
+        "char": "繁",
+        "block": "doomsday_decoration:blood[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "傀",
+        "block": "doomsday_decoration:remains_666[facing\u003dwest]"
+      },
+      {
+        "char": "郁",
+        "block": "refurbished_furniture:oak_desk[facing\u003dnorth,left\u003dtrue,right\u003dtrue]"
+      },
+      {
+        "char": "齿",
+        "block": "refurbished_furniture:oak_desk[facing\u003dnorth,left\u003dfalse,right\u003dtrue]"
+      },
+      {
+        "char": "隅",
+        "block": "minecraft:dark_oak_door[facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "毁",
+        "loot": "mryh:chest_loot_school",
+        "block": "apocalypsenow:trash_bin",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 584,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -42,
+          "Items": [],
+          "z": 222,
+          "id": "apocalypsenow:trash_bin"
+        }
+      },
+      {
+        "char": "卅",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:trashcan_3[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 482,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": 304,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "濑",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:trashcan_2[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 519,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -49,
+          "Items": [],
+          "z": 332,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "澡",
+        "block": "doomsday_decoration:trashbag_3[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "兔",
+        "block": "biomesoplenty:webbing[down\u003dtrue,east\u003dfalse,north\u003dfalse,south\u003dfalse,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "捕",
+        "block": "doomsday_decoration:blood[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "践",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d22]"
+      },
+      {
+        "char": "污",
+        "block": "minecraft:dark_oak_door[facing\u003deast,half\u003dupper,hinge\u003dleft,open\u003dtrue,powered\u003dfalse]"
+      },
+      {
+        "char": "倦",
+        "block": "doomsday_decoration:blackboard_7[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "仪",
+        "block": "doomsday_decoration:blackboard_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "尸",
+        "block": "doomsday_decoration:blackboard_6[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "y",
+        "block": "create:vertical_framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "熬",
+        "block": "doomsday_decoration:bookpile_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "嚷",
+        "block": "doomsday_decoration:jar[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "摔",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "汗",
+        "block": "doomsday_decoration:bookpile[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "搜",
+        "block": "doomsday_decoration:bookpile_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "诫",
+        "block": "minecraft:dark_oak_door[facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "漠",
+        "block": "doomsday_decoration:blackboard_6[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "伸",
+        "block": "doomsday_decoration:blackboard_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "滥",
+        "block": "doomsday_decoration:blackboard_7[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "迈",
+        "block": "biomesoplenty:webbing[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dfalse,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "0",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "总",
+        "block": "biomesoplenty:hanging_cobweb_strand"
+      },
+      {
+        "char": "盒",
+        "block": "doomsday_decoration:blackboard_8[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "勒",
+        "block": "doomsday_decoration:blackboard_3[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "虫",
+        "block": "doomsday_decoration:blackboard_9[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "蕃",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d19]"
+      },
+      {
+        "char": "措",
+        "block": "doomsday_decoration:blackboard_9[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "喇",
+        "block": "doomsday_decoration:blackboard_3[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "腰",
+        "block": "doomsday_decoration:blackboard_8[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "壮",
+        "block": "doomsday_decoration:fluorescentlamp_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "胶",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d13]"
+      },
+      {
+        "char": "Ұ",
+        "block": "create:polished_cut_calcite_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "强",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "稿",
+        "block": "doomsday_decoration:fluorescentlamp_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "档",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "苑",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d18]"
+      },
+      {
+        "char": "相",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "霍",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d12]"
+      },
+      {
+        "char": "霜",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d7]"
+      },
+      {
+        "char": "脏",
+        "block": "biomesoplenty:webbing[down\u003dfalse,east\u003dfalse,north\u003dfalse,south\u003dfalse,up\u003dtrue,west\u003dfalse]"
+      },
+      {
+        "char": "楠",
+        "block": "doomsday_decoration:roundlamps[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "偕",
+        "block": "doomsday_decoration:roundlamps_3[facing\u003dwest,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "ffffeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aazfeieeeeeeeeei",
+      "aazfeieeeeeeeeei",
+      "aazieiiiiiiiiiii",
+      "aaaҮeeeeeeeeeeee",
+      "aaaaaeeeeeeeeeee",
+      "aaaaaaeeeeeeeeee",
+      "aaaaaaeeeeeeeeee"
+    ],
+    [
+      "潭片片aa迳Ma己厕悦绵aaaf",
+      "aaaRafaaaMMMaMMf",
+      "aaaRaf慕aaa嗨彬a嗨彬f",
+      "aaaRaf则a慕aMMaMMf",
+      "aaaRafaaaaa衫a嗨彬f",
+      "aaaRafa妳aaaM慕MMf",
+      "aaaRaf衫aa嗨铺彬a嗨彬f",
+      "aaaRafaa繁aaaaa傀f",
+      "aaaRa迳aaa厕郁齿aaaf",
+      "aazRa隅aaaa妳aaaaf",
+      "aazRafaaaaaaaa毁f",
+      "aazfafffffffffff",
+      "aaaҮaa卅濑澡a兔aaaaf",
+      "aaaaaaaaaaaaaaaf",
+      "aaaaaaaaaaaaaaaf",
+      "aaaaaa捕aaa兔aaa践f"
+    ],
+    [
+      "aaaaa污aa倦仪仪仪尸aad",
+      "aaaaadaaaaaaaaay",
+      "aaaaaaaaaaa熬a熬ay",
+      "aaaaaaaaaaaaaaay",
+      "aaaaaaaaaaaaaa嚷d",
+      "aaaaa摔aaaaaaaaay",
+      "aaaaayaaa汗a搜aaay",
+      "aaaaadaaaaaaaaad",
+      "aaaaa污aaa搜aaaaay",
+      "aazaa诫aaaaaaaaay",
+      "aazaadaa漠伸伸伸滥aad",
+      "aazdaddddddddddd",
+      "aaaҮaaaaaa迈aaaay",
+      "aaaaaaaaaaaaaaa0",
+      "aaaaaaaaaaaaaaa0",
+      "aaaaaaaaaaaaaa总0"
+    ],
+    [
+      "aaaaafaa盒勒勒勒虫aad",
+      "aaaaadaaaaaaaaay",
+      "aaaaaaaaaaaaaaay",
+      "aaaaaaaaaaaaaaay",
+      "aaaaa摔aaaa蕃aaaad",
+      "aaaaa0aaaaaaaaay",
+      "aaaaayaaaaaaaaay",
+      "aaaaadaaaaaaaaad",
+      "aaaaafaaaaaaaaay",
+      "aazaafaaaaaaaaay",
+      "aazaadaa措喇喇喇腰aad",
+      "aazdaddddddddddd",
+      "aaaҮaaaaa迈aaaaay",
+      "aaaaaaaaaaaaaaa0",
+      "aaaaaaaaaaaaaaa0",
+      "aaaaaaaaaaaaaa总0"
+    ],
+    [
+      "aaaa壮daaaaaaaa胶d",
+      "aaaaadaaaaaaaaad",
+      "aaaaadҰҰҰҰҰҰҰҰҰd",
+      "aaaaadaa强稿a档档aad",
+      "aaaaadaaa苑总aaaad",
+      "aaaaadaaaaaaaaad",
+      "aaaaadҰҰҰҰҰҰҰҰҰd",
+      "aaaaadaa强强a档档aad",
+      "aaaa相daaaaaaaaad",
+      "aaza相d胶aaa霍aaaad",
+      "aazaadaaaaaaaa霜d",
+      "aazdaddddddddddd",
+      "aaaaaaaaaaa迈aaad",
+      "aaaaaaaaaaa脏aaad",
+      "aaaaaa楠aaaa脏a偕ad",
+      "aaaaaaaaaaaaaa总d"
+    ],
+    [
+      "ffffeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aaafeieeeeeeeeei",
+      "aazfeieeeeeeeeei",
+      "aazfeieeeeeeeeei",
+      "aazieiiiiiiiiiii",
+      "aaafaeeeeeeeeeei",
+      "aaafaaeeeeeeeeei",
+      "aaaaaaeeeeeeeeei",
+      "aaaaaaeeeeeeeeei"
+    ]
+  ]
+}

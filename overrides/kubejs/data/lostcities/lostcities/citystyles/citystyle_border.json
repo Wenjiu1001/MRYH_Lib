@@ -1,0 +1,79 @@
+{
+  "style": "standard_border",
+  "inherit": "citystyle_common",
+  "buildingsettings": {
+    "maxfloors": 1,
+    "maxcellars": 1,
+    "buildingchance": 0.2
+  },
+  "streetblocks": {
+    "border": "y",
+    "wall": "w",
+    "street": "S",
+    "streetbase": "b",
+    "streetvariant": "B"
+  },
+  "parkblocks": {
+    "elevation": "x"
+  },
+  "corridorblocks": {
+    "roof": "x",
+    "glass": "+"
+  },
+  "railblocks": {
+    "railmain": "y"
+  },
+  "sphereblocks": {
+    "glass": "Z",
+    "border": "9",
+    "inner": "b"
+  },
+  "selectors": {
+    "buildings": [],
+    "multibuildings": [],
+    "bridges": [
+      {
+        "factor": 0.5,
+        "value": "bridge_open"
+      },
+      {
+        "factor": 0.5,
+        "value": "bridge_covered"
+      }
+    ],
+    "fronts": [
+      {
+        "factor": 0.01,
+        "value": "mryh:t"
+      }
+    ],
+    "stairs": [
+      {
+        "factor": 0.01,
+        "value": "mryh:stair"
+      }
+    ],
+    "fountains": [
+      {
+        "factor": 0.01,
+        "value": "mryh:t"
+      }
+    ],
+    "parks": [
+      {
+        "factor": 0.01,
+        "value": "mryh:t"
+      }
+    ],
+    "raildungeons": [
+      {
+        "factor": 1.0,
+        "value": "rail_dungeon1"
+      },
+      {
+        "factor": 1.0,
+        "value": "rail_dungeon2"
+      }
+    ]
+  }
+}

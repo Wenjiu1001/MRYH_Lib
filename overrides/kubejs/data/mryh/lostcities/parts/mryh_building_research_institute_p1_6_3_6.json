@@ -1,0 +1,216 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "j",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:chain[axis\u003dy,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "篇",
+        "block": "create:belt[casing\u003dfalse,facing\u003dsouth,part\u003dmiddle,slope\u003dvertical,waterlogged\u003dfalse]",
+        "tag": {
+          "Speed": "0.0f",
+          "IsController": "0b",
+          "Length": 20,
+          "x": 245,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "Index": 1,
+          "z": -60,
+          "id": "create:belt",
+          "Controller": {
+            "X": 245,
+            "Y": -52,
+            "Z": -60
+          },
+          "Casing": "NONE",
+          "Covered": "0b"
+        }
+      },
+      {
+        "char": "c",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:quartz_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ю",
+        "block": "minecraft:quartz_slab[type\u003ddouble,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "精",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "zombie_extreme:boomer"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 244,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -21,
+          "z": -69,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bbbbbbeaaaaaaaaa",
+      "bbbbbjeaaaaaaaaa",
+      "eeeeeeeaaaaaaaaa",
+      "bobbbjeaaaaaaaaa",
+      "bbbbb篇eaaaaaaaaa",
+      "bbobbbeaaaaaaaaa",
+      "bbbbbbeaaaaaaaaa",
+      "bbbbbjeaaaaaaaaa",
+      "eeeeeeeaaaaaaaaa",
+      "bbbbbeaaaaaaaaaa",
+      "bbbbbeaaaaaaaaaa",
+      "cccbbeaaaaaaaaaa",
+      "qЮrbbeaaaaaaaaaa",
+      "qЮrbbeaaaaaaaaaa",
+      "eeeeeaaaaaaaaaaa",
+      "bbbbeaaaaaaaaaaa"
+    ],
+    [
+      "bbbbbbcaaaaaaaaa",
+      "bbbbbjcaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "bobbbjcaaaaaaaaa",
+      "bbbbb篇caaaaaaaaa",
+      "bbobbbcaaaaaaaaa",
+      "bbbbbbcaaaaaaaaa",
+      "bbbbbjcaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "bbbbrcaaaaaaaaaa",
+      "bbbbrcaaaaaaaaaa",
+      "ccccrcaaaaaaaaaa",
+      "bbqЮrcaaaaaaaaaa",
+      "bbqЮrcaaaaaaaaaa",
+      "cccccaaaaaaaaaaa",
+      "bbbbcaaaaaaaaaaa"
+    ],
+    [
+      "bbbbbbcaaaaaaaaa",
+      "bbbbbjcaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "bobbbjcaaaaaaaaa",
+      "bbbbb篇caaaaaaaaa",
+      "bbobbbcaaaaaaaaa",
+      "bbbbbbcaaaaaaaaa",
+      "bbbbbjcaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "bbrЮqcaaaaaaaaaa",
+      "bbrЮqcaaaaaaaaaa",
+      "ccccqcaaaaaaaaaa",
+      "bbbbqcaaaaaaaaaa",
+      "bbbbqcaaaaaaaaaa",
+      "cccccaaaaaaaaaaa",
+      "bbbbcaaaaaaaaaaa"
+    ],
+    [
+      "bbbbbbcaaaaaaaaa",
+      "bbbbbjcaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "bobbbjcaaaaaaaaa",
+      "bbbbb篇caaaaaaaaa",
+      "bbobbbcaaaaaaaaa",
+      "bbbbbbcaaaaaaaaa",
+      "bbbbbjcaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "rЮqbbcaaaaaaaaaa",
+      "rЮqbbcaaaaaaaaaa",
+      "cccbbcaaaaaaaaaa",
+      "bbbbbcaaaaaaaaaa",
+      "bbbbbcaaaaaaaaaa",
+      "cccccaaaaaaaaaaa",
+      "bbbbcaaaaaaaaaaa"
+    ],
+    [
+      "bbbbbbfaaaaaaaaa",
+      "bbbbbjfaaaaaaaaa",
+      "ccccccfaaaaaaaaa",
+      "bobbbjfaaaaaaaaa",
+      "bbbbb篇faaaaaaaaa",
+      "bbobbbfaaaaaaaaa",
+      "bbbbbbfaaaaaaaaa",
+      "bbbbbjfaaaaaaaaa",
+      "ccccccfaaaaaaaaa",
+      "qbbbbfaaaaaaaaaa",
+      "qbbbbfaaaaaaaaaa",
+      "cccbbfaaaaaaaaaa",
+      "bbbbbfaaaaaaaaaa",
+      "bbbbbfaaaaaaaaaa",
+      "ccccfaaaaaaaaaaa",
+      "bbb精faaaaaaaaaaa"
+    ],
+    [
+      "bbbbbbfaaaaaaaaa",
+      "bbbbbjfaaaaaaaaa",
+      "ccccccfaaaaaaaaa",
+      "bobbbjfaaaaaaaaa",
+      "bbbbb篇faaaaaaaaa",
+      "bbobbbfaaaaaaaaa",
+      "bbbbbbfaaaaaaaaa",
+      "bbbbbjfaaaaaaaaa",
+      "ccccccfaaaaaaaaa",
+      "bbbbbfaaaaaaaaaa",
+      "bbbbbfaaaaaaaaaa",
+      "cccbbfaaaaaaaaaa",
+      "cbbbbfaaaaaaaaaa",
+      "cbbbbfaaaaaaaaaa",
+      "ccccfaaaaaaaaaaa",
+      "ccccfaaaaaaaaaaa"
+    ]
+  ]
+}

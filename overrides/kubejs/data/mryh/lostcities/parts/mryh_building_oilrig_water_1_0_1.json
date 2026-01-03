@@ -1,0 +1,230 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "药",
+        "block": "create:polished_cut_calcite_wall[east\u003dnone,north\u003dlow,south\u003dlow,up\u003dfalse,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "咧",
+        "block": "immersiveengineering:steel_slope[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 1,
+          "x": 513,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -55,
+          "z": -105,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "亲",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "现",
+        "block": "immersiveengineering:steel_slope[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": 514,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -52,
+          "z": -109,
+          "totalLength": 1,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "福",
+        "block": "immersiveengineering:steel_slope[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": 577,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -56,
+          "z": -104,
+          "totalLength": 3,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "1b"
+        }
+      },
+      {
+        "char": "益",
+        "block": "immersiveengineering:steel_slope[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": 513,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -28,
+          "z": -98,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "1b"
+        }
+      },
+      {
+        "char": "恨",
+        "block": "immersiveengineering:steel_scaffolding_grate_top[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "绿",
+        "block": "minecraft:polished_andesite_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "玉",
+        "block": "minecraft:polished_deepslate_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "街",
+        "block": "doomsday_decoration:ironstaircase[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "聚",
+        "block": "doomsday_decoration:escalator[facing\u003deast,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "aaaaadaaaaaaaada",
+      "     药        药 ",
+      "     药        药 ",
+      "咧咧亲  药        药 ",
+      "  现  药        药 ",
+      "  现  药        药 ",
+      "  现  药        药 ",
+      "     药        药 ",
+      "     药        药 ",
+      "     药        药 ",
+      "咧咧亲  药        药 ",
+      "     药        药 "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "福 福             ",
+      "aaaaadaaaaaaaada",
+      "                ",
+      "                ",
+      "益益亲             ",
+      "  福             ",
+      "  福             ",
+      "  福             ",
+      "  现             ",
+      "  现             ",
+      "  现             ",
+      "益益亲             ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "福 福             ",
+      "现 现             ",
+      "aaaaadaaaaaaaada",
+      "                ",
+      "                ",
+      "益益亲             ",
+      "                ",
+      "                ",
+      "                ",
+      "  福             ",
+      "  福             ",
+      "  福             ",
+      "益益亲             ",
+      "                "
+    ],
+    [
+      "                ",
+      "恨恨恨             ",
+      "恨恨恨             ",
+      "                ",
+      "aaaa绿玉绿绿绿绿绿绿绿绿玉绿",
+      "aaaaadaaaaaaaada",
+      "    adaaaaaaaada",
+      "咧咧亲 adaaaaaaaada",
+      "    adaaaaaaaada",
+      "    adaaaaaaaada",
+      "    adaaaaaaaada",
+      "  福 adaaaaaaaada",
+      "  福 adaaaaaaaada",
+      "  福 adaaaaaaaada",
+      "咧咧亲 adaaaaaaaada",
+      "    adaaaaaaaada"
+    ],
+    [
+      "                ",
+      "                ",
+      "街               ",
+      "                ",
+      "aaaa            ",
+      "aaaaa           ",
+      "    aa          ",
+      "咧咧亲 aa          ",
+      "  福 aa          ",
+      "  福 aa          ",
+      "  福 aa          ",
+      "  现 aa          ",
+      "  现 aa          ",
+      "  现 aa          ",
+      "咧咧亲 aa          ",
+      "    aa          "
+    ],
+    [
+      "                ",
+      "                ",
+      "聚               ",
+      "                ",
+      "aaaa            ",
+      "aaaaa           ",
+      "    aa          ",
+      "益益亲 aa          ",
+      "  现 aa          ",
+      "  现 aa          ",
+      "  现 aa          ",
+      "    aa          ",
+      "    aa          ",
+      "    aa          ",
+      "益益亲 aa          ",
+      "    aa          "
+    ]
+  ]
+}

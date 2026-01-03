@@ -1,0 +1,88 @@
+{
+    "armorSetName": "firemen",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:fire_figther_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:fire_figther_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:fire_figther_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:fire_figther_boots",
+        "mixAndMatch": []
+    },
+    "mainHand": {
+        "itemKey": "apocalypsenow:fire_axe",
+        "mixAndMatch": [
+            "apocalypsenow:wooden_fire_axe",
+            "zombie_extreme:fireaxe",
+            "zombiekit:fire_axe",
+            "zombiekit:netherite_fire_axe",
+            "marbledsarsenal:fire_axe"
+        ]
+    },
+    "partialBonusRequiredAmount": 4,
+    "partialSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:fire_resistance",
+            "value": 2.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.firemen.1",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 5,
+            "modifierUUID": "3beb5d44-c390-446b-b00a-741b13897902",
+            "description": "tooltips.mryh.armor.firemen.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:strength",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.firemen.3",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.firemen.4",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.attack_damage",
+            "value": 0.5,
+            "modifierUUID": "9019971d-c252-4e70-9142-8027f5d91a41",
+            "description": "tooltips.mryh.armor.firemen.5",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.firemen"
+    ]
+}

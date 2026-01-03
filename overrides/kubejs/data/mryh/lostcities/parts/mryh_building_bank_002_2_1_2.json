@@ -1,0 +1,227 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "尽",
+        "block": "create:display_board[down\u003dfalse,facing\u003dnorth,up\u003dfalse,waterlogged\u003dfalse]",
+        "tag": {
+          "Speed": "0.0f",
+          "XSize": 15,
+          "Display0": {
+            "Key": "Default",
+            "Sections": [
+              {
+                "Cycle": "alphabet",
+                "Width": "476.0f"
+              }
+            ]
+          },
+          "YSize": 1,
+          "Display1": {
+            "Key": "Default",
+            "Sections": [
+              {
+                "Cycle": "alphabet",
+                "Width": "476.0f"
+              }
+            ]
+          },
+          "x": 357,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -48,
+          "z": -357,
+          "id": "create:flap_display",
+          "Controller": "1b"
+        }
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "f",
+        "block": "create:vertical_framed_glass"
+      },
+      {
+        "char": "d",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "军",
+        "block": "doomsday_decoration:rightescalator[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "造",
+        "block": "minecraft:quartz_stairs[facing\u003dsouth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "权",
+        "block": "minecraft:quartz_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "q",
+        "block": "minecraft:lime_terracotta"
+      },
+      {
+        "char": "验",
+        "block": "minecraft:quartz_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ц",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "破",
+        "block": "doomsday_decoration:escalator[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "眼",
+        "block": "minecraft:quartz_stairs[facing\u003dnorth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "世",
+        "block": "doomsday_decoration:cornerguardrail[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "品",
+        "block": "doomsday_decoration:guardrail[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "t",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "尽aaaaaabababbbaa",
+      "nnnnfdddfdddfbba",
+      "bbbaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaafa",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaafa",
+      "aaaccaaabbbbbbna",
+      "aaaccaaabaabaana",
+      "aaaaaaaabaabaana",
+      "aaaaaaa军baabaana",
+      "aaaaaa造权baabaana"
+    ],
+    [
+      "qqqqaaabababbbaa",
+      "dfddfdddfdddfbba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaafa",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaafa",
+      "aaaccaaaccccccca",
+      "aaaccaaacaacaaca",
+      "aaaaaaaacaacaaca",
+      "aaaaaa造acaacaaca",
+      "aaaaaa验军caacaaca"
+    ],
+    [
+      "bbbbaaabababbbaa",
+      "dfddfdddfdddfbba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaafa",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaafa",
+      "aaaccaaabbbbbbba",
+      "aaaccaЦЦbaabaaba",
+      "aaaaaa造abaabaaba",
+      "aaaaaa验abaabaaba",
+      "aaaaaa破abaabaaba"
+    ],
+    [
+      "bbbbaaabababbbaa",
+      "dfddfdddfdddfbba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaafa",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaafa",
+      "aaabbaaabbbbbbba",
+      "aaabbabbbaabaaba",
+      "aaaaaa验眼baabaaba",
+      "aaaaaa破abaabaaba",
+      "aaaaaaaabaabaaba"
+    ],
+    [
+      "aaaaaaabababbbaa",
+      "dfddfdddfdddfbba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaafa",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaada",
+      "aaaaaaaaaaaaaafa",
+      "aaabbaaabbbbbbba",
+      "aaabba世品baabaaba",
+      "aaaaaa破权baabaaba",
+      "aaaaaaa眼baabaaba",
+      "aaaaaaaabaabaaba"
+    ],
+    [
+      "aaaaaaabababbbaa",
+      "bbbbbbbbbbbbbbba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaattaaaattaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaattaaaattaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaabbaaabbbbbbba",
+      "aaabbaaabaabaaba",
+      "aaaaЦЦa军baabaaba",
+      "aaaaaaa权baabaaba",
+      "aaaaaaa眼baabaaba"
+    ]
+  ]
+}

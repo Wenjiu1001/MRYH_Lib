@@ -1,0 +1,585 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "7F02458181B2038D"
+	group: "17E387F90B228EC1"
+	id: "7F02458181B2038D"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			dependencies: ["65E6800D8AA4BF3B"]
+			icon: "immersiveengineering:drillhead_steel"
+			id: "3D7FC4F41B660DD6"
+			size: 1.5d
+			subtitle: "&f你好铁子我是矿石商皮特。因为病毒的原因我商店里的矿石存量不够了，不过如果你愿意花钱我能帮你&a采集矿物&f并烧炼完后给你"
+			tasks: [{
+				id: "5ADDB1BC97F555B2"
+				type: "checkmark"
+			}]
+			title: "&b矿石商"
+			x: -3.1500000000000004d
+			y: -1.35d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3D7FC4F41B660DD6"]
+			icon: {
+				Count: 1
+				id: "minecraft:stone_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "289AAD993B2C1950"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41268BBA04C562F1"
+				table_id: 6386426334770991958L
+				team_reward: true
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 5L
+				id: "316BC5BCB2C4DF15"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-表层"
+			x: -0.8d
+			y: -2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"3D7FC4F41B660DD6"
+				"2B02105EF7863886"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:stone_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "223A72848D9ED0E6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3A61BA23DF30F117"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6204C783ABE1DB22"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "50DEEDAC057E7347"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "360BE0EDF025344D"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5BB66A3B75DCED02"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 23L
+				id: "0149B23B911A01CF"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-表层（x5)"
+			x: 0.2d
+			y: -2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"3D7FC4F41B660DD6"
+				"2B02105EF7863886"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:stone_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "04175CFF93C6986D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7F2270FA73AF8618"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7AE145687B523F45"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B61CE54766AE4A1"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FB4EB9CE2E1768A"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78A61F6075BEC256"
+					table_id: 6386426334770991958L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E5EFF30C8EC03B4"
+					table_id: 6386426334770991958L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F8A259AEA73329D"
+					table_id: 6386426334770991958L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "170C266E51E1ECDA"
+					table_id: 6386426334770991958L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5FD27EB79D1A57FD"
+					table_id: 6386426334770991958L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FA922F6934CB8FF"
+					table_id: 6386426334770991958L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 45L
+				id: "2148837088B963DA"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-表层（x10)"
+			x: 1.2d
+			y: -2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"3D7FC4F41B660DD6"
+				"2B02105EF7863886"
+				"322E151A4C8418DA"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1BDEA4C92116FE79"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B6668F6805DBC34"
+				table_id: 1193564985409590261L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 7L
+				id: "63A75CFF0AEE8BEC"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-中层"
+			x: -0.8d
+			y: -1.3d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"3D7FC4F41B660DD6"
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"322E151A4C8418DA"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6CC26291EED41717"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "218FEC067129695F"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A2964D2504CE150"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57B31FBD5A1CEDF5"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4EC17317B4ABB14F"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "046480AC4572C18A"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "6052A90491866470"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-中层(x5)"
+			x: 0.19999999999999996d
+			y: -1.3d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"3D7FC4F41B660DD6"
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"322E151A4C8418DA"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0A8A91112A3F28E8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2D1B8B0400EE3812"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "73DD4DEC045D8CCD"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1617A479197EC60E"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D7B9798070C720C"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1BD1C169BB881C30"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78B098999572835D"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51D22A75ED3DC91E"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F2CFF0355BE0067"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "60B763E0DCA7D02B"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "042D3D6D21A3EAD1"
+					table_id: 1193564985409590261L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 59L
+				id: "0A3EC0D111E926A8"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-中层(x10)"
+			x: 1.2d
+			y: -1.3d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"3D7FC4F41B660DD6"
+				"2B02105EF7863886"
+				"322E151A4C8418DA"
+				"17041EA558F2D510"
+				"106B9602B10E1A10"
+			]
+			icon: "create:mechanical_drill"
+			id: "0C62FDED06348DFB"
+			rewards: [{
+				icon: "create:mechanical_drill"
+				id: "37C6A79D4B1F49E6"
+				table_id: 4327625748582789488L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 9L
+				id: "3F819670ADBC8C19"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-深层"
+			x: -0.8d
+			y: -0.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"3D7FC4F41B660DD6"
+				"2B02105EF7863886"
+				"322E151A4C8418DA"
+				"17041EA558F2D510"
+				"106B9602B10E1A10"
+			]
+			icon: "create:mechanical_drill"
+			id: "6CBEA19B28C3D47F"
+			rewards: [
+				{
+					icon: "create:mechanical_drill"
+					id: "17E1F7C44BE2ADF6"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "1EEC971BA7E452DA"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "0CF9FB23ABB8CD93"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "1989CFCFBFBECDBB"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "1FB5442E28AC9903"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "69E4F0AC5E591A6C"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-深层(x5)"
+			x: 0.2d
+			y: -0.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"3D7FC4F41B660DD6"
+				"2B02105EF7863886"
+				"322E151A4C8418DA"
+				"17041EA558F2D510"
+				"106B9602B10E1A10"
+			]
+			icon: "create:mechanical_drill"
+			id: "631106E27238E312"
+			rewards: [
+				{
+					icon: "create:mechanical_drill"
+					id: "69E0D0085AF102B0"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "1015A870E2ED35F9"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "3FEC6B9C9B5592C2"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "35C4C905A9EA96A1"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "587B230F6E3EA584"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "373768509F081FAD"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "7884C7315DBECFE7"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "4C8358FB069D4DC7"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "62CA7381388845E7"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					icon: "create:mechanical_drill"
+					id: "3DF88733A3522C92"
+					table_id: 4327625748582789488L
+					team_reward: true
+					type: "random"
+				}
+				{
+					count: 20
+					id: "0FAE82C7C59B0C45"
+					item: "minecraft:diamond"
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 10
+					id: "6A0C6B0C69EFF0B1"
+					item: "minecraft:emerald"
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 75L
+				id: "02F1A894AFFFAA98"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a矿物采集-深层(x10)"
+			x: 1.2d
+			y: -0.1d
+		}
+	]
+	title: "矿场"
+}

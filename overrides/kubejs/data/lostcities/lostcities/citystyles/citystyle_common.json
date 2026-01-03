@@ -1,0 +1,1057 @@
+{
+  "inherit": "citystyle_config",
+  "stuff_tags": [
+    "rubble"
+  ],
+  "streetblocks": {
+    "border": "y",
+    "wall": "w",
+    "street": "S",
+    "streetbase": "b",
+    "streetvariant": "B",
+    "parts": {
+      "all": [
+        "mryh:mryh_base_street_all"
+      ],
+      "t": [
+        "mryh:mryh_base_street_t"
+      ],
+      "straight": [
+        "mryh:mryh_base_street_straight"
+      ],
+      "bend": [
+        "mryh:mryh_base_street_bend"
+      ],
+      "end": [
+        "mryh:mryh_base_street_end"
+      ],
+      "none": [
+        "mryh:mryh_base_street_none"
+      ],
+      "full": [
+        "mryh:mryh_base_street_full"
+      ]
+    }
+  },
+  "parkblocks": {
+    "elevation": "x"
+  },
+  "corridorblocks": {
+    "roof": "x",
+    "glass": "+"
+  },
+  "railblocks": {
+    "railmain": "y"
+  },
+  "sphereblocks": {
+    "glass": "Z",
+    "border": "9",
+    "inner": "b"
+  },
+  "selectors": {
+    "buildings": [
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_1_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_101_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_101_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_101_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_201_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_201_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_201_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_201_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_202_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_202_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_202_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_202_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_203_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_203_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_203_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_203_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_301_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_301_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_301_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_301_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_302_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_302_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_302_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_302_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_303_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_303_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_303_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_303_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_501_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_501_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_501_north_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_501_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_502_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_502_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_502_north_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_502_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_503_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_503_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_503_north_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_503_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_601_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_601_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_601_north_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_601_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_701_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_701_north_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_701_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_701_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_702_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_702_north_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_702_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_702_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_703_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_703_north_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_703_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_703_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_801_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_801_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_801_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_801_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_802_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_802_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_802_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_802_west_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_803_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_803_east_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_803_south_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_803_west_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_01_east_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_01_north_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_01_north_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_01_south_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_01_south_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_01_west_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_02_east_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_02_east_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_02_north_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_02_north_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_02_south_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_02_south_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_02_west_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_02_west_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_03_east_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_03_east_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_03_north_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_03_north_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_03_south_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_03_west_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_03_west_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_04_east_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_04_east_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_04_north_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_04_north_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_04_south_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_04_south_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_04_west_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_04_west_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_05_east_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_05_east_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_05_north_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_05_north_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_05_south_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_05_west_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_05_west_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_06_east_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_06_east_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_06_north_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_06_north_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_06_south_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_06_south_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_06_west_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_06_west_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_07_east_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_07_east_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_07_north_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_07_north_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_07_south_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_07_south_break_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_07_west_all_0_0"
+      },
+      {
+        "factor": 4,
+        "value": "mryh:mryh_building_skyscraper_dn_07_west_break_0_0"
+      }
+    ],
+    "multibuildings": [
+      {
+        "factor": 50,
+        "value": "mryh:mryh_building_library_dn_101"
+      },
+      {
+        "factor": 50,
+        "value": "mryh:mryh_building_library_dn_102"
+      },
+      {
+        "factor": 40,
+        "value": "mryh:mryh_building_police_station_002_break"
+      },
+      {
+        "factor": 40,
+        "value": "mryh:mryh_building_police_station_002"
+      },
+      {
+        "factor": 50,
+        "value": "mryh:mryh_building_mall_001_break"
+      },
+      {
+        "factor": 50,
+        "value": "mryh:mryh_building_mall_001"
+      },
+      {
+        "factor": 80,
+        "value": "mryh:mryh_building_hospital_safe"
+      },
+      {
+        "factor": 80,
+        "value": "mryh:mryh_building_hospital"
+      },
+      {
+        "factor": 100,
+        "value": "mryh:mryh_building_bank_002"
+      },
+      {
+        "factor": 40,
+        "value": "mryh:mryh_building_firehouse_dn_101"
+      },
+      {
+        "factor": 40,
+        "value": "mryh:mryh_building_firehouse_dn_102"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_beacon"
+      },
+      {
+        "factor": 100,
+        "value": "mryh:mryh_building_school"
+      },
+      {
+        "factor": 100,
+        "value": "mryh:mryh_building_school_safe"
+      },
+      {
+        "factor": 60,
+        "value": "mryh:mryh_building_bazaar_dn_101"
+      },
+      {
+        "factor": 60,
+        "value": "mryh:mryh_building_bazaar_dn_102"
+      },
+      {
+        "factor": 15,
+        "value": "mryh:mryh_building_aprtment_008_break"
+      },
+      {
+        "factor": 15,
+        "value": "mryh:mryh_building_aprtment_008"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_skyscraper_dn_03_south_all"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_skyscraper_dn_05_south_all"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_skyscraper_dn_101"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_skyscraper_dn_201"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_skyscraper_dn_301"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_skyscraper_dn_401"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_skyscraper_dn_501"
+      },
+      {
+        "factor": 20,
+        "value": "mryh:mryh_building_skyscraper_dn_601"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_401"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_401_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_401_north"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_401_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_202"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_202_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_202_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_202_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_201"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_201_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_201_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_201_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_102"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_102_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_102_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_102_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_101"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_101_north"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_101_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_dn_101_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_303"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_303_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_303_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_303_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_302"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_302_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_302_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_302_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_301"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_301_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_301_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_301_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_402"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_402_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_402_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_402_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_401"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_401_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_401_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_401_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_203"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_203_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_203_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_203_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_202"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_202_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_202_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_202_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_201"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_201_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_201_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_201_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_103"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_103_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_103_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_103_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_102"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_102_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_102_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_102_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_101"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_101_east"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_101_south"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_hotel_dn_101_west"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_aprtment_001"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_aprtment_002"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_aprtment_004"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_aprtment_005"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_aprtment_006"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_001"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_002"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_003"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_004"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_office_005"
+      },
+      {
+        "factor": 50,
+        "value": "mryh:mryh_building_fire_factory"
+      },
+      {
+        "factor": 50,
+        "value": "mryh:mryh_building_fire_factory_break"
+      }
+    ],
+    "bridges": [
+      {
+        "factor": 1,
+        "value": "bridge_open"
+      },
+      {
+        "factor": 1,
+        "value": "bridge_covered"
+      }
+    ],
+    "fronts": [
+      {
+        "factor": 1,
+        "value": "mryh:t"
+      }
+    ],
+    "stairs": [
+      {
+        "factor": 1,
+        "value": "mryh:stair"
+      }
+    ],
+    "fountains": [
+      {
+        "factor": 1,
+        "value": "mryh:park_5_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_8_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_11_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_12_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_14_0_0_0"
+      }
+    ],
+    "parks": [
+      {
+        "factor": 1,
+        "value": "mryh:park_5_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_8_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_11_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_12_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_14_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_1_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_2_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_3_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_4_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_6_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_7_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_9_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_10_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_13_0_0_0"
+      }
+    ],
+    "raildungeons": [
+      {
+        "factor": 1.0,
+        "value": "rail_dungeon1"
+      },
+      {
+        "factor": 1.0,
+        "value": "rail_dungeon2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "m",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:chain[axis\u003dy,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "戏",
+        "block": "create:belt[casing\u003dfalse,facing\u003dsouth,part\u003dmiddle,slope\u003dvertical,waterlogged\u003dfalse]",
+        "tag": {
+          "Speed": "0.0f",
+          "IsController": "0b",
+          "Length": 18,
+          "x": 245,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -11,
+          "Index": 1,
+          "z": -60,
+          "id": "create:belt",
+          "Controller": {
+            "X": 245,
+            "Y": -12,
+            "Z": -60
+          },
+          "Casing": "NONE",
+          "Covered": "0b"
+        }
+      },
+      {
+        "char": "d",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "w",
+        "block": "minecraft:quartz_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ҭ",
+        "block": "minecraft:quartz_slab[type\u003ddouble,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "倘",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "doomsday_decoration:officedrawers_2[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 174,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -56,
+          "Items": [],
+          "z": -98,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "硷",
+        "block": "create:belt[casing\u003dfalse,facing\u003dsouth,part\u003dend,slope\u003dvertical,waterlogged\u003dfalse]",
+        "tag": {
+          "Speed": "0.0f",
+          "IsController": "0b",
+          "Length": 2,
+          "x": 245,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 7,
+          "Index": 1,
+          "z": -60,
+          "id": "create:belt",
+          "Controller": {
+            "X": 245,
+            "Y": 6,
+            "Z": -60
+          },
+          "Casing": "NONE",
+          "Covered": "0b"
+        }
+      },
+      {
+        "char": "蜥",
+        "block": "create:belt[casing\u003dfalse,facing\u003dsouth,part\u003dstart,slope\u003dvertical,waterlogged\u003dfalse]",
+        "tag": {
+          "Speed": "0.0f",
+          "Index": 0,
+          "Controller": {
+            "X": 245,
+            "Y": 6,
+            "Z": -66
+          },
+          "Casing": "NONE",
+          "Covered": "0b",
+          "IsController": "1b",
+          "Length": 2,
+          "x": 245,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 6,
+          "z": -66,
+          "id": "create:belt",
+          "Inventory": {
+            "Items": [],
+            "PositiveOrder": "0b"
+          }
+        }
+      },
+      {
+        "char": "h",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "最",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "undead_revamp2:thegliter"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 188,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -34,
+          "z": -104,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaafbbbbbbbbb",
+      "aaaaamfbbbbbbbbb",
+      "fffffffbbbbbbbbb",
+      "ataaamfbbbbbbbbb",
+      "aaaaa戏fbbbbbbbbb",
+      "aataaafbbbbbbbbb",
+      "aaaaaafbbbbbbbbb",
+      "aaaaamfbbbbbbbbb",
+      "fffffffbbbbbbbbb",
+      "aaaaafbbbbbbbbbb",
+      "aaaaafbbbbbbbbbb",
+      "dddaafbbbbbbbbbb",
+      "wҭyaafbbbbbbbbbb",
+      "wҭyaafbbbbbbbbbb",
+      "fffffbbbbbbbbbbb",
+      "倘倘aafbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaadbbbbbbbbb",
+      "aaaaamdbbbbbbbbb",
+      "dddddddbbbbbbbbb",
+      "ataaamdbbbbbbbbb",
+      "aaaaa硷dbbbbbbbbb",
+      "aataaadbbbbbbbbb",
+      "aaaaaadbbbbbbbbb",
+      "aaaaamdbbbbbbbbb",
+      "dddddddbbbbbbbbb",
+      "aaaaydbbbbbbbbbb",
+      "aaaaydbbbbbbbbbb",
+      "ddddydbbbbbbbbbb",
+      "aawҭydbbbbbbbbbb",
+      "aawҭydbbbbbbbbbb",
+      "dddddbbbbbbbbbbb",
+      "aaaadbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaadbbbbbbbbb",
+      "aaaaamdbbbbbbbbb",
+      "dddddddbbbbbbbbb",
+      "ataaamdbbbbbbbbb",
+      "aaaaa蜥dbbbbbbbbb",
+      "aataaadbbbbbbbbb",
+      "aaaaaadbbbbbbbbb",
+      "aaaaamdbbbbbbbbb",
+      "dddddddbbbbbbbbb",
+      "aayҭwdbbbbbbbbbb",
+      "aayҭwdbbbbbbbbbb",
+      "ddddwdbbbbbbbbbb",
+      "aaaawdbbbbbbbbbb",
+      "aaaawdbbbbbbbbbb",
+      "dddddbbbbbbbbbbb",
+      "aaaadbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaadbbbbbbbbb",
+      "aaaaamdbbbbbbbbb",
+      "dddddddbbbbbbbbb",
+      "ataaamdbbbbbbbbb",
+      "aaaaa戏dbbbbbbbbb",
+      "aataaadbbbbbbbbb",
+      "aaaaaadbbbbbbbbb",
+      "aaaaamdbbbbbbbbb",
+      "dddddddbbbbbbbbb",
+      "yҭwaadbbbbbbbbbb",
+      "yҭwaadbbbbbbbbbb",
+      "dddaadbbbbbbbbbb",
+      "aaaaadbbbbbbbbbb",
+      "aaaaadbbbbbbbbbb",
+      "dddddbbbbbbbbbbb",
+      "aaaadbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaahbbbbbbbbb",
+      "aaaaamhbbbbbbbbb",
+      "ddddddhbbbbbbbbb",
+      "ataaamhbbbbbbbbb",
+      "aaaaa戏hbbbbbbbbb",
+      "aataaahbbbbbbbbb",
+      "aaaaaahbbbbbbbbb",
+      "aaaaamhbbbbbbbbb",
+      "ddddddhbbbbbbbbb",
+      "waaaahbbbbbbbbbb",
+      "waaaahbbbbbbbbbb",
+      "dddaahbbbbbbbbbb",
+      "aaaaahbbbbbbbbbb",
+      "aaaaahbbbbbbbbbb",
+      "ddddhbbbbbbbbbbb",
+      "aaa最hbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaahbbbbbbbbb",
+      "aaaaamhbbbbbbbbb",
+      "ddddddhbbbbbbbbb",
+      "ataaamhbbbbbbbbb",
+      "aaaaa戏hbbbbbbbbb",
+      "aataaahbbbbbbbbb",
+      "aaaaaahbbbbbbbbb",
+      "aaaaamhbbbbbbbbb",
+      "ddddddhbbbbbbbbb",
+      "aaaaahbbbbbbbbbb",
+      "aaaaahbbbbbbbbbb",
+      "dddaahbbbbbbbbbb",
+      "daaaahbbbbbbbbbb",
+      "daaaahbbbbbbbbbb",
+      "ddddhbbbbbbbbbbb",
+      "ddddhbbbbbbbbbbb"
+    ]
+  ]
+}

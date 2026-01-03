@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:survive/survive0",
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.survive.survive10.display"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "minecraft:clock"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.survive.survive10.title"
+    }
+  },
+  "criteria": {
+    "example": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

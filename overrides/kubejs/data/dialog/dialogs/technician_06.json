@@ -1,0 +1,491 @@
+{
+  "id": "technician_03",
+  "title": "technician_03",
+  "description": "A simple dialog",
+  "start": "start",
+  "entries": [
+    {
+      "id": "start",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.1"
+      },
+      "next": "001"
+    },
+    {
+      "id": "001",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.2"
+      },
+      "next": "002"
+    },
+    {
+      "id": "002",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.3"
+      },
+      "next": "003"
+    },
+    {
+      "id": "003",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.4"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "FADE_IN"
+        }
+      ],
+      "next": "004"
+    },
+    {
+      "id": "004",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.5"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "005"
+    },
+    {
+      "id": "005",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.6"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "006"
+    },
+    {
+      "id": "006",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.7"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "007"
+    },
+    {
+      "id": "007",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.8"
+      },
+      "portraits": [
+        {
+          "path": "technician.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "FADE_IN"
+        }
+      ],
+      "next": "008"
+    },
+    {
+      "id": "008",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.technician",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.9"
+      },
+      "portraits": [
+        {
+          "path": "technician.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "009"
+    },
+    {
+      "id": "009",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.10"
+      },
+      "portraits": [
+        {
+          "path": "technician.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "010"
+    },
+    {
+      "id": "010",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.11"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "FADE_IN"
+        }
+      ],
+      "next": "011"
+    },
+    {
+      "id": "011",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.12"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "012"
+    },
+    {
+      "id": "012",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.13"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "013"
+    },
+    {
+      "id": "013",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.14"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "014"
+    },
+    {
+      "id": "014",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.15"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "015"
+    },
+    {
+      "id": "015",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.16"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "016"
+    },
+    {
+      "id": "016",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.17"
+      },
+      "next": "017"
+    },
+    {
+      "id": "017",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.18"
+      },
+      "next": "018"
+    },
+    {
+      "id": "018",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.19"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "FADE_IN"
+        }
+      ],
+      "next": "019"
+    },
+    {
+      "id": "019",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.20"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "020"
+    },
+    {
+      "id": "020",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.21"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "021"
+    },
+    {
+      "id": "021",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.22"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "022"
+    },
+    {
+      "id": "022",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.23"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "023"
+    },
+    {
+      "id": "023",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.24"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "024"
+    },
+    {
+      "id": "024",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.old_man",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.25"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "025"
+    },
+    {
+      "id": "025",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.26"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "026"
+    },
+    {
+      "id": "026",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.27"
+      },
+      "portraits": [
+        {
+          "path": "old_man.png",
+          "position": "LEFT",
+          "brightness": 1.0,
+          "animationType": "NONE"
+        }
+      ],
+      "next": "end"
+    },
+    {
+      "id": "end",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list04.28"
+      }
+    }
+  ]
+}

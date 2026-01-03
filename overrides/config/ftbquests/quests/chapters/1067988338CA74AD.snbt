@@ -1,0 +1,278 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1067988338CA74AD"
+	group: "49E4C12A809469C7"
+	icon: "minecraft:dragon_head"
+	id: "1067988338CA74AD"
+	images: [
+		{
+			height: 4.0d
+			image: "supplementaries:block/cannon_target_charging"
+			rotation: 0.0d
+			width: 4.0d
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			height: 7.0d
+			image: "supplementaries:block/cannon_target"
+			rotation: 0.0d
+			width: 7.0d
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			height: 5.0d
+			image: "lootr:block/old_barrel_bottom"
+			rotation: 0.0d
+			width: 5.0d
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			height: 5.0d
+			image: "lostcities:textures/gui/icon_onlycities.png"
+			rotation: 0.0d
+			width: 5.0d
+			x: 0.0d
+			y: -0.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0ACFEAB78EF98C2A"
+			tasks: [{
+				id: "382C5C2D275DFBEC"
+				type: "checkmark"
+			}]
+			title: "维度"
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			id: "41D8F4C6660A7349"
+			tasks: [{
+				id: "630A24B6E8CB132D"
+				type: "checkmark"
+			}]
+			title: "失落城市"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			icon: "minecraft:chest"
+			id: "5410827751E0CFCA"
+			tasks: [{
+				id: "3C5AA76A690B7798"
+				type: "checkmark"
+			}]
+			title: "战利品"
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0ACFEAB78EF98C2A"]
+			description: [
+				"主世界是玩家主要活动的两个维度之一"
+				"包含除了“孢子怪物”之外所有的敌对怪物"
+				"可掉落物品为："
+				"所有基础矿物、钱等基础掉落物"
+				"恶魂之泪、烈焰棒等材料掉落物"
+				"创世之眼等任务物品"
+				"孢子生物存在为："
+				"低等寄染生物"
+			]
+			icon: "biomesoplenty:origin_grass_block"
+			id: "4B0E4BF3467867A7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19BB5F8EA62FF43F"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "玩家的安身之所"
+			tasks: [{
+				id: "61AAAE23F0F1CA5B"
+				type: "checkmark"
+			}]
+			title: "主世界"
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0ACFEAB78EF98C2A"]
+			description: [
+				"击败它未必就是终结"
+				"（基本上就是打个末影龙的地方）"
+			]
+			icon: "minecraft:end_stone"
+			id: "746AADC194707B9D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06C067F90BDC966E"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "菌群领主所在地"
+			tasks: [{
+				id: "7522218D5A09BB6A"
+				type: "checkmark"
+			}]
+			title: "末地"
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0ACFEAB78EF98C2A"]
+			description: [
+				"玩家主要活动的两个维度之一"
+				""
+				"与主世界存在的区别为："
+				"1.所有孢子生物可在失落维度生成"
+				"2.可掉落所有孢子生物材料，可掉落下界之星碎片"
+				" "
+				"不适宜安家！"
+			]
+			icon: "spore:sicken_biomass_block"
+			id: "5CADCB1DA6AABB64"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "136AC02B2C8FF6A6"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "孢子乐园"
+			tasks: [{
+				id: "5A370020C8CF1FAD"
+				type: "checkmark"
+			}]
+			title: "失落维度"
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0ACFEAB78EF98C2A"]
+			description: [
+				"目前已经无法与下界取得联系"
+				"   没错，&a别老想着下界的东西了，在主世界都可以找到的，&c下界会很卡&f"
+			]
+			icon: "minecraft:netherrack"
+			id: "171669AECAFAD49F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00F38B1595BE0B30"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "维度通道已被破坏！"
+			tasks: [{
+				id: "7872FF6715BD6FD8"
+				type: "checkmark"
+			}]
+			title: "下界"
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["41D8F4C6660A7349"]
+			description: [" &d   失落城市的魔改&f是本整合包的&e重中之重&f。所以为了方便玩家搜刮，只新增了&a居民楼、办公楼和一些基础设施的更改（这是第一步）&f，后面会逐个版本加入各种单区块建筑（目前都是多区块建筑）与城市职能建筑（商店、消防、警察局、商业中心、车站等等），有想要投稿的建筑也欢迎投稿"]
+			id: "561AF27BCD6E6BBE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55DCFA447E68BAC2"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "15A7AC8EA859F91E"
+				type: "checkmark"
+			}]
+			title: "当前状况"
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5410827751E0CFCA"]
+			description: ["    本整合包战利品系统为所有箱子类型的战利品内容保持一致，只是在战利品本身的概率有关，&6有可能在同一个箱子里搜出垃圾&f，&a也可能在这个箱子里搜出次毕业武器装备&f等等。要用到&d杂物、矿物、材料、枪械、子弹、配件、装备、医疗用品&f等等等等&e应有尽有！"]
+			icon: "refurbished_furniture:oak_crate"
+			id: "7A73E0D8B8C5DFBB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "054968E64513A48F"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "21B7FA7C7171FF81"
+				type: "checkmark"
+			}]
+			title: "箱子战利品"
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5410827751E0CFCA"]
+			description: [
+				"    当前是针对&d所有敌对怪物都做了战利品调整，都会掉落矿物，材料以及钱&f。当你守完一波尸潮之后，就可以享受胜利的战利品了！"
+				"（可能存在部分由于mod更新后未进行适配的生物）"
+			]
+			icon: "zombie_extreme:infected_spawn_egg"
+			id: "31809B0BA6E89416"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5804EAE15E07297B"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "448053E7388CEA61"
+				type: "checkmark"
+			}]
+			title: "实体（生物）战利品"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5410827751E0CFCA"]
+			description: ["    有些箱子是会上锁的，需要使用撬棍来撬开（可能会多撬几次）各个模组的撬棍皆可使用，&b下界合金撬棍拥有90%的概率开启"]
+			icon: "supplementaries:safe"
+			id: "2895828F94C98FDC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25FC6BA574C0791A"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E7CD1E99A5CB6BD"
+				type: "checkmark"
+			}]
+			title: "箱子上锁无法打开"
+			x: 13.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5410827751E0CFCA"]
+			description: ["    也就是大家经常反馈的一种看着像&a武器箱但是无法不知道怎么打开的箱子&f。这种箱子打开需要&e磁卡&f，原版磁卡获取是&d需要击杀暗夜猎手掉落&f，但是该怪被划分到了阶段里，前中期基本见不着，所以也只有“科学家”（研究员）在开局物资里有这个东西。不过鉴于我对战利品系统的修改，&d完全可以不开这个箱子。"]
+			icon: "zombie_extreme:magnetic_card"
+			id: "63152D6F57C620BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B04DE1D48E924E4"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3187BD3B8A356AB5"
+				type: "checkmark"
+			}]
+			title: "军需箱、磁卡"
+			x: 13.5d
+			y: -2.0d
+		}
+	]
+	title: "世界"
+}

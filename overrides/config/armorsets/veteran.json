@@ -1,0 +1,83 @@
+{
+    "armorSetName": "veteran",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "minecraft:leather_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "minecraft:leather_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "minecraft:leather_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "minecraft:leather_boots",
+        "mixAndMatch": []
+    },
+    "additionalSetPieces": [
+        {
+            "itemKey": "artifacts:thorn_pendant"
+        }
+    ],
+    "partialBonusRequiredAmount": 4,
+    "partialSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:weakness",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.veteran.1",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 5,
+            "modifierUUID": "0938f3e9-7d96-403e-bb67-0a6d87d8ac88",
+            "description": "tooltips.mryh.armor.veteran.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:night_vision",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.veteran.3",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:jump_boost",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.veteran.4",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "puffish_attributes:player.melee_damage",
+            "value": 0.15,
+            "modifierUUID": "1887bacd-8b1e-47da-a00c-98bf078de292",
+            "description": "tooltips.mryh.armor.veteran.5",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.veteran"
+    ]
+}

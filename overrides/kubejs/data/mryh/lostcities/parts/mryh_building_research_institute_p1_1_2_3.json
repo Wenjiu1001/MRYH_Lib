@@ -1,0 +1,170 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "d",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "精",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "zombie_extreme:boomer"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 244,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -21,
+          "z": -69,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "梨",
+        "block": "biomesoplenty:flesh_tendons[age\u003d4]"
+      },
+      {
+        "char": "阴",
+        "block": "biomesoplenty:flesh_tendons_strand"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "cbcccbbbbbbbbbdb",
+      "cbcccbbbbbbbbbdb",
+      "cbcccbbbbbbbbdbb",
+      "cbbbbbbbbbbbbdbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbdbbbb",
+      "cbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb"
+    ],
+    [
+      "ccbbbcbbbbbbbbdb",
+      "ccbb精cbbbbbbbbdb",
+      "ccbbbcbbbbbbbdbb",
+      "cbbbbbbbbbbbbdbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbdbbbb",
+      "cbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb"
+    ],
+    [
+      "ccbbbcbbbbbbbbdb",
+      "ccbbbcbbbbbbbbdb",
+      "ccbbbcbbbbbbbdbb",
+      "cbbbbbbbbbbbbdbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbdbbbb",
+      "cbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb"
+    ],
+    [
+      "ccbbbcbbbbbbbbdb",
+      "ccbbbcbbbbbbbbdb",
+      "ccbbbcbbbbbbbdbb",
+      "cbbbbbbbbbbbbdbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbdbbbb",
+      "cbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb"
+    ],
+    [
+      "cbcccbbbbbbbbbdb",
+      "cbcccbbbbbbbbbdb",
+      "cbcccbbbbbbbbdb梨",
+      "cbbbbbbbbbbbbdbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbdbbbb",
+      "cbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb"
+    ],
+    [
+      "cbbbbbbbbbbbbbdb",
+      "cbbbbbbbbbbbbbdb",
+      "cbbbbbbbbbbbbdb阴",
+      "cbbbbbbbbbbbbdbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbbdbbb",
+      "cbbbbbbbbbbdbbbb",
+      "cbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbbdbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbbdbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb",
+      "bbbbbbbbbdbbbbbb"
+    ]
+  ]
+}

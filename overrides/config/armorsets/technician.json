@@ -1,0 +1,60 @@
+{
+    "armorSetName": "technician",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:level_a_hazmatsuit_helmet",
+        "mixAndMatch": [
+        ]
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:level_a_hazmatsuit_chestplate",
+        "mixAndMatch": [
+        ]
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:level_a_hazmatsuit_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:level_a_hazmatsuit_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:speed",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.technician.1",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.technician.2",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 5,
+            "modifierUUID": "536d3fe2-282c-4b7b-87af-192c6b823982",
+            "description": "tooltips.mryh.armor.technician.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.technician"
+    ]
+}

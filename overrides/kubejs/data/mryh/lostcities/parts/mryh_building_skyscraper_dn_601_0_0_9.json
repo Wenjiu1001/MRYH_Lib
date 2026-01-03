@@ -1,0 +1,336 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:polished_deepslate_wall[east\u003dnone,north\u003dnone,south\u003dtall,up\u003dtrue,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:polished_deepslate_wall[east\u003dtall,north\u003dnone,south\u003dnone,up\u003dtrue,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "c",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "双",
+        "block": "doomsday_decoration:corkboard[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "决",
+        "loot": "mryh:chest_loot_public_weapon",
+        "block": "doomsday_decoration:carton[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "x": -299,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -50,
+          "Items": [],
+          "z": 43,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "转",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "apocalypsenow:walker_8"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "395s",
+          "x": -293,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -21,
+          "z": 24,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "联",
+        "block": "doomsday_decoration:generator[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "朋",
+        "loot": "mryh:chest_loot_skyscraper",
+        "block": "doomsday_decoration:acrate_2[waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -291,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -6,
+          "Items": [],
+          "z": 24,
+          "id": "doomsday_decoration:acrate"
+        }
+      },
+      {
+        "char": "j",
+        "block": "doomsday_decoration:ladder_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "片",
+        "block": "minecraft:lime_terracotta"
+      },
+      {
+        "char": "体",
+        "loot": "mryh:chest_loot_public_weapon",
+        "block": "doomsday_decoration:carton[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "x": -279,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -46,
+          "Items": [],
+          "z": 26,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "气",
+        "block": "doomsday_decoration:roundlamps_3[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "研",
+        "block": "doomsday_decoration:roundlamps_3[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "陈",
+        "block": "doomsday_decoration:roundlamps_3[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "n",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "自",
+        "block": "immersiveengineering:steel_slope[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 1,
+          "x": -288,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 5,
+          "z": 43,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "ӡ",
+        "block": "immersiveengineering:steel_slope[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 1,
+          "x": -289,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 5,
+          "z": 22,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "成",
+        "block": "immersiveengineering:steel_slope[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 1,
+          "x": -299,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 0,
+          "z": 33,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "心",
+        "block": "immersiveengineering:steel_slope[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": -278,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 0,
+          "z": 33,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "Ъ",
+        "block": "immersiveengineering:sheetmetal_iron"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaadgaaagaaaagaa",
+      "aaahdcccdccccdcc",
+      "aaaacaaaaabaaaab",
+      "aaaacaaaa双b决aaab",
+      "aaaacaaaaab转联朋ab",
+      "aaahdbbbdbbbbbbb",
+      "aaaacaaaaacjaaaa",
+      "aaaacaaaaacjaaaa",
+      "aaaacaaaaacjaaaa",
+      "aaaacaaaaacjaaaa",
+      "aaahdaaaaacjaddd",
+      "aaaacaaaaacja片ad"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaadgaaagaaaagaa",
+      "aaahdcccdccccdcc",
+      "aaaac体aaaabaaaab",
+      "aaaacaa气aabaa研ab",
+      "aaaacaaaaabaaaab",
+      "aaahdbbbdbbbbbbb",
+      "aaaacaaaaacjaaaa",
+      "aaaacaaaaacj研aaa",
+      "aaaacaaaaacjaaaa",
+      "aaaacaa陈aacjaaaa",
+      "aaahdaaaaacjaddd",
+      "aaaacaaaaacjadad"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaadgaaagaaaagaa",
+      "aaahdcccdccccdcc",
+      "aaaacbbbbbbbbbbb",
+      "aaaacbbbbbbbbbbb",
+      "aaaacbbbbbbbbbbb",
+      "aaahdbbbdbbbbbbb",
+      "aaaacbbbbbbbbbbb",
+      "aaaacbbbbbbbbbbb",
+      "aaaacbbbbbbbbbbb",
+      "aaaacbbbbbbbbbbb",
+      "aaahdbbbbbbbbddd",
+      "aaaacbbbbbbbbdad"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaadgaaagaaaagaa",
+      "aaahdcccdccccdcc",
+      "aaaacnaa自ӡ自ӡaan自",
+      "aaaacabbbbbbbbbb",
+      "aaaacabaaaaaaaaa",
+      "aaahd成badaaaaaaa",
+      "aaaac心baaaaaaaaa",
+      "aaaac成baaaaaaaaa",
+      "aaaac心baaaaaaaaa",
+      "aaaacabaaaaaaaaa",
+      "aaahdabaaaaaaddd",
+      "aaaacnbaaaaaaЪad"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaadgaaagaaaagaa",
+      "aaahdcccdccccdcc",
+      "aaaacna自ӡaa自ӡanӡ",
+      "aaaacabbbbbbbbbb",
+      "aaaac成baaaaaaaaa",
+      "aaahd心badaaaaaaa",
+      "aaaacabaaaaaaaaa",
+      "aaaacabaaaaaaaaa",
+      "aaaac成baaaaaaaaa",
+      "aaaac心baaaaaaaaa",
+      "aaahdabaaaaaaddd",
+      "aaaacnbaaaaaaЪad"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaadgaaagaaaagaa",
+      "aaahdcccdccccdcc",
+      "aaaacn自ӡaaaa自ӡn自",
+      "aaaac成bbbbbbbbbb",
+      "aaaac心baaaaaaaaa",
+      "aaahdabadaaaaaaa",
+      "aaaacabaaaaaaaaa",
+      "aaaacabaaaaaaaaa",
+      "aaaacabaaaaaaaaa",
+      "aaaac成baaaaaaaaa",
+      "aaahd心baaaaaaddd",
+      "aaaacnbaaaaaa片ad"
+    ]
+  ]
+}

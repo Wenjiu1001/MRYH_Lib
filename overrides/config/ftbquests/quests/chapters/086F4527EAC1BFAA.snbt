@@ -1,0 +1,1070 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "086F4527EAC1BFAA"
+	group: "429D7DFD6FF1CE78"
+	icon: "immersiveengineering:shader_bag_epic"
+	id: "086F4527EAC1BFAA"
+	images: [
+		{
+			height: 3.0d
+			image: "create:item/clipboard_and_quill"
+			order: 5
+			rotation: 0.0d
+			width: 3.0d
+			x: -0.3d
+			y: -6.3d
+		}
+		{
+			height: 5.0d
+			image: "minecraft:item/golden_sword"
+			order: 3
+			rotation: 0.0d
+			width: 5.0d
+			x: -0.5d
+			y: 1.6d
+		}
+		{
+			height: 5.0d
+			image: "minecraft:item/diamond_sword"
+			order: 4
+			rotation: -90.0d
+			width: 5.0d
+			x: -0.4d
+			y: 1.6d
+		}
+		{
+			height: 6.0d
+			image: "minecraft:block/sculk_catalyst_top_bloom"
+			rotation: 0.0d
+			width: 6.0d
+			x: -0.5d
+			y: 1.6d
+		}
+		{
+			height: 4.0d
+			image: "minecraft:textures/mob_effect/strength.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: 12.0d
+			y: -4.6d
+		}
+		{
+			height: 3.0d
+			image: "tacz:textures/gun/slot/deagle_golden.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 12.1d
+			y: 5.2d
+		}
+		{
+			height: 3.0d
+			image: "zombiekit:item/exo_helmet"
+			rotation: 0.0d
+			width: 3.0d
+			x: 11.9d
+			y: 1.9999999999999991d
+		}
+		{
+			height: 3.0d
+			image: "nameless_trinkets:item/gods_crown"
+			rotation: 0.0d
+			width: 3.0d
+			x: 11.9d
+			y: -1.0999999999999996d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4339D78482CCC498"]
+			description: [
+				"&a有营火治愈和温度维持"
+				"是居家旅行必备的好东西，它甚至能够帮你处理可饮用水"
+				"&d但是怪物会被光源吸引"
+				"所以你需要一个安全密闭的地方来放置篝火"
+				"这可能是你末日后的唯一一缕温暖了"
+			]
+			icon: "minecraft:campfire"
+			id: "2854236A443B8673"
+			rewards: [{
+				id: "5BE4AA4BD737D54D"
+				item: "minecraft:campfire"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.6d
+			tasks: [{
+				id: "39A9BA5C0DB4718A"
+				title: "篝火"
+				type: "checkmark"
+			}]
+			title: "注意安全"
+			x: -0.4800000000000001d
+			y: -1.2800000000000002d
+		}
+		{
+			dependencies: ["2854236A443B8673"]
+			description: [
+				"不需要任何一点时间去挖矿，当然科技除外"
+				"&a怪物们会实现全基础矿物掉落，其中甚至包含下界合金"
+				"还怕枪械子弹不足？"
+				"要我说有商店，基础子弹根本打不完呢？"
+			]
+			icon: "minecraft:diamond"
+			id: "116F4EF8B51B1F71"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "0D5BA0064CA3CCC1"
+				title: "全程矿物自由"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: -3.75d
+		}
+		{
+			dependencies: ["116F4EF8B51B1F71"]
+			description: [
+				"&e和怪物死磕是极其不明智的"
+				"&c他们无时无刻不再汇聚"
+				"随着时间增长速度也会增长"
+				"&a远离他们才是正道"
+				"外出探索也需要打起一万个心"
+			]
+			icon: "artifacts:bunny_hoppers"
+			id: "6DE67004EA10981B"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "2D96B0782783A996"
+				title: "怪物的速度异于常人"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -3.75d
+		}
+		{
+			description: [
+				"本整合包是类惊变整合包"
+				"&c随着时间的逐渐增加"
+				"&e每一秒怪物们都在增强"
+				"你每击杀一个怪物他们也会更强一分"
+				"多达两百多种敌对生物会随着天数上升逐渐解锁"
+				"你要做的就是生存一百天，然后去终结这一切的源头"
+				"希望你享受这场末日的情况下"
+				"&b找到自己活着的意义！"
+				"一定要使用&dJAVA21&f来游玩！如果不是现在可以退出重新建档了！"
+			]
+			icon: "minecraft:totem_of_undying"
+			id: "4339D78482CCC498"
+			rewards: [{
+				description: ""
+				id: "5D1151B93F088230"
+				title: "安全工艺助您共建美好家园"
+				type: "toast"
+			}]
+			shape: "rsquare"
+			size: 2.5d
+			subtitle: "&d完成本章节才能解锁其他任务"
+			tasks: [{
+				id: "6610EAA017ABC7F4"
+				title: "关于游戏引导说明"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3B0F163470201F84"]
+			description: [
+				"&a本整合包唯一核心"
+				"现在总计收集已免费发布的十多款枪包（请支持枪包作者）"
+				"枪械等级分为&b普通&c中级&d高级&e究级"
+				"枪械已经经过第一波粗调"
+				"&b各级枪械需要对应的凭证"
+				"&f具体情况请查看枪械工作台"
+				"注意：枪械版本为1.1.6具有&d多种枪械工作台"
+			]
+			icon: "tacz:gun_smith_table"
+			id: "1F21D9383DBF4CF5"
+			rewards: [{
+				id: "31E166056196DE80"
+				item: "tacz:gun_smith_table"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "1508F8B7DEE27CD5"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "肃正协议"
+			x: 4.375d
+			y: 2.375d
+		}
+		{
+			dependencies: ["1F21D9383DBF4CF5"]
+			description: [
+				"&a本检查点主要是针对孢子信息做说明"
+				"首先，孢子生物共有&c六种类别"
+				"感染生物&a进化体&b超进化体&c器官生物&d生成物&e灾厄级"
+				"其中&a进化体&b超进化体&e灾厄级&f三种类型具有特别高的减伤（高到离谱）"
+				"击败它们的唯一办法就是靠子弹数量取胜，通俗的讲，就是不能靠&a狙击枪&f去击杀了"
+				"特别小心&c雏形心智&f能不让它发育起来就不要让他发育"
+				"一方面是特别卡吃&bcpu运算&f，另一方面很占&e内存"
+				"所以现在被我限制在了&c失落维度"
+			]
+			icon: "spore:mutated_heart"
+			id: "05A2CB44EE6D2602"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "5BC9B06486661300"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "怪物情报"
+			x: 4.375d
+			y: 5.875d
+		}
+		{
+			dependencies: ["4B48B4A32C831505"]
+			description: [
+				"为什么会有这一个检查点呢？（暂时废弃）"
+				"&a我在远古时期写的一个数据因为tacz1.0.3的更新生效了"
+				"&d目前存在一个加伤系统"
+				"&b他会根据对方最大生命值的百分比，给予一定的伤害加成"
+				"这代表什么呢？"
+				"&d这代表着，只要够穿甲的情况下，手枪也能在后期有所作为！"
+				"所以枪械原本的伤害也被阶段性放大了"
+				"高级武器唯一区别仅仅在于初始伤害的下限"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3B0F163470201F84"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "405644D1FA797F4B"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "伤害定义"
+			x: 4.375d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6DE67004EA10981B"]
+			description: [
+				"其实目前尸潮还未达到我预想的十分之一"
+				"不仅仅是数量上，还有功能上"
+				"那就来说明一下近期改动吧"
+				"&a当前版本尸潮也是阶段化，每五天一次，与血月保持一致"
+				"&b每个阶段尸潮组成也不相同，都是当前阶段新解锁的怪物"
+				"所以每当尸潮发生，不管你在做什么，都请你和你的小伙伴们赶紧撤回避难所，或者清理一个暂时性的安全屋出来"
+			]
+			icon: "minecraft:zombie_head"
+			id: "4B48B4A32C831505"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "29BFFE83529C02E3"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "尸潮来袭"
+			x: 4.4d
+			y: -3.7d
+		}
+		{
+			dependencies: ["005AAB440DD65B13"]
+			description: [
+				"整合包还是&a类惊变&f的整合包，所以阶段是重要标志之一"
+				"第一个阶段变化就是&b难度系统&f，不过他是动态的，随时间变化，最大程度影响怪物各项属性"
+				"第二个阶段变化就是&c怪物种类&f，每个阶段都会解锁很多种类的怪物"
+				"第三个阶段变化就是&d尸潮组成&f，目前尸潮种类是每十天变化一次，与怪物种类一致"
+				"第四个阶段变化就是&e怪物能力&f，"
+				"怪物&a使用方块&f、"
+				"&bTNT&f、"
+				"&c末影珍珠&f、"
+				"&d挖掘方块(150难度)&f、"
+				"&e获得buff(随难度上涨获得buff越多越强)&f、"
+				"&9偷取物品（直接从玩家背包偷取，300难度）&f"
+				"等能力，跟难度系统挂钩"
+				"&a（能不能搭方块没测使用方块）"
+			]
+			icon: "minecraft:clock"
+			id: "0D616FC95CADA4D3"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "1FB5894C810C5276"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "阶段分明"
+			x: -2.25d
+			y: 5.875d
+		}
+		{
+			dependencies: ["0D616FC95CADA4D3"]
+			description: [
+				"幸存下来的人们组建了人类抵抗军"
+				"&e警卫村民&f负责保卫幸存者，执行护卫任务，帮助玩家巡逻，供玩家招募"
+				"&a职业村民&f负责与玩家的交易，促进科技发展，缓解玩家肝度"
+				"&d（新增11个村民交易，200多物品交易，流浪商人也会给你惊喜）"
+			]
+			icon: "zombiekit:heavy_machine_gun_summon"
+			id: "094A687ECA3D1AF7"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "3E57073ADE6FAC6F"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "人类抵抗军"
+			x: -5.5d
+			y: 5.875d
+		}
+		{
+			dependencies: ["094A687ECA3D1AF7"]
+			description: [
+				"整合包加入了更偏向于真实生存的元素&a温度&f和&b水分&f"
+				"&a温度&f并不能被直接影响，来源全是环境，可以利用&a篝火&f和&a壁炉&f来防寒和避暑。&e内衬&f只能减缓温度变化的速率，并不能直接影响温度"
+				"可以在选项设置里调整难度"
+				"&b水分&f也要随时注意，恢复生命，跑步，温度变化都会消耗水分"
+			]
+			icon: "cold_sweat:thermometer"
+			id: "3C2561091E77A6CF"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "0A2D5926528CB3B5"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "艰难生存"
+			x: -5.5d
+			y: 2.375d
+		}
+		{
+			dependencies: ["3C2561091E77A6CF"]
+			description: [
+				"人们在与&c丧尸&f和&d真菌&f一战之后"
+				"战争后世界被摧毁的部分被称为&e失落的城市&f"
+				"战后世界遗留了诸多&a遗迹和废墟&f，其中的战利品尚未被搜集"
+				"包括原版的战利品，均已&b被升级&f，其中内容更加丰富"
+				"人们发现了利用怪物自身能量来凝聚&a可用资源&f的方法，会随着怪物的死亡而掉落"
+				"&e（说人话就是配置了很多宝箱和实体战利品）"
+			]
+			icon: "lootr:trophy"
+			id: "433574B4A1EEC9BE"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "797ECC36444D2B33"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "战争遗产"
+			x: -5.5d
+			y: -1.125d
+		}
+		{
+			dependencies: ["433574B4A1EEC9BE"]
+			description: [
+				"Boss暂定为&e菌群领主&f（末影龙），它&c掌控着所有孢子生物&f，在与之对战的时候，它会&b指挥数不尽的真菌大军进攻玩家"
+				"除此之外，还需要收集至少12颗&a创世之眼"
+				"共有&d16颗创世之眼&f，与之对应的是&e16个主要mod&f，详情请查看创世之眼章节"
+			]
+			icon: "minecraft:dragon_breath"
+			id: "5ED647E3800D53E1"
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "213986ABE0A1A024"
+				title: "枪械说明"
+				type: "checkmark"
+			}]
+			title: "夺回一切"
+			x: -5.5d
+			y: -3.75d
+		}
+		{
+			dependencies: ["05A2CB44EE6D2602"]
+			description: [
+				"在末日科技的保存与发展存在很大的困难，但幸存的人们还是将机械科技完整的保留下来并以此还原和发展更高级的科技。"
+				""
+				"本包包含机械动力的魔改，会不断更新与完善魔改内容。"
+				"基本上是推荐发展机械动力，会更有利于末日生存。"
+			]
+			icon: "create:wrench"
+			id: "005AAB440DD65B13"
+			rewards: [{
+				id: "711F955389C4059F"
+				item: "create:wrench"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "36F6C403BBF61255"
+				title: "机械动力"
+				type: "checkmark"
+			}]
+			title: "关于科技"
+			x: 1.25d
+			y: 5.875d
+		}
+		{
+			dependencies: ["3B0F163470201F84"]
+			description: [
+				"1.资源获取主要依靠&a遗迹&f和&b战利品箱子&f来获得"
+				"2.&c生物掉落&f异常丰富，尤其是&d僵尸&f和&e孢子生物&f，孢子生物掉落概率高，基数大，还能掉落&a下界之星碎片&f"
+				"3.资源获取章节需等待后续更新"
+			]
+			icon: "minecraft:chest"
+			id: "1BCF66BF9392F4F5"
+			shape: "octagon"
+			size: 1.25d
+			subtitle: "&d玩家的幸运效果影响战利品数量"
+			tasks: [{
+				id: "702C4FB4A25F665A"
+				title: "资源获取"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["005AAB440DD65B13"]
+			description: [
+				"就游玩而言，玩家不需要额外的教程或文档，这个模组内置的指导手册——工程师手册就足够了。"
+				""
+				"在本包沉浸工程相关科技可以不发展（因为围绕机械动力魔改和发展）"
+			]
+			icon: {
+				Count: 1
+				id: "immersiveengineering:hammer"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "71E98E42859A45F3"
+			rewards: [{
+				id: "3D078B949A6A08C5"
+				item: "immersiveengineering:manual"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "123F1950452E2D0D"
+				title: "关于沉浸工程"
+				type: "checkmark"
+			}]
+			x: 1.25d
+			y: 7.375d
+		}
+		{
+			dependencies: ["1F21D9383DBF4CF5"]
+			description: ["部分子弹可以通过商店购买，大部分子弹都添加了机械动力序列组装的合成方式，方便你大批量自动化生产，部分子弹也只能通过机械动力序列组装的方式合成"]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:338"
+				}
+			}
+			id: "273B29644A9EFFE4"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "6CD9DA48111C62AC"
+				title: "关于子弹"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.375d
+		}
+		{
+			dependencies: ["1BCF66BF9392F4F5"]
+			description: [
+				"  "
+				""
+				"在身中感染之后如果尝试&b利用牛奶来去除负面buff有概率导致&c崩溃&f，所以慎重！"
+				""
+				"现代启示录本身mod的建筑实体崩溃"
+				""
+				"区块加载过快崩溃"
+				"{@pagebreak}"
+				"在任何阻止玩家死亡的装备、附魔、饰品都会因为一段错误的&c代码崩溃所以&a图腾&b损坏的生命符&f目前无法使用"
+				""
+				"现在只有比较丰富的箱子会上锁反复上锁疑似与容器判断有关，暂无解决办法（carry on的bug同理）"
+				""
+				"精妙背包使用合成升级时，用jei补全崩溃（已知bug）"
+			]
+			id: "021CD44B74A922E4"
+			shape: "diamond"
+			subtitle: "&d撬棍附魔无法破坏使用会直接消失"
+			tasks: [{
+				id: "0012745F637AC080"
+				title: "暂时无法解决的bug"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.4d
+		}
+		{
+			dependencies: ["4B48B4A32C831505"]
+			description: [
+				"僵尸根据种类分别会破坏方块，使用珍珠，使用岩浆桶，盾牌等多种物品，并且在一定时间后会乘坐幻翼攻击玩家，在建立防线时请考虑这些内容。  "
+				"&l&b如果是高空，还会刷新高空飞行怪物"
+			]
+			icon: "minecraft:zombie_head"
+			id: "7BF8768448DF8599"
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "0FE7DD1D6747FAFA"
+				title: "丧尸强化"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -3.7199999999999998d
+		}
+		{
+			dependencies: ["0D616FC95CADA4D3"]
+			description: ["在解锁完主线失落都市之前，所有除了变异骷髅头外的头颅都无法拿，所以优先推主线。   "]
+			icon: "minecraft:skeleton_skull"
+			id: "5DD0B7F50A6C3B55"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "2280FB12223DF860"
+				title: "为什么无法拾取头颅？"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 7.375d
+		}
+		{
+			dependencies: ["1BCF66BF9392F4F5"]
+			icon: {
+				Count: 1
+				id: "zombie_extreme:crowbar"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "679AC17CB62FE40B"
+			rewards: [{
+				id: "01CB4613A79AA6FA"
+				item: {
+					Count: 1
+					id: "zombiekit:crowbar"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			subtitle: "三个铁加一个皮革合成撬棍，然后右键箱子撬开即可。"
+			tasks: [{
+				id: "12FA0E71BE7140E0"
+				title: "上锁箱子如何打开？"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -2.4d
+		}
+		{
+			dependencies: ["679AC17CB62FE40B"]
+			description: ["磁卡（普通箱）和黑鹰磁卡（特种箱），可以打开两种不同的军用箱，内部除了合成电能武士刀，以及低级动力服材料外没什么东西。(两张卡已经变成科学家的专属物品)"]
+			icon: "zombie_extreme:military_cargo"
+			icon_scale: 1.2d
+			id: "522478BFC9E82227"
+			shape: "diamond"
+			tasks: [{
+				id: "7A0101A9E172F7ED"
+				title: "军用箱呢？"
+				type: "checkmark"
+			}]
+			x: 7.4d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5ED647E3800D53E1"]
+			description: [
+				"这里是作者的一些话："
+				"非常感谢大家能游玩这款小众整合包"
+				"不足之处还请见谅"
+				"我会尽我最大努力去一点点做好这个整合包的"
+			]
+			icon: {
+				Count: 1
+				id: "zombie_extreme:fireaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "555BFCD8EEF85D55"
+			rewards: [{
+				count: 5
+				id: "1EA4C2891360AEA5"
+				item: "tacz:target"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "56FA4A600913067B"
+				title: "开始游玩"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -3.75d
+		}
+		{
+			id: "1D88F4A59279B641"
+			tasks: [{
+				id: "1B2B885374282709"
+				type: "checkmark"
+			}]
+			title: "技能与死亡惩罚"
+			x: 17.9d
+			y: -5.1d
+		}
+		{
+			dependencies: ["1D88F4A59279B641"]
+			description: [
+				"技能点的获取为生存天数"
+				"开局可获得六点技能点"
+				"往后每生存十天就可获得6点技能点"
+				"在第一百天获得技能点之后，再也不会获得技能点"
+				"技能点特殊注释："
+				"1.幸运将就会影响玩家获取战利品的概率与品质"
+				"2.伤害加成方面对近战和枪械（TACZ）皆生效"
+			]
+			id: "0D12D27BD432E24C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "756043021E4D8707"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0ED778BCB0F07D14"
+				type: "checkmark"
+			}]
+			title: "技能"
+			x: 19.4d
+			y: -6.2d
+		}
+		{
+			dependencies: ["1D88F4A59279B641"]
+			description: [
+				"&a心晶会补回上限&f"
+				""
+				"本整合包有着&c类似于七咒之戒的死亡惩罚机制&f："
+				"&d当死于非命的时候，会扣除两点生命值上限&f，不过不用担心，&6扣除的生命值上限可以通过使用心晶补回&f。"
+				"但同时，需要说明心晶的使用。"
+				"&e玩家使用心晶是有上限的，这个&a上限取决于你当前的血量&f，只要低于这个值，你就可以再吃心晶补回。"
+				"如果你发现你处于很高生命值但是扣除上限补不回去的时候，不要着急。"
+				""
+				"&d因为影响生命值的因素太多&f："
+				"吃东西、心晶、套装、技能、饰品、经验。"
+				""
+				"由于影响的因素太多，所以你也不用担心扣除了上限会低很多，"
+				"在扣除到一定的值后，可以通过卸下装备饰品，"
+				"抽出经验等级的方式再次使用心晶来达到上限"
+				"（你需要确保在吃东西和技能的加成下，会降低到心晶的使用阈值之下）"
+			]
+			icon: "minecraft:skeleton_skull"
+			id: "2F34D2B480AB7C23"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "63D0D1A0BC0A0ABA"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "57F54E7A55DC26F8"
+				type: "checkmark"
+			}]
+			title: "死亡惩罚"
+			x: 19.4d
+			y: -4.0d
+		}
+		{
+			id: "6FA08C8BCB546F7F"
+			tasks: [{
+				id: "098413AFAF023A89"
+				type: "checkmark"
+			}]
+			title: "枪械"
+			x: 14.8d
+			y: 5.1000000000000005d
+		}
+		{
+			dependencies: ["6FA08C8BCB546F7F"]
+			description: [
+				"tacz版本为1.1.4，存在多种枪械工作台"
+				"如果在你查找枪械和配件的时候，没有发现你需要的"
+				"那么不妨好好查看一下jei显示的枪械工作台到底是什么"
+			]
+			icon: "tacz:gun_smith_table"
+			id: "4B579362172F39A3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13B5FC0435DBD4BC"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "384931443A620FBF"
+				type: "checkmark"
+			}]
+			title: "存在多种枪械工作台"
+			x: 16.9d
+			y: 5.1000000000000005d
+		}
+		{
+			dependencies: ["6FA08C8BCB546F7F"]
+			description: [
+				""
+				"枪械等级分为&a普通&b中级&d高级&e究级"
+				"等级会在枪械的左上角进行展示"
+				"这其中，普通、中级、高级都可以在战利品箱子中获得"
+				"究级枪械基本上只能在合成台利用许可来进行制作"
+				"枪械抽奖会包含所有等级枪械，同样分为四种等级"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 50
+					GunFireMode: "AUTO"
+					GunId: "trisdyna:fl3e_sd"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "4D78CFED0B327DF9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "76CBEACF6CE98817"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7856A9BD4624F4AB"
+				type: "checkmark"
+			}]
+			title: "枪械等级"
+			x: 18.1d
+			y: 4.000000000000001d
+		}
+		{
+			dependencies: ["6FA08C8BCB546F7F"]
+			description: [
+				"目前枪械合成还是在枪械工作台上进行"
+				"不过因为阶段性的缘故"
+				"只有持有对应等级的许可，才能制造对应的枪械"
+				"（枪械制造的许可可以在主线任务中获得）"
+				"子弹的合成可以分为枪械工作台与机械动力组装两种"
+				"机械动力组装的优点在于可自动化，生产材料消耗较少，产出较多"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:556x45"
+				}
+			}
+			id: "3AFE7DF525FB924D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3731B62F5388C7B9"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "478D30A0A7171CF5"
+				type: "checkmark"
+			}]
+			title: "有关枪械/子弹的合成"
+			x: 16.9d
+			y: 6.2d
+		}
+		{
+			dependencies: ["6FA08C8BCB546F7F"]
+			description: [
+				"新增两款枪械附魔：&e战术射击增强、减速子弹"
+				"&f顾名思义，减速子弹是可以给被攻击实体附加&a减速效果&f，而战术射击增强则是&6增加攻击伤害"
+				"还新增湮灭射击战术、爆裂射击战术与幻影射击战术，可自行查看"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "mryh:tactical_enhancement"
+						lvl: 5s
+					}]
+				}
+			}
+			id: "581693A929CED3E6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37C9200151E92306"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "73A31A3AD67CCED1"
+				type: "checkmark"
+			}]
+			title: "枪械附魔"
+			x: 18.1d
+			y: 6.2d
+		}
+		{
+			dependencies: ["6FA08C8BCB546F7F"]
+			description: [
+				"当你手持枪械对着工作台使用交互键时（目前仅原版枪械工作台）"
+				"你只能在工作台看到该枪可使用的配件与子弹"
+				"并且配件会显示数据的变化值"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:attachment"
+				tag: {
+					AttachmentId: "emxarms:sight_emx_tanh"
+				}
+			}
+			id: "37F733BA1D8A1660"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29A31F135E11A995"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6EDD17EF054CBCEC"
+				type: "checkmark"
+			}]
+			title: "快捷可用配件显示"
+			x: 18.1d
+			y: 5.1000000000000005d
+		}
+		{
+			dependencies: ["6FA08C8BCB546F7F"]
+			description: [
+				"由于整合包加入了Tacz addon模组"
+				"该模组添加了一个功能"
+				"在使用枪械的时候可用获取精妙背包的弹药信息"
+				"可以利用精妙背包强大的堆叠能力，来创造你的伪·创造弹药盒"
+				"子弹放入背包就可以被识别，再也不用担心原版背包空间不够，子弹不好放啦！"
+			]
+			icon: {
+				Count: 1
+				id: "sophisticatedbackpacks:backpack"
+				tag: {
+					borderColor: 8606770
+					clothColor: 8606770
+				}
+			}
+			id: "7B6268ED45ED7725"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0A84C22DB8B3C2AD"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "赞美伟大的真冬女神！"
+			tasks: [{
+				id: "0318DA1E8D7F26CD"
+				type: "checkmark"
+			}]
+			title: "精妙背包与子弹"
+			x: 16.9d
+			y: 4.000000000000001d
+		}
+		{
+			dependencies: ["6FA08C8BCB546F7F"]
+			description: [
+				"目前同类型同等级枪械的合成材料都是固定一致的"
+				"所以在你选择枪械时，请慎重选择（在前期获得许可时，尽量思考如何最大化利用）"
+			]
+			icon: "minecraft:oak_sign"
+			id: "7994912FC0787EC7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "504DA0F1BE7FD3C0"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3FE088B588DD304A"
+				type: "checkmark"
+			}]
+			title: "碎碎念"
+			x: 19.5d
+			y: 5.1000000000000005d
+		}
+		{
+			id: "0018C26F57B2726B"
+			tasks: [{
+				id: "1FA286E3904B3535"
+				type: "checkmark"
+			}]
+			title: "近战武器与护甲"
+			x: 14.8d
+			y: 2.1000000000000005d
+		}
+		{
+			dependencies: ["0018C26F57B2726B"]
+			description: [
+				"除了“三大部门”与“救世主”套装都可以在战利品箱子获取"
+				"除开“遗民”与“幸存”两种类型套装，其余套装需要机械动力来进行制造"
+				"中级套装与军队套装使用动力合成"
+				"高级装备、三大部门、救世主使用序列组装"
+			]
+			id: "3230798F8EA3576D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "035DD4444EBD2B9B"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2660133F6F2BEAC0"
+				type: "checkmark"
+			}]
+			title: "装备相关信息"
+			x: 16.5d
+			y: 2.1000000000000005d
+		}
+		{
+			id: "4B41E0A066FE930A"
+			tasks: [{
+				id: "0BFE1C69F314B9DF"
+				type: "checkmark"
+			}]
+			title: "饰品"
+			x: 14.8d
+			y: -0.8999999999999995d
+		}
+		{
+			dependencies: ["4B41E0A066FE930A"]
+			id: "6A1CD1671939E687"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C88C046F508031B"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "17DC7B9F6CD216B7"
+				type: "checkmark"
+			}]
+			title: "详情见收藏库章节"
+			x: 16.5d
+			y: -0.8999999999999995d
+		}
+		{
+			description: [
+				"&l&b科技方面并不强制推进，这章节属于创造优势，科技制造消耗的资源少产出多，而直接购买的价格是比较昂贵的"
+				"&l&3之后会有随着一定的指标，逐步降低价格，当前还在企划阶段未实装"
+			]
+			id: "14679A3FFAE055CA"
+			tasks: [{
+				id: "6D83BA7E4EC84CC0"
+				type: "checkmark"
+			}]
+			title: "科技与仓储"
+			x: 14.8d
+			y: -4.0d
+		}
+		{
+			dependencies: ["14679A3FFAE055CA"]
+			description: [
+				"&6机械动力"
+				"&3沉浸科技"
+				"&b精致存储"
+			]
+			id: "2741A057EA90D489"
+			tasks: [{
+				id: "4FF4B6952BECB79C"
+				type: "checkmark"
+			}]
+			title: "本整合包包含三个科技mod"
+			x: 16.5d
+			y: -4.0d
+		}
+		{
+			id: "716100CA00BC9BEF"
+			tasks: [{
+				id: "7F4F3ED3026E92F0"
+				type: "checkmark"
+			}]
+			title: "医疗系统"
+			x: 14.8d
+			y: -5.1d
+		}
+		{
+			dependencies: ["716100CA00BC9BEF"]
+			description: ["    鉴于上个版本&d各种负面buff折磨的玩家死去活来的&f，所以这个版本打算&a只保留一个流血和一个感染机制&f，&d其他症状全部ban掉&f，同时新增一个我自己加入的&6辐射机制。"]
+			icon: {
+				Count: 1
+				id: "mcore:steel_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "19E864B01F768DF5"
+			tasks: [{
+				id: "6B37407EED202618"
+				title: "感染"
+				type: "checkmark"
+			}]
+			title: "我好像生病了？"
+			x: 16.5d
+			y: -5.1d
+		}
+		{
+			id: "29AA98F09D1D0D5F"
+			tasks: [{
+				id: "193F4C0C1D5F7275"
+				type: "checkmark"
+			}]
+			title: "温度与水分"
+			x: 14.8d
+			y: -6.2d
+		}
+		{
+			dependencies: ["29AA98F09D1D0D5F"]
+			description: ["&l&f包内有着温度与口渴机制，保证他们正常，是非常重要的事情，否则各种debuff会无时无刻阻挠你"]
+			icon: "cold_sweat:thermometer"
+			id: "0B8984FDBF766CD4"
+			tasks: [{
+				id: "41672689AA21967F"
+				type: "checkmark"
+			}]
+			title: "注意自己的温度与口渴"
+			x: 16.5d
+			y: -6.2d
+		}
+	]
+	title: "&a包内机制引导"
+}

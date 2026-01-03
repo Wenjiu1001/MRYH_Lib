@@ -1,0 +1,56 @@
+{
+	icon: "supplementaries:present_pink"
+	id: "6057B01237099192"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{ count: 16, item: "apocalypsenow:money_block" }
+		{ count: 32, item: "apocalypsenow:money_block" }
+		{ count: 64, item: "apocalypsenow:money_block" }
+		{ item: "nameless_trinkets:mysterious_trinket" }
+		{ count: 4, item: "scalinghealth:heart_crystal" }
+		{ count: 4, item: "scalinghealth:power_crystal" }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "mryh:slowing_bullets"
+						lvl: 1s
+					}]
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "mryh:tactical_enhancement"
+						lvl: 1s
+					}]
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "mryh:unbreakable"
+						lvl: 1s
+					}]
+				}
+			}
+			weight: 0.1f
+		}
+		{ item: "minecraft:nether_star", weight: 0.1f }
+		{ item: "nameless_trinkets:cracked_crown", weight: 0.2f }
+		{ item: "nameless_trinkets:gods_crown", weight: 0.05f }
+		{ item: "nameless_trinkets:ethereal_wings", weight: 0.1f }
+	]
+	title: "高级悬赏奖励"
+}

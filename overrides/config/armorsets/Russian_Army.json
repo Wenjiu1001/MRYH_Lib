@@ -1,0 +1,102 @@
+{
+    "armorSetName": "Russian_Army",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:russian_army_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:russian_army_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:russian_army_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:russian_army_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 10,
+            "modifierUUID": "3ac208c0-ca81-4f2c-bc6c-7ef7c95bd0f8",
+            "description": "tooltips.mryh.armor.Russian_Army.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.attack_speed",
+            "value": 0.5,
+            "modifierUUID": "80158170-8fa4-4e1d-8bdb-82bfdc1d9245",
+            "description": "tooltips.mryh.armor.Russian_Army.2",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Russian_Army.3",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": 5,
+            "modifierUUID": "6ad10e60-d07e-42a9-9bff-7c5573a1e68d",
+            "description": "tooltips.mryh.armor.Russian_Army.4",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": 4,
+            "modifierUUID": "5e98c6e0-e836-47e9-a46f-17ad76c1e4a0",
+            "description": "tooltips.mryh.armor.Russian_Army.5",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:strength",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Russian_Army.6",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:haste",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Russian_Army.7",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Russian_Army",
+        "tooltips.mryh.armor.Russian_Army_1",
+        "tooltips.mryh.armor.Russian_Army_2"
+    ]
+}

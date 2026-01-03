@@ -1,0 +1,794 @@
+﻿[
+    {
+        "mob": [
+            "minecraft:zombie"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "mindist": 32,
+            "maxdist": 96,
+            "norestrictions": true,
+            "maxthis": 60
+        }
+    },
+    {
+        "mob": [
+            "minecraft:zombie"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "mindist": 32,
+            "maxdist": 96,
+            "norestrictions": true,
+            "maxthis": 60
+        }
+    },
+    {
+        "phase": "after_day0",
+        "mob": [
+            "spore:inf_human",
+            "spore:inf_villager",
+            "spore:inf_wanderer",
+            "spore:inf_witch",
+            "spore:inf_pillager",
+            "spore:inf_player",
+            "spore:inf_hazmat",
+            "spore:inf_drowned",
+            "spore:inf_husk",
+            "spore:inf_wandering_trader",
+            "spore:inf_evoker",
+            "spore:inf_vindicator"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minheight": 15,
+            "maxheight": 200,
+            "maxthis": 60
+        }
+    },
+    {
+        "phase": "after_day0",
+        "mob": [
+            "spore:inf_human",
+            "spore:inf_villager",
+            "spore:inf_wanderer",
+            "spore:inf_witch",
+            "spore:inf_pillager",
+            "spore:inf_player",
+            "spore:inf_hazmat",
+            "spore:inf_drowned",
+            "spore:inf_husk",
+            "spore:inf_wandering_trader",
+            "spore:inf_evoker",
+            "spore:inf_vindicator"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minheight": 15,
+            "maxheight": 200,
+            "maxthis": 60
+        }
+    },
+    {
+        "mob": [
+            "spore:busser"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "mindist": 32,
+            "maxdist": 64,
+            "norestrictions": true,
+            "maxthis": 20
+        }
+    },
+    {
+        "phase": "day0",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 20,
+            "maxverticaldist": 40,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day10",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day20",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day30",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day40",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day50",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day60",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day70",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day80",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "after_day90",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day0",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 20,
+            "maxverticaldist": 40,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day10",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day20",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day30",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day40",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day50",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day60",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day70",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "day80",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "after_day90",
+        "mobsfrombiome": "monster",
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 20,
+            "maxdist": 100,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 150
+        }
+    },
+    {
+        "phase": "after_day0",
+        "mob": [
+            "zombie_extreme:infected",
+            "zombie_extreme:parasite",
+            "undead_revamp2:the_moonflower"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 60
+        }
+    },
+    {
+        "phase": "after_day10",
+        "mob": [
+            "zombie_extreme:runner",
+            "zombie_extreme:devestated",
+            "tacz_npcs:test_scav",
+            "tacz_npcs:scav",
+            "undead_revamp2:thehorrorsdecoys",
+            "undead_revamp2:thegliter",
+            "undead_revamp2:therod",
+            "undead_revamp2:axestrom",
+            "undead_revamp2:thesmoker"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 60
+        }
+    },
+    {
+        "phase": "after_day20",
+        "mob": [
+            "zombie_extreme:crawler",
+            "zombie_extreme:infected_police",
+            "zombie_extreme:infected_hazmat",
+            "undead_revamp2:thesomnolence",
+            "undead_revamp2:theswarmer",
+            "undead_revamp2:thepregnant",
+            "undead_revamp2:thebidy",
+            "undead_revamp2:theskeeper"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 60
+        }
+    },
+    {
+        "phase": "after_day30",
+        "mob": [
+            "zombie_extreme:military",
+            "zombie_extreme:inflated",
+            "zombie_extreme:divided",
+            "undead_revamp2:thespectre",
+            "undead_revamp2:sucker",
+            "undead_revamp2:crackleball",
+            "undead_revamp2:invisiimmortal",
+            "undead_revamp2:theimmortal"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 60
+        }
+    },
+    {
+        "phase": "after_day40",
+        "mob": [
+            "zombie_extreme:infected_military",
+            "tacz_npcs:scav_usec_pistol_armored",
+            "tacz_npcs:scav_usec_pistol",
+            "tacz_npcs:scav_usec",
+            "tacz_npcs:scav_usec_armored",
+            "tacz_npc:terrorist_scav",
+            "undead_revamp2:thebeartamer",
+            "tacz_npc:terrorist_scav",
+            "tacz_npc:terrorist_scav_rifle",
+            "tacz_npc:usec_scav_pistol",
+            "undead_revamp2:thewolf"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 60
+        }
+    },
+    {
+        "phase": "after_day50",
+        "mob": [
+            "zombie_extreme:clicker",
+            "zombie_extreme:boomer",
+            "zombie_extreme:revived",
+            "tacz_npcs:terrorist_scav_pistol",
+            "tacz_npcs:terrorist_scav_pistol_armored",
+            "tacz_npcs:terrorist_scav",
+            "tacz_npcs:terrorist_no_armor",
+            "undead_revamp2:thespitter",
+            "undead_revamp2:invisiblebidy",
+            "undead_revamp2:thebidyupside",
+            "undead_revamp2:deadclogger",
+            "undead_revamp2:theordure",
+            "undead_revamp2:clogger",
+            "undead_revamp2:invisiclogger",
+            "undead_revamp2:bomber",
+            "mutantmonsters:mutant_zombie",
+            "mutantmonsters:mutant_skeleton",
+            "mutantmonsters:mutant_enderman",
+            "mutantmonsters:mutant_creeper"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 60
+        }
+    },
+    {
+        "phase": "after_day60",
+        "mob": [
+            "zombie_extreme:assasin_black_ops",
+            "zombie_extreme:chainsaw",
+            "zombie_extreme:infected_juggernaut",
+            "undead_revamp2:thebeartamer"
+        ],
+        "persecond": 0.05,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 40
+        }
+    },
+    {
+        "phase": "after_day70",
+        "mob": [
+            "zombie_extreme:faceless",
+            "zombie_extreme:ram",
+            "undead_revamp2:slaveman"
+        ],
+        "persecond": 0.05,
+        "attempts": 5,
+        "amount": {
+            "minimum": 6,
+            "maximum": 12
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 40
+        }
+    },
+    {
+        "phase": "after_day80",
+        "mob": [
+            "zombie_extreme:fetus",
+            "zombie_extreme:night_hunter",
+            "zombie_extreme:goon",
+            "undead_revamp2:theheavy",
+            "undead_revamp2:thehorrors"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 20
+        }
+    },
+    {
+        "phase": "after_day90",
+        "mob": [
+            "zombie_extreme:rat_king",
+            "zombie_extreme:demolisher",
+            "zombie_extreme:zero_patient"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "minecraft:overworld",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 20
+        }
+    },
+    {
+        "phase": "after_day60",
+        "mob": [
+            "spore:proto"
+        ],
+        "persecond": 0.5,
+        "attempts": 5,
+        "amount": {
+            "minimum": 2,
+            "maximum": 5
+        },
+        "conditions": {
+            "dimension": "lostcities:lostcity",
+            "norestrictions": true,
+            "mindist": 32,
+            "maxdist": 128,
+            "minverticaldist": 10,
+            "maxverticaldist": 20,
+            "maxthis": 4
+        }
+    }
+]

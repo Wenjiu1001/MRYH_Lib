@@ -1,0 +1,404 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "d",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:yellow_carpet"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:spruce_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "有",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "minecraft:phantom"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "289s",
+          "x": -19,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 30,
+          "z": 16,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "封",
+        "block": "doomsday_decoration:shelf[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "呆",
+        "block": "doomsday_decoration:carton_3[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -19,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -47,
+          "Items": [],
+          "z": 11,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "下",
+        "block": "doomsday_decoration:shelf_3[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -29,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 5,
+          "Items": [],
+          "z": 12,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "田",
+        "block": "doomsday_decoration:cart[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "铭",
+        "block": "doomsday_decoration:cart_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "铁",
+        "block": "doomsday_decoration:shelf[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "微",
+        "block": "doomsday_decoration:shelf_4[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -24,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 1,
+          "Items": [],
+          "z": 13,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "搞",
+        "block": "doomsday_decoration:shelf_3[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -20,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -3,
+          "Items": [],
+          "z": 13,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "抱",
+        "block": "minecraft:dark_oak_door[facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:brown_carpet"
+      },
+      {
+        "char": "Г",
+        "block": "minecraft:spruce_stairs[facing\u003deast,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ӡ",
+        "block": "biomesoplenty:smooth_white_sandstone_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "缺",
+        "block": "doomsday_decoration:carton[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -29,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -46,
+          "Items": [],
+          "z": 11,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "拜",
+        "block": "minecraft:dark_oak_door[facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "艺",
+        "block": "doomsday_decoration:toolbox[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -28,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 15,
+          "Items": [],
+          "z": 11,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "尤",
+        "block": "doomsday_decoration:carton[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -19,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 23,
+          "Items": [],
+          "z": 11,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "险",
+        "block": "doomsday_decoration:carton_3[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -29,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -21,
+          "Items": [],
+          "z": 12,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "k",
+        "block": "doomsday_decoration:roundlamps_3[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "姐",
+        "block": "doomsday_decoration:toolbox[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -24,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 7,
+          "Items": [],
+          "z": 13,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "仔",
+        "block": "doomsday_decoration:toolbox[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -19,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -1,
+          "Items": [],
+          "z": 13,
+          "id": "doomsday_addon:container"
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "aaaaaaaaaaaaabcb",
+      "aaaaaaaaaaaaabbb",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaaaabb",
+      "abbaabaaaabaaabb",
+      "abcbbcbbbbcbbbcb",
+      "abbbbbbbbbbbbbbb",
+      "abbbbbbbbbbbbbbb",
+      "abbbbbbbbbbbbbbb",
+      "abcbbbbbbbbbbbcb",
+      "aabbbbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "aaaaaaaaaaaaabcd",
+      "aaaaaaaaaaaaabdf",
+      "aaaaaaaaaaaaahdf",
+      "aaaaaaaaaaaaahdf",
+      "aaaaaaaaaaaaahdf",
+      "abbaabaaaabaahdf",
+      "abcbbcbbbbcbbbcf",
+      "abb有封aaaaaaaa呆bf",
+      "abb下aaa下aa田a铭铁bf",
+      "abbaaaaa微aaa搞abf",
+      "abcbbb抱bbbbbbbcf",
+      "aadggggggggggggg"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "aaaaaaaaaaaaabcd",
+      "aaaaaaaaaaaaabda",
+      "aaaaaaaaaaaaaГda",
+      "aaaaaaaaaaaaaГda",
+      "aaaaaaaaaaaaaГda",
+      "abbaabaaaabaaГda",
+      "abcddcddddcdddca",
+      "aӠd缺aaaaaaaaaaba",
+      "aӠdaaaaaaaaaaaba",
+      "aӠdaaaaaaaaaaaba",
+      "abcbbb拜bbbbbbbca",
+      "aadaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "aaaaaaaaaaaaabcd",
+      "aaaaaaaaaaaaabda",
+      "aaaaaaaaaaaaahda",
+      "aaaaaaaaaaaaahda",
+      "aaaaaaaaaaaaahda",
+      "abbaabaaaabaahda",
+      "abcbbcbbbbcbbbca",
+      "abba艺aaaaaaaa尤ba",
+      "abb险akaaaaakaaba",
+      "abbaaaaa姐aaaa仔ba",
+      "abcbbbbbbbbbbbca",
+      "aadaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaabbbb",
+      "aaaaaaaaaaaabbbb",
+      "aaaaaaaaaaaabbcb",
+      "aaaaaaaaaaaabbbb",
+      "aaaaaaaaaaaabbbb",
+      "aaaaaaaaaaaabbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbcbbcbbbbcbbbcb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbcbbbbbbbbbbbcb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabcd",
+      "aaaaaaaaaaaaabdf",
+      "aaaaaaaaaaaaahdf",
+      "aaaaaaaaaaaaahdf",
+      "aaaaaaaaaaaaahdf",
+      "abbaaaaaaaaaahdf",
+      "abcbbcbbbbcbbbcf",
+      "abb有封aaaaaaaa呆bf",
+      "abb下aaa下aa田a铭铁bf",
+      "abbaaaaa微aaa搞abf",
+      "abcbbb抱bbbbbbbcf",
+      "aadggggggggggggg"
+    ]
+  ]
+}

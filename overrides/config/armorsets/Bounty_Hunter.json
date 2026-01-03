@@ -1,0 +1,102 @@
+{
+    "armorSetName": "Bounty_Hunter",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "max_armory:mingguang_armor_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "max_armory:mingguang_armor_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "max_armory:lamellar_armor_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "max_armory:lamellar_armor_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.attack_damage",
+            "value": 5,
+            "modifierUUID": "5a3240ce-7042-4b53-a380-a4d7d2aa2bb3",
+            "description": "tooltips.mryh.armor.Bounty_Hunter.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "puffish_attributes:player.melee_damage",
+            "value": 0.1,
+            "modifierUUID": "3670e4ab-a85e-4498-a724-e1523b011ba3",
+            "description": "tooltips.mryh.armor.Bounty_Hunter.2",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": -3,
+            "modifierUUID": "da687d35-e282-4910-aec2-8cb7b25b542c",
+            "description": "tooltips.mryh.armor.Bounty_Hunter.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": -4,
+            "modifierUUID": "9d7c0bf9-de90-4dde-91b4-0ae89c3fb624",
+            "description": "tooltips.mryh.armor.Bounty_Hunter.4",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 2.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Bounty_Hunter.5",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:regeneration",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Bounty_Hunter.6",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:absorption",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Bounty_Hunter.7",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Bounty_Hunter",
+        "tooltips.mryh.armor.Bounty_Hunter_1",
+        "tooltips.mryh.armor.Bounty_Hunter_2"
+    ]
+}

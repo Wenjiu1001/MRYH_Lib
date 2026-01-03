@@ -1,0 +1,82 @@
+{
+    "armorSetName": "Canadian_Army",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:canadian_army_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:canadian_army_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:canadian_army_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:canadian_army_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 10,
+            "modifierUUID": "2e0eba23-7ca7-4db2-8534-c4a6a800185d",
+            "description": "tooltips.mryh.armor.Canadian_Army.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Canadian_Army.2",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": 5,
+            "modifierUUID": "0fde36c5-c030-4ed8-82e1-cfdc2dad05a1",
+            "description": "tooltips.mryh.armor.Canadian_Army.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": 4,
+            "modifierUUID": "72ecb10d-6f82-4c8a-9e11-46e1e2204050",
+            "description": "tooltips.mryh.armor.Canadian_Army.4",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:absorption",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Canadian_Army.5",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Canadian_Army",
+        "tooltips.mryh.armor.Canadian_Army_1",
+        "tooltips.mryh.armor.Canadian_Army_2"
+    ]
+}

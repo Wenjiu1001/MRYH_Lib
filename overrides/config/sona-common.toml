@@ -1,0 +1,330 @@
+
+["Infection System"]
+	#Whether to turn on the infection system.
+	#The Serverside controls the switching of the system and the Clientside controls the display of the HUD.
+	"Turn on Infection System" = true
+	#Mobs that cause infections and how much infection they can cause (melee attacks only), including undead by default.
+	#Format: "minecraft:zombie, 2" ("" required) means that zombies will causes twice as much infection as normally infected mobs.
+	"Source of Infection Mobs" = ["minecraft:zombie,2", "minecraft:zombie_villager,2", "minecraft:husk,2", "minecraft:drowned,2", "minecraft:zombie_horse,2", "minecraft:zombified_piglin,2", "minecraft:zoglin,2", "hordes:zombie_player,2", "hordes:drowned_player,2", "hordes:husk_player,2", "minecraft:blaze,2", "minecraft:cave_spider,2", "minecraft:creeper,2", "minecraft:drowned,2", "minecraft:elder_guardian,2", "minecraft:ender_dragon,2", "minecraft:enderman,2", "minecraft:endermite,2", "minecraft:evoker,2", "minecraft:ghast,2", "minecraft:giant,2", "minecraft:guardian,2", "minecraft:hoglin,2", "minecraft:husk,2", "minecraft:illusioner,2", "minecraft:magma_cube,2", "minecraft:phantom,2", "minecraft:piglin,2", "minecraft:piglin_brute,2", "minecraft:pillager,2", "minecraft:ravager,2", "minecraft:shulker,2", "minecraft:silverfish,2", "minecraft:skeleton,2", "minecraft:slime,2", "minecraft:spider,2", "minecraft:stray,2", "minecraft:vex,2", "minecraft:vindicator,2", "minecraft:warden,2", "minecraft:witch,2", "minecraft:wither,2", "minecraft:wither_skeleton,2", "minecraft:zoglin,2", "minecraft:zombie,2", "minecraft:zombie_villager,2", "minecraft:zombified_piglin,2", "mutantsbuff:shockwaves,2", "mutantsbuff:shockwave,2", "mutantsbuff:invul,2", "mutantsbuff:explosion,2", "mutantsbuff:stable_explosion,2", "hordes:zombie_player,2", "hordes:husk_player,2", "hordes:drowned_player,2", "max_armory:east_soldier,2", "max_armory:esat_officer,2", "zombiekit:drone,2", "zombiekit:heavy_machine_gun,2", "zombiekit:uv_lamp,2", "mutantmonsters:mutant_creeper,2", "mutantmonsters:mutant_enderman,2", "mutantmonsters:mutant_skeleton,2", "mutantmonsters:mutant_zombie,2", "mutantmonsters:endersoul_clone,2", "undead_revamp2:thespectre,2", "undead_revamp2:bomber,2", "undead_revamp2:thepregnant,2", "undead_revamp2:thespitter,2", "undead_revamp2:theheavy,2", "undead_revamp2:clogger,2", "undead_revamp2:deadclogger,2", "undead_revamp2:invisiclogger,2", "undead_revamp2:thehorrors,2", "undead_revamp2:thehorrorsdecoys,2", "undead_revamp2:thesmoker,2", "undead_revamp2:the_moonflower,2", "undead_revamp2:thegliter,2", "undead_revamp2:sucker,2", "undead_revamp2:thehunter,2", "undead_revamp2:theordure,2", "undead_revamp2:theswarmer,2", "undead_revamp2:thebidy,2", "undead_revamp2:invisiblebidy,2", "undead_revamp2:thebeartamer,2", "undead_revamp2:thewolf,2", "undead_revamp2:slaveman,2", "undead_revamp2:therod,2", "undead_revamp2:theimmortal,2", "undead_revamp2:invisiimmortal,2", "undead_revamp2:theskeeper,2", "undead_revamp2:thesomnolence,2", "undead_revamp2:axestrom,2", "undead_revamp2:crackleball,2", "undead_revamp2:thebidyupside,2", "undead_revamp2:flame,2", "undead_revamp2:coppertar,2", "undead_revamp2:propball_1,2", "undead_revamp2:smokesmitter,2", "undead_revamp2:thelurker,2", "immersiveengineering:fusilier,2", "immersiveengineering:commando,2", "immersiveengineering:bulwark,2", "zombie_extreme:infected,2", "zombie_extreme:runner,2", "zombie_extreme:infected_police,2", "zombie_extreme:infected_hazmat,2", "zombie_extreme:infected_military,2", "zombie_extreme:infected_juggernaut,2", "zombie_extreme:boomer,2", "zombie_extreme:crawler,2", "zombie_extreme:demolisher,2", "zombie_extreme:ram,2", "zombie_extreme:chainsaw,2", "zombie_extreme:explosive_infected,2", "zombie_extreme:night_hunter,2", "zombie_extreme:rat_king,2", "zombie_extreme:clicker,2", "zombie_extreme:inflated,2", "zombie_extreme:faceless,2", "zombie_extreme:goon,2", "zombie_extreme:revived,2", "zombie_extreme:divided,2", "zombie_extreme:devestated,2", "zombie_extreme:parasite,2", "zombie_extreme:zero_patient,2", "zombie_extreme:fetus,2", "zombie_extreme:assasin_black_ops,2", "apocalypsenow:runner_57,2", "apocalypsenow:military_01,2", "apocalypsenow:military_02,2", "apocalypsenow:military_medic,2", "apocalypsenow:soldiers,2", "apocalypsenow:soldiers_02,2", "apocalypsenow:hunter,2", "apocalypsenow:walker_1,2", "apocalypsenow:walker_2,2", "apocalypsenow:walker_3,2", "apocalypsenow:walker_4,2", "apocalypsenow:walker_5,2", "apocalypsenow:walker_6,2", "apocalypsenow:walker_7,2", "apocalypsenow:walker_8,2", "apocalypsenow:walker_9,2", "apocalypsenow:walker_10,2", "apocalypsenow:walker_11,2", "apocalypsenow:walker_12,2", "apocalypsenow:walker_13,2", "apocalypsenow:walker_14,2", "apocalypsenow:walker_15,2", "apocalypsenow:walker_16,2", "apocalypsenow:walker_17,2", "apocalypsenow:walker_18,2", "apocalypsenow:walker_19,2", "apocalypsenow:walker_20,2", "apocalypsenow:walker_21,2", "apocalypsenow:walker_22,2", "apocalypsenow:walker_23,2", "apocalypsenow:walker_24,2", "apocalypsenow:walker_25,2", "apocalypsenow:walker_26,2", "apocalypsenow:walker_27,2", "apocalypsenow:walker_28,2", "apocalypsenow:walker_29,2", "apocalypsenow:walker_30,2", "apocalypsenow:runner_31,2", "apocalypsenow:runner_32,2", "apocalypsenow:runner_33,2", "apocalypsenow:runner_34,2", "apocalypsenow:runner_35,2", "apocalypsenow:runner_36,2", "apocalypsenow:runner_37,2", "apocalypsenow:runner_38,2", "apocalypsenow:runner_39,2", "apocalypsenow:runner_40,2", "apocalypsenow:runner_41,2", "apocalypsenow:runner_42,2", "apocalypsenow:runner_43,2", "apocalypsenow:runner_44,2", "apocalypsenow:runner_45,2", "apocalypsenow:runner_46,2", "apocalypsenow:runner_47,2", "apocalypsenow:runner_48,2", "apocalypsenow:runner_49,2", "apocalypsenow:runner_50,2", "apocalypsenow:runner_51,2", "apocalypsenow:runner_52,2", "apocalypsenow:runner_53,2", "apocalypsenow:runner_54,2", "apocalypsenow:runner_55,2", "apocalypsenow:crawler_1,2", "apocalypsenow:crawler_2,2", "apocalypsenow:crawler_3,2", "apocalypsenow:crawler_4,2", "apocalypsenow:looter_2,2", "apocalypsenow:looter_3,2", "apocalypsenow:looter_4,2", "apocalypsenow:looter_5,2", "apocalypsenow:runner_56,2", "apocalypsenow:horde_1,2", "apocalypsenow:horde_2,2", "apocalypsenow:horde_3,2", "apocalypsenow:horde_4,2", "apocalypsenow:horde_5,2", "apocalypsenow:cannibal,2", "modern_structures:human_2,2"]
+	#Projectiles that cause infections and how much infection they can cause.
+	#Format: "minecraft:arrow, 2" ("" required) means that zombies will causes twice as much infection as normally infected projectiles.
+	"Source of Infection Projectiles" = []
+	#Items that cause or cure infection.
+	#Format: "minecraft:rotten_flesh, 75, 8, 12" ("" required) means that using rotting flesh has a 75% chance of gaining 8-12(can be negative) infection level.
+	#Tag supported.
+	"Source of Infection Items" = ["minecraft:rotten_flesh, 75, 8, 12", "minecraft:enchanted_golden_apple, 100, -100, -100", "minecraft:golden_apple, 100, -30, -30", "mryh:deinfection,100, -30, -30"]
+	#Mobs that can be infected.
+	#Format: "minecraft:villager" ("" required)
+	"Infected Mobs" = []
+	#Whether to taint the player's message at a high level infection.
+	"Taint Message" = true
+	#Whether an entity with a high infection level becomes a zombie after death.
+	"Turn into a Zombie" = true
+	#An entity's infection level needs to be greater than the threshold to become a zombie after death.
+	#Range: 0 ~ 100
+	"Infection Level Threshold" = 75
+	#The list of zombies that susceptible livings transform into upon death when the infection value exceeds the threshold.
+	#Format: "minecraft:zombie, 80" ("" required) means that each dead has a weight of 80 to turn into a zombie.
+	"Zombie List" = ["minecraft:zombie, 80", "minecraft:husk, 20"]
+	#This weight is multiplied for each infection increase.
+	#For example, if this value is set to 0.5, when the infection should increase by 8, the actual increase is 8 * 0.5 = 4.
+	#Range: 0.0 ~ 5.0
+	"Infection Weight" = 1.5
+	#When a player dies, if the infection value is higher than this value, the infection value will be equal to this value upon respawn.
+	#Range: 0.0 ~ 100.0
+	"Infection Initial Value" = 0.0
+	#Which susceptible entities transform into specific mobs upon death when the infection value exceeds the threshold.
+	#Format: "minecraft:villager, minecraft:zombie_villager", meaning that a villager will turn into a zombie villager upon death when the infection value exceeds the threshold.
+	#This setting takes priority over the Zombie List.
+	#
+	"Specific Zombie List" = []
+
+	["Infection System"."Infection HUD Customize"]
+		#Select the HUD preset, 0 is customized.
+		#Range: 0 ~ 3
+		"HUD Preset" = 2
+		#Range: 0 ~ 2048
+		"HUD X Offset (needs HUD Preset is 0)" = 250
+		#Range: 0 ~ 2048
+		"HUD Y Offset (needs HUD Preset is 0)" = 50
+
+	["Infection System"."Infected Zone"]
+		#Whether to turn on the infected zone generation.
+		#The Serverside controls the switching of the generation and the Clientside controls the display.
+		"Turn on Infected Zone Generation" = false
+		#Distance from spawn to chunk zero.
+		#When the level is generated, a chunk at this distance from the spawn point will be randomly selected as chunk zero.
+		#Range: 0 ~ 100000
+		"Zero Chunk Distance" = 0
+		#Infected Zone Generation Method:
+		#If the value is 1, a large low-level infected zone will be generated around Chunk Zero, and the average infection level will increase extremely slowly as the distance from Chunk Zero increases.
+		#If the value is 2, a large high-level infected zone will be generated around Chunk Zero, and the average infection level will decrease gradually as the distance from Chunk Zero increases.
+		#If the value is 0, the infected zones will be generated based on the expression defined in Infected Zone Custom Generation.
+		#
+		#Range: 0 ~ 2
+		"Infected Zone Generation" = 1
+		#Custom generation expression of infected zones.
+		#You can use +, -, *, /, and ^.
+		#Use 'T' to represent the in-game day and 'D' to represent the distance of the chunk from Chunk Zero (case-sensitive).
+		#
+		"Infected Zone Custom Generation" = ""
+		#Expression for chunk infection level change over time.
+		#The updated chunk infection value equals the value calculated from the expression plus the original infection value.
+		#Updates once per in-game day. Leave blank to disable this feature.
+		#You can use +, -, *, /, and ^.
+		#Use 'T' to represent number of in-game days between updates,
+		#'D' to represent the distance of the chunk from Chunk Zero,
+		#'O' to represent the origin level of chunk infection,
+		#'A' to represent the the average infection level of the surrounding eight chunks.
+		#(case-sensitive)
+		#
+		"Infected Zone Custom Increasement" = ""
+		#Define the infection-zone level for specific structures.
+		#Format: "minecraft:village_plain, 10". This means the Plains Village will have an infection value of 10.
+		#Lost Cities Supported.
+		#
+		"Infected Zone Structure" = []
+		#Define the infection-zone level for specific blocks.
+		#Format: "minecraft:water, 10". This means the water will have an infection value of 10.
+		#
+		"Infected Zone Block" = []
+		#Which mobs are only allowed to spawn in infection zones within a specific infection value range.
+		#The mod will not actively spawn these mobs; it only restricts them from NATURAL spawning in where infection value is outside the specified range.
+		#Format: "minecraft:husk, 20, 60" means that husks will only spawn in where the infection value is greater than 20 and less than 60.
+		#
+		"Infected Zone Mob" = []
+
+		["Infection System"."Infected Zone"."Infected Zone Client Side Customize"]
+			#The color of the infected zone fog.
+			#Format: 'R, G, B'.
+			#Leave blank for no fog.
+			#
+			"Infected Zone Fog Color" = "198, 170, 113"
+			#The color of the infected zone sky.
+			#Format: 'R, G, B'.
+			#Leave blank for origin color.
+			#
+			"Infected Zone Sky Color" = "198, 170, 113"
+			#The color of the infected zone grass.
+			#Format: 'R, G, B'.
+			#Leave blank for origin color.
+			#
+			"Infected Zone Grass Color" = "144, 129, 77"
+			#The color of the infected zone water.
+			#Format: 'R, G, B'.
+			#Leave blank for origin color.
+			#
+			"Infected Zone Water Color" = "121, 72, 36"
+
+["Injury System"]
+	#Whether to turn on the injury system.
+	#The Serverside controls the switching of the system and the Clientside controls the display of the HUD.
+	"Turn on Injury System" = true
+	#Whether to recover the injury level by sleep.
+	"Heal By Sleep" = true
+	#How much can injury level be recovered by once sleep.
+	#Range: 0 ~ 100
+	"Sleep Heal Amount" = 25
+	#Whether bandage level greater than 0 is required to recover from sleep when the injury level is too low.
+	"Heal Need Bandage" = true
+	#Injury level below threshold will require bandage level to recover by sleep.
+	#Range: 0 ~ 100
+	"Injury Level Threshold" = 50
+	#DamageSources that don't cause injury.
+	#Format: "outOfWorld" ("" required)
+	"DamageSource Blacklist" = ["outOfWorld", "drown", "starve", "magic", "wither", "dryout", "freeze", "inWall"]
+	#Items that cure injury.
+	#Format: "minecraft:enchanted_golden_apple, 30, 50" ("" required) means that using Enchanted Golden Apple will gain 30 injury level and 50 bandage level.
+	"Cure Injury Items" = ["minecraft:enchanted_golden_apple, 30, 50", "minecraft:golden_apple, 10, 20", "apocalypsenow:rags, 10, 10", "apocalypsenow:cleanrags, 10, 10", "apocalypsenow:bandage, 10, 10", "zombie_extreme:bandage, 10, 10", "scalinghealth:bandages, 10, 10", "zombiekit:bandage, 10, 10"]
+	#This weight is multiplied for each injury and bandage decrease.
+	#For example, if this value is set to 0.5, when the injury or bandage should decrease by 8, the actual decrease is 8 * 0.5 = 4.
+	#Range: 0.0 ~ 5.0
+	"Injury Weight" = 1
+	#When a player dies, if the injury value is lower than this value, the injury value will be equal to this value upon respawn.
+	#Range: 0.0 ~ 100.0
+	"Injury Initial Value" = 100.0
+
+	["Injury System"."Injury HUD Customize"]
+		#Select the HUD preset, 0 is customized.
+		#Range: 0 ~ 3
+		"HUD Preset" = 1
+		#Range: 0 ~ 2048
+		"HUD X Offset (needs HUD Preset is 0)" = 0
+		#Range: 0 ~ 2048
+		"HUD Y Offset (needs HUD Preset is 0)" = 0
+		#Whether the HUD rises when underwater. (needs HUD Preset is 0)
+		"Rise Underwater" = false
+
+["Rot System"]
+	#Whether to turn on the rot system.
+	#The Serverside controls the switching of the system and the Clientside controls the display of the HUD.
+	"Turn on Rot System" = false
+	#Whether to the food can be stackable with different level of the rot.
+	#If turned on, food's level of rot will be averaged based on quantity when stacked.
+	#WARNING: This feature is not compatible with the backpack module for now.
+	#
+	"Rot Stackable" = true
+	#Whether to consume food that is not fresh may lead to nausea or poisonings.
+	"Food not Fresh Causes Nausea" = true
+	#Whether the temperature of the biome in which the entity or block is located and height affect the rate of rot.
+	"Temperature Affects Rot" = true
+	#Food that doesn't rot.
+	#Format: "minecraft:golden_apple" ("" required)
+	"Food WhiteList" = ["minecraft:golden_carrot", "minecraft:enchanted_golden_apple", "minecraft:golden_apple"]
+	#Blocks in which food rot is not affected by temperature.
+	#Format: "minecraft:ender_chest" ("" required)
+	"Block WhiteList" = []
+	#Specific parameters of the rot.
+	#Format: "minecraft:porkchop, 1.5, minecraft:rotten_flesh" ("" required) means porkchop will rot at 1.5 times the rate and will end up as rotten flesh.
+	#By default, food rots for 5 game days, and rotten food will simply disappear.
+	#Tag supported.
+	"Rot Parameters" = ["#forge:cooked_meat, 1.0, minecraft:rotten_flesh", "#forge:raw_meat, 1.5, minecraft:rotten_flesh", "minecraft:spider_eye, 2.0, minecraft:air", "minecraft:rotten_flesh, 2.0, minecraft:air"]
+	#Rate of food decay in different block containers.
+	#Format: "minecraft:chest, 0.8" ("" required) means food in chests will rot at 0.8 times the rate.
+	"Block Container Detail" = ["minecraft:ender_chest, 0"]
+	#This weight is multiplied for each rot increase.
+	#For example, if this value is set to 0.5, when the rot should increase by 8, the actual increase is 8 * 0.5 = 4.
+	#Range: 0.0 ~ 5.0
+	"Rot Weight" = 1.0
+	#Whether to allow players to warp food (The food warpped will rot slower).
+	"Wrap Food" = true
+	#How much does the rate of rotting of wrapped food decrease.
+	#Range: 0.0 ~ 1.0
+	"Warped Food Rot Rate" = 0.5
+	#Probability of food being wrapped in loot chests.
+	#Range: 0.0 ~ 1.0
+	"Warped Food Chance" = 0.5
+	#The items can warp food when in offhand.Format: "minecraft:apple" ("" required)
+	"Warp Items" = []
+	#The default output of rotting; leave empty for no output.
+	"Rot Output" = ""
+
+["Rust System"]
+	#Whether to turn on the rust system.
+	#The Serverside controls the switching of the system and the Clientside controls the display of the HUD.
+	"Turn on Rust System" = false
+	#Items that don't rust.
+	#Format: "minecraft:iron_sword" ("" required)
+	#By default, all armors, tools and weapons where the materials are iron will be rust.
+	#
+	"Rust WhiteList" = []
+	#Items will rust even if it isn't made of iron.
+	#Format: "minecraft:iron_sword" ("" required)
+	#
+	"Rust BlackList" = []
+	#Items that can prevent rusting.
+	#Format: "minecraft:quartz, 30, 10" ("" required) means that using quartz consumes 10 of its durability (If the item isn't damageable item it will be consumed directly) and removes 30 of rust.
+	#You need to hold your item need to be descaled in your mainhand with rust removal item in offhand and right click with shift.
+	#
+	"Rust Removal Item" = ["zombiekit:sandpaper, 20, 1", "create:sand_paper, 20, 1", "create:red_sand_paper, 20, 1"]
+	#Items that can prevent rusting.
+	#Format: "minecraft:honeycomb, 10" ("" required) means that using honeycomb consumes 10 of its durability (If the item isn't damageable item it will be consumed directly) to wax item.
+	#You need to hold your item need to be waxed in your mainhand with wax item in offhand and right click with shift.
+	#
+	"Wax Item" = ["minecraft:honeycomb, 1"]
+	#Whether the wax coating is permanent.
+	"Wax Coating Permanent" = false
+	#If the wax coating is not permanent the number of times it can be used.
+	#Range: > 1
+	"Wax Coating Durability" = 50
+	#This weight is multiplied for each rust increase.
+	#For example, if this value is set to 0.5, when the rust should increase by 8, the actual increase is 8 * 0.5 = 4.
+	#Range: 0.0 ~ 5.0
+	"Rust Weight" = 1.0
+
+["Sound System"]
+	#Whether to turn on the sound system.
+	#This system will cause the mobs attracted by sound.
+	"Turn on Sound System" = true
+	#The sound will attract mobs.
+	#Format: "minecraft:entity.generic.explode, 3" ("" required) means that the mobs within (3 + 1) * (0.3 * FOLLOW_RANGE) are attracted to the sound.
+	#Format: "$chest, 1" ("" required) means that sounds whose name contain "chest" will attract the mobs.
+	#
+	"Sound WhiteList" = ["sona:crate, 1", "minecraft:entity.generic.explode, 3", "$chest, 0"]
+	#The mobs will be attracted by sound.
+	#Format: "minecraft:zombie" ("" required)
+	#By default, all undead mobs will be attracted.
+	#
+	"Attracted Mob WhiteList" = []
+	#The mobs will NOT be attracted by sound.
+	#Format: "minecraft:zombie" ("" required)
+	#
+	"Attracted Mob BlackList" = []
+	#Whether the sprint attracts the mobs.
+	"Sprint Sound" = true
+	#Increased seconds to attract mobs per level of sound.
+	#Range: 1 ~ 100
+	"Increased Seconds" = 5
+
+	["Sound System"."Tacz & sbw"]
+		#Whether the gun or vehicle in tacz or sbw will attract mobs when fire
+		"Gun Fire Attraction" = true
+		#The gun id will not attract mobs.
+		#Format: "tacz:ai_awp" ("" required)
+		#
+		"Gun WhiteList" = []
+		#The range of mobs that will be attracted without silencer.
+		#For example, if this value is set to 4, the mobs within 4 * (0.3 * FOLLOW_RANGE) would be attracted to fire sound.
+		#Range: 0 ~ 10
+		"Fire Range" = 4
+		#The range of mobs that will be attracted with silencer.
+		#For example, if this value is set to 1, the mobs within 1 * (0.3 * FOLLOW_RANGE) would be attracted to fire sound with silencer.
+		#Range: 0 ~ 10
+		"Silencer Range" = 1
+
+["Inventory Keep"]
+	#Whether or not the player keeps the items in the armor slots after death.
+	"Armor Keep" = false
+	#Items kept after death.
+	"Keep Whitelist" = []
+
+[Misc]
+	#Whether physical effects (e.g. Ignition, Frost, etc.) can be removed by items that remove all effects.
+	"Physical Effects Remove" = false
+	#Loot containers have a chance of being locked when they are generated.
+	#Range: 0.0 ~ 100.0
+	"Loot Container Locked Percent" = 10.0
+	#The Items can break the lock.
+	#Format: "zombiekit:crowbar, 30" ("" required) means that iron_crowbar has a 30% chance of opening locked chests every time right click locked container.
+	#
+	"Unlock Items" = ["zombiekit:crowbar, 60", "zombiekit:netherite_crowbar, 90", "modern_structures:crowbar, 60", "marbledsarsenal:crowbar, 60", "apocalypsenow:crowbar, 60", "apocalypsenow:red_crowbar, 60", "zombie_extreme:crowbar, 60"]
+	#Whether only loot containers with the loot table in the whitelist will be locked.
+	"Lock Table Whitelist Mode Open" = false
+	#The Loot Table will be locked.
+	#Format: "chests/end_city_treasure" or "zombiekit:chests/tool" ("" required)
+	#
+	"Lock Table Whitelist" = ["zombie_extreme:dead_body", "zombie_extreme:blocks/birdsnest"]
+	#Whether or not to enable enhanced camouflage, when enabled, monsters will lose their target if there is a line of sight obstacle between them when tracking a camouflaged target.
+	"Enhanced Camouflage" = false
+	#The cooldown ticks of use unlock items
+	#1 sec = 20 ticks
+	#Range: 0 ~ 1000
+	"Unlock Items Cooldown" = 160
+	#Whether or not the dot damage from effect such as ignition can bypass the invulnerable time.
+	"Bypass Invulnerable Dot" = true
+	#The damage received by a stunned creature is increased by a certain multiplier of the original damage.
+	#Range: 1.0 ~ 10.0
+	"Stun Damage Multiplier" = 1.2
+	#The BlockEntity will NOT be locked.
+	#Format: "minecraft:chest"("" required)
+	#
+	"BlockEntity Blacklist" = ["dyairdrop:airdroplarge"]
+	#Whether to show the update log when the player logs in.
+	"Update Log in 130" = true
+
+["Chat System"]
+	#Whether or not players would only chat with each other nearby.
+	#Effective for /tell commands and use the /say command to send messages regardless of distance.
+	"Chat Range Limit" = false
+	#The range within which a player can chat, beyond which messages will be gradually distorted until they can't be received.
+	#Range: 0 ~ 10000
+	"Chat Initial Range" = 60
+	#Items will increase players' chat range.
+	#Format: "minecraft:ender_eye, 600" ("" required) means that if the player has ender eye in inventory, this player will send message to player with increase chat range items within 600.
+	#If the sending distance is -1, it can send message to all players with increase chat range items in that dimension.
+	#If the sending distance is -2, it can send message to all players with increase chat range items in that server.
+	#And if the sending distance is 0, it can only receive message.
+	#Note: Only players with items increasing chat range can receive messages beyond initial range.
+	#
+	"Increase Chat Range Items" = []
+

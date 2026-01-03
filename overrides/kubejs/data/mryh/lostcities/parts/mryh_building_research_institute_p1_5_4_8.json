@@ -1,0 +1,274 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "d",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "顶",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "refurbished_furniture:white_kitchen_drawer[facing\u003dnorth,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 172,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -56,
+          "Items": [],
+          "z": -45,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "盼",
+        "block": "refurbished_furniture:white_kitchen_cabinetry[facing\u003dnorth,shape\u003ddefault]"
+      },
+      {
+        "char": "痴",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "minecraft:barrel[facing\u003dup,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 229,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -34,
+          "Items": [],
+          "z": -87,
+          "id": "minecraft:barrel"
+        }
+      },
+      {
+        "char": "屎",
+        "block": "refurbished_furniture:white_sofa[facing\u003dsouth,shape\u003dright]"
+      },
+      {
+        "char": "坊",
+        "block": "refurbished_furniture:white_sofa[facing\u003dsouth,shape\u003dmiddle]"
+      },
+      {
+        "char": "挫",
+        "block": "refurbished_furniture:white_sofa[facing\u003dsouth,shape\u003dleft]"
+      },
+      {
+        "char": "淘",
+        "block": "apocalypsenow:reinforced_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "旭",
+        "block": "apocalypsenow:reinforced_door[facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "把",
+        "block": "doomsday_decoration:theserver[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "口",
+        "block": "doomsday_decoration:theserver[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "醉",
+        "block": "doomsday_decoration:theserver[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "精",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "zombie_extreme:boomer"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 244,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -21,
+          "z": -69,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "c",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "嘿",
+        "block": "minecraft:oak_leaves[distance\u003d7,persistent\u003dtrue,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "盐",
+        "block": "apocalypsenow:reinforced_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "刷",
+        "block": "apocalypsenow:reinforced_door[facing\u003dsouth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "雅",
+        "block": "doomsday_decoration:fluorescentlamp_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "骑",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "异",
+        "block": "doomsday_decoration:fluorescentlamp_2[facing\u003deast,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bbbbbbdbbbbebbbb",
+      "bbbbbdbbbbbebbbb",
+      "bbbbbdbbbbbbbbbb",
+      "bbbbdbbbbbbbbbbb",
+      "bbbbdbbbbe顶盼顶顶顶b",
+      "bbbdbbbbbebbbbbb",
+      "bbdbbbbbe痴b屎坊挫bb",
+      "bdbbbbbbeeeeee淘旭",
+      "dbbbbbbe把把把把把把bb",
+      "bbbbbbebbbbbbbbb",
+      "bbbbbeb口口口口口口bbe",
+      "bbbbe醉b把把把把把把bbe",
+      "bbbbe醉bbbbbbbbea",
+      "bbee把把口口口口口bbeaa",
+      "bebe把把把把把把把beaaa",
+      "ebbe精bbbbbbbeaaa"
+    ],
+    [
+      "bbbbbbdbbbbcbbbb",
+      "bbbbbdbbbbbcbbbb",
+      "bbbbbdbbbbbbbbbb",
+      "bbbbdbbbbbbbbbbb",
+      "bbbbdbbbbcbbbbbb",
+      "bbbdbbbbbcbbbbbb",
+      "bbdbbbbbc嘿bbbbbb",
+      "bdbbbbbbcccccc盐刷",
+      "dbbbbbbcbbbbbbbb",
+      "bbbbbbcbbbbbbbbb",
+      "bbbbbcbbbbbbbbbc",
+      "bbbbcbbbbbbbbbbc",
+      "bbbbcbbbbbbbbbca",
+      "bbccbbbbbbbbbcaa",
+      "bcbcbbbbbbbbcaaa",
+      "cbbcbbbbbbbbcaaa"
+    ],
+    [
+      "bbbbbbdbbbbcbbbb",
+      "bbbbbdbbbbbcbbbb",
+      "bbbbbdbbbbebbbbb",
+      "bbbbdbbbbbebbbbb",
+      "bbbbdbbbbcbbbbbb",
+      "bbbdbbbbbcbbbbbb",
+      "bbdbbbbbc嘿bbbbbb",
+      "bdbbbbbbccccccee",
+      "dbbbbbbcbbbbbbbb",
+      "bbbbbbcbbbbbbbbb",
+      "bbbbbcbbbbbbbbbc",
+      "bbbbcbbbbbbbbbbc",
+      "bbbbcbbbbbbbbbca",
+      "bbccbbbbbbbbbcaa",
+      "bcbcbbbbbbbbcaaa",
+      "cbbcbbbbbbbbcaaa"
+    ],
+    [
+      "bbbbbbdbbbbcbbbb",
+      "bbbbbdbbbbbcbbbb",
+      "bbbbbdbbbbcbbbbb",
+      "bbbbdbbbbbcbbbbb",
+      "bbbbdbbbbcbbbbbb",
+      "bbbdbbbbbcbbbbbb",
+      "bbdbbbbbcbbbbbbb",
+      "bdbbbbbbcccccccc",
+      "dbbbbbbcbbbbbbbb",
+      "bbbbbbcbbbbbbbbb",
+      "bbbbbcbbbbbbbbbc",
+      "bbbbcbbbbbbbbbbc",
+      "bbbbcbbbbbbbbbca",
+      "bbccbbbbbbbbbcaa",
+      "bcbcbbbbbbbbcaaa",
+      "cbbcbbbbbbbbcaaa"
+    ],
+    [
+      "bbbbbbdbbbbfbbbb",
+      "bbbbbdbb雅bbfbbbb",
+      "bbbbbdbb雅bfbbb骑骑",
+      "bbbbdbbbbbfbbbbb",
+      "bbbbdbbbbfbbbbbb",
+      "bbbdbbbbbfbbbbbb",
+      "bbdbb异bbfbbbbbbb",
+      "bdbbb异bbfccccccc",
+      "dbbbbbbfbbbbbbbb",
+      "bbbbbbfbbbbbbbbb",
+      "b异bbbfbbbbbbbbbf",
+      "b异bbfbbbbbbbbbbf",
+      "bbbbfbbbbbbbbbfa",
+      "bbffbbbbbbbbbfaa",
+      "bfbcbbbbbbbbfaaa",
+      "fbbcbbbbbbbbfaaa"
+    ],
+    [
+      "bbbbbbdeeeefcccc",
+      "bbbbbdeeeeefcccc",
+      "bbbbbdeeeefccccc",
+      "bbbbdeeeeefccccc",
+      "bbbbdeeeefcccccc",
+      "bbbdeeeeefcccccc",
+      "bbdeeeeefccccccc",
+      "bdeeeeeefccccccc",
+      "deeeeeefcccccccc",
+      "eeeeeefccccccccc",
+      "eeeeefcccccccccf",
+      "eeeefccccccccccf",
+      "eeeefcccccccccfa",
+      "eeffcccccccccfaa",
+      "efccccccccccfaaa",
+      "fcccccccccccfaaa"
+    ]
+  ]
+}

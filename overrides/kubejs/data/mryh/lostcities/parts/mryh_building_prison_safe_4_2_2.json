@@ -1,0 +1,405 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:smooth_basalt"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:grass_block[snowy\u003dfalse]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:dirt_path"
+      },
+      {
+        "char": "网",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "refurbished_furniture:oak_kitchen_storage_cabinet[facing\u003dnorth,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 448,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -49,
+          "Items": [],
+          "z": -80,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "i",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "门",
+        "block": "refurbished_furniture:light_stove[facing\u003dwest,lit\u003dfalse,open\u003dfalse,powered\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "TotalProcessingTime": 0,
+          "Enabled": "0b",
+          "Processing": "0b",
+          "NodePos": "123969935708110L",
+          "ProcessingTime": 0,
+          "x": 450,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -50,
+          "Items": [],
+          "z": -80,
+          "id": "refurbished_furniture:stove",
+          "CookingSpaces": [
+            {
+              "CookingTime": 0,
+              "Position": 0,
+              "TotalCookingTime": 0
+            },
+            {
+              "CookingTime": 0,
+              "Position": 1,
+              "TotalCookingTime": 0
+            },
+            {
+              "CookingTime": 0,
+              "Position": 2,
+              "TotalCookingTime": 0
+            }
+          ]
+        }
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "n",
+        "block": "immersiveengineering:concrete_tile"
+      },
+      {
+        "char": "应",
+        "block": "doomsday_decoration:door_2[facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "0",
+        "block": "minecraft:tall_grass[half\u003dlower]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "Ӽ",
+        "block": "doomsday_decoration:radiator[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "z",
+        "block": "doomsday_decoration:ironnetting[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ь",
+        "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing\u003dnorth,shape\u003ddefault]"
+      },
+      {
+        "char": "ϻ",
+        "block": "refurbished_furniture:oak_chair[facing\u003dnorth,tucked\u003dfalse]"
+      },
+      {
+        "char": "δ",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "apocalypsenow:military_medic"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 389,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -42,
+          "z": -36,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "变",
+        "block": "doomsday_decoration:radiator[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ә",
+        "block": "doomsday_decoration:tabletop[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "些",
+        "block": "doomsday_decoration:tabletop_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ӕ",
+        "block": "doomsday_decoration:tabletop[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "B",
+        "block": "doomsday_decoration:cementwall_2[east\u003dnone,north\u003dtall,south\u003dtall,up\u003dfalse,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "V",
+        "block": "minecraft:dandelion"
+      },
+      {
+        "char": "Ё",
+        "block": "refurbished_furniture:oak_chair[facing\u003dsouth,tucked\u003dfalse]"
+      },
+      {
+        "char": "太",
+        "block": "doomsday_decoration:tabletop_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "独",
+        "block": "doomsday_decoration:radiator[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "D",
+        "block": "doomsday_decoration:cementwall_2[east\u003dtall,north\u003dnone,south\u003dnone,up\u003dfalse,waterlogged\u003dfalse,west\u003dtall]"
+      },
+      {
+        "char": "加",
+        "block": "doomsday_decoration:door_2[facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "1",
+        "block": "minecraft:tall_grass[half\u003dupper]"
+      },
+      {
+        "char": "省",
+        "block": "farmersdelight:roast_chicken_block[facing\u003dsouth,servings\u003d4]"
+      },
+      {
+        "char": "传",
+        "block": "doomsday_decoration:plate[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "六",
+        "block": "farmersdelight:shepherds_pie_block[facing\u003deast,servings\u003d3]"
+      },
+      {
+        "char": "票",
+        "block": "farmersdelight:shepherds_pie_block[facing\u003dnorth,servings\u003d0]"
+      },
+      {
+        "char": "台",
+        "block": "farmersdelight:roast_chicken_block[facing\u003dsouth,servings\u003d0]"
+      },
+      {
+        "char": "总",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "refurbished_furniture:oak_storage_cabinet[facing\u003dnorth,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 448,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -48,
+          "Items": [],
+          "z": -80,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "黄",
+        "block": "refurbished_furniture:light_range_hood[facing\u003dwest,powered\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "NodePos": "123969935704016L",
+          "x": 450,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -48,
+          "z": -81,
+          "id": "refurbished_furniture:range_hood"
+        }
+      },
+      {
+        "char": "Љ",
+        "block": "doomsday_decoration:base[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "t",
+        "block": "zombie_extreme:wire"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "κ",
+        "block": "create:vertical_framed_glass_pane[east\u003dtrue,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "M",
+        "block": "apocalypsenow:metal_bars[facing\u003deast]"
+      },
+      {
+        "char": "ν",
+        "block": "create:vertical_framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "F",
+        "block": "apocalypsenow:metal_bars[facing\u003dsouth]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "eeeejjgggogoogoo",
+      "eeeejjgggooogoog",
+      "eeeejjggggggoogo",
+      "eeeejjjjjjgogooo",
+      "eeeeeeeejjggoggo",
+      "eeeeeeeejjgooooo",
+      "eeeeeeeejjggogog",
+      "eeeeeeeejjggoooo",
+      "eeeeeeeejjggoogg",
+      "eeeeeeeejjgogooo",
+      "eeeeeeeejjggooog",
+      "eeeeeeeejjgoooog",
+      "eeeeeeeejjgggooo",
+      "eeeeeeeejjgogooo",
+      "jjjjjjjjjjgggggg",
+      "jjjjjjjjjjgggoog"
+    ],
+    [
+      "网i门anaaa应aaaa0aa",
+      "aaaanaaa应aaapaaa",
+      "aaaӼnaaazaaaaaaa",
+      "ььььnaaazaaaaaaa",
+      "aaaannnnnaaaaaaa",
+      "aaϻϻϻϻδ变na0aaaaa",
+      "aaӘ些些Ӕaanappaaaa",
+      "aaӘ些些ӔaaBaVpaaaa",
+      "aaЁЁЁЁaaBappaaaa",
+      "aaaaaaaanaaapaaa",
+      "aaϻϻϻϻaaBaaaaaaa",
+      "aaӘ太太ӔaaBaaaaaaa",
+      "aaӘ太太Ӕaanaaaaaaa",
+      "aaЁЁЁЁa独naaaaaaa",
+      "nDDnDDnnnappaaaa",
+      "aaaaaaaaaappaaaa"
+    ],
+    [
+      "网iaaiaaa加aaaa1aa",
+      "aaaaiaaa加aaaaaaa",
+      "aaaaiaaazaaaaaaa",
+      "aa省aiaaazaaaaaaa",
+      "aaaaiiiiiaaaaaaa",
+      "aaaaaaaaia1aaaaa",
+      "aaa传aaaaiaaaaaaa",
+      "aaaaa六aaBaaaaaaa",
+      "aaaaaaaaBaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaBaaaaaaa",
+      "aaa传a票aaBaaaaaaa",
+      "aa台aaaaaiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "iDDiDDiiiaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "总i黄aiaaazaaaaaaa",
+      "aaaaiaaazaaaaaaa",
+      "aaaaiaaazaaaaaaa",
+      "aaaaiaaazaaaaaaa",
+      "aaaaiiiiiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaBaaaaaaa",
+      "aaaaaaaaBaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaBaaaaaaa",
+      "aaaaaaaaBaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "iDDiDDiiiaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aЉaaiaaaataaaaaa",
+      "aaaaiaaaataaaaaa",
+      "aaaaiaaaataaaaaa",
+      "ddddiaaaataaaaaa",
+      "aaaaiiiiiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaκMaaaaaa",
+      "aaaaaaaaκMaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaκMaaaaaa",
+      "aaaaaaaaκMaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "iννiννiiiaaaaaaa",
+      "aFFaFFaaaaaaaaaa"
+    ],
+    [
+      "aЉaaiaaaaaaaaaaa",
+      "aaaaiaaaaaaaaaaa",
+      "aaaaiaaaaaaaaaaa",
+      "ddddiaaaaaaaaaaa",
+      "aaaaiiiiiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaκMaaaaaa",
+      "aaaaaaaaκMaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaκMaaaaaa",
+      "aaaaaaaaκMaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "aaaaaaaaiaaaaaaa",
+      "iννiννiiiaaaaaaa",
+      "aFFaFFaaaaaaaaaa"
+    ]
+  ]
+}

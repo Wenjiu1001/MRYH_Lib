@@ -1,0 +1,602 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "z",
+        "block": "minecraft:grass_block[snowy\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "v",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dtrue,north\u003dfalse,south\u003dtrue,west\u003dfalse]"
+      },
+      {
+        "char": "m",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dfalse,north\u003dfalse,south\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:brown_wool"
+      },
+      {
+        "char": "k",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "n",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dtrue,north\u003dfalse,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "u",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dfalse,north\u003dfalse,south\u003dtrue,west\u003dtrue]"
+      },
+      {
+        "char": "l",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dfalse,north\u003dtrue,south\u003dtrue,west\u003dfalse]"
+      },
+      {
+        "char": "Ѫ",
+        "loot": "mryh:chest_loot_skyscraper",
+        "block": "doomsday_decoration:shelf_3[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -125,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -30,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ѫ",
+        "loot": "mryh:chest_loot_skyscraper",
+        "block": "doomsday_decoration:shelf_4[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -123,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -30,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ѧ",
+        "block": "doomsday_decoration:fire_extinguisher[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ѡ",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dleft]"
+      },
+      {
+        "char": "т",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dmiddle]"
+      },
+      {
+        "char": "p",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dfalse,north\u003dtrue,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ѥ",
+        "block": "doomsday_decoration:fire_extinguisher[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "ш",
+        "loot": "mryh:chest_loot_money",
+        "block": "refurbished_furniture:light_gray_kitchen_drawer[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -124,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -28,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "ј",
+        "block": "doomsday_decoration:officepartitiondesk_4[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "щ",
+        "block": "doomsday_decoration:officepartitiondesk_5[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ђ",
+        "block": "doomsday_decoration:officepartitiondesk_4[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "΄",
+        "block": "doomsday_decoration:office_chair[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ѓ",
+        "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing\u003deast,shape\u003ddefault]"
+      },
+      {
+        "char": "y",
+        "block": "doomsday_decoration:office_chair[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ы",
+        "block": "doomsday_decoration:pottedplant[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "e",
+        "block": "create:andesite_casing"
+      },
+      {
+        "char": "j",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ѣ",
+        "loot": "mryh:chest_loot_money",
+        "block": "refurbished_furniture:light_gray_kitchen_drawer[facing\u003dsouth,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -125,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -24,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "ў",
+        "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing\u003dsouth,shape\u003dinside_corner_left]"
+      },
+      {
+        "char": "є",
+        "loot": "mryh:chest_loot_skyscraper",
+        "block": "zombie_extreme:trash_bucket[facing\u003dnorth]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -118,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -23,
+          "id": "zombie_extreme:trash_bucket"
+        }
+      },
+      {
+        "char": "Ѣ",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "apocalypsenow:coke_vending_machine[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -117,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -23,
+          "id": "apocalypsenow:coke_vending_machine"
+        }
+      },
+      {
+        "char": "ю",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "apocalypsenow:porpsi_vending_machine[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -115,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -23,
+          "id": "apocalypsenow:porpsi_vending_machine"
+        }
+      },
+      {
+        "char": "ϐ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003deast,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϋ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "r",
+        "block": "immersiveengineering:sheetmetal_iron"
+      },
+      {
+        "char": "o",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dfalse,north\u003dfalse,south\u003dtrue,west\u003dfalse]"
+      },
+      {
+        "char": "Ϸ",
+        "block": "create:framed_glass_door[facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": -121,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -42,
+          "z": -23,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "ϣ",
+        "block": "create:framed_glass_door[facing\u003dnorth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": -121,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "z": -19,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "w",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dtrue,north\u003dtrue,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "i",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dtrue,north\u003dfalse,south\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "Ϋ",
+        "block": "doomsday_decoration:pottedplant[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "x",
+        "block": "create:limestone_pillar[axis\u003dy,east\u003dfalse,north\u003dtrue,south\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "Ѭ",
+        "loot": "mryh:chest_loot_skyscraper",
+        "block": "doomsday_decoration:plasticbox[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -125,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -58,
+          "Items": [],
+          "z": -30,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": ";",
+        "block": "doomsday_decoration:host[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϳ",
+        "block": "zombie_extreme:computer_monitor[facing\u003dwest]"
+      },
+      {
+        "char": "џ",
+        "block": "doomsday_decoration:aircondition_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ѡ",
+        "block": "doomsday_decoration:firehydrant_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "ύ",
+        "block": "doomsday_decoration:escalator[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϥ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϙ",
+        "block": "create:framed_glass_door[facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "Ϛ",
+        "block": "create:framed_glass_door[facing\u003dnorth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "ё",
+        "block": "doomsday_decoration:carton[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -126,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": -30,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "љ",
+        "block": "doomsday_decoration:carton[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -124,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": -30,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ћ",
+        "loot": "mryh:chest_loot_skyscraper",
+        "block": "doomsday_decoration:carton_3[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -123,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": -30,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ϧ",
+        "block": "doomsday_decoration:cornerguardrail[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϊ",
+        "block": "minecraft:light_gray_terracotta"
+      },
+      {
+        "char": "Ϫ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϒ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dwest,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "с",
+        "block": "create:framed_glass_trapdoor[facing\u003dnorth,half\u003dtop,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϑ",
+        "block": "doomsday_decoration:roundlamps[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ќ",
+        "block": "doomsday_decoration:roundlamps[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϊ",
+        "block": "doomsday_decoration:roundlamps[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϯ",
+        "block": "doomsday_decoration:escalator[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϸ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dsouth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "s",
+        "block": "doomsday_decoration:guardrail[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϝ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003deast,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϗ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Р",
+        "block": "doomsday_decoration:leftescalator[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ͽ",
+        "block": "doomsday_decoration:guardrail[facing\u003deast,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "azzzzzzzzzzzzzzz",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb",
+      "azbbbbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aavmfffkkkkfffnu",
+      "aalaѪaѫѧaaaѡтттl",
+      "aapѥaaaaaaaaaaap",
+      "aadaaшaaaaaјщщђd",
+      "aada΄ѓyaaaaaaaыd",
+      "aaeaaшaaaaaaaaae",
+      "aaja΄шyaaaaaaaaj",
+      "aajaѣўaaaaaaaaaj",
+      "aajaaaaaaaaєѢююj",
+      "aaeaaaaaaaabbbbe",
+      "aadaϐϋaaaaaraaad",
+      "aadaaaaaaaaraaad",
+      "aaoaaaeϷϣϷϣeaaao",
+      "aawiimΫaaaaыniix",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aavmfffkkkkfffnu",
+      "aalaѬaaaaaaaaaal",
+      "aapaaaaaaaaaaaap",
+      "aadaa;aaaaaaaaad",
+      "aadaaͿaaaaaaaaad",
+      "aaeaa;aaaaaaaaџe",
+      "aajaaͿaaaaaaaaaj",
+      "aajaaaaaaaaaaaaj",
+      "aajaaaaaaaaaaaaj",
+      "aaeaaaaaaaѠbbbbe",
+      "aadtϋύaaaaaraaad",
+      "aadϤaaaaaaaraaad",
+      "aaoaaaeϙϚϙϚeaaao",
+      "aawiimaaaaaaniix",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aavmfffkkkkfffnu",
+      "aalёaљћaaaaaaaal",
+      "aapaaaaaaaaaaaap",
+      "aadaaaaaaaaaaaad",
+      "aadaaaaaaaaaaaad",
+      "aaeaaaaaaaaaaaae",
+      "aajaaaaaaaaaaaaj",
+      "aajaaaaaaaaaaaaj",
+      "aajaaaaaaaaaaaaj",
+      "aaeaaaaaaaabbbbe",
+      "aadϧύaaaaaaΪaaad",
+      "aadϪaaaaaaaΪaaad",
+      "aaotϒaeссссeaaao",
+      "aawiimaaaaaaniix",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aavmfffkkkkfffnu",
+      "aalaaaaaaaaaaaal",
+      "aapaaaaaaaaaaaap",
+      "aadaaϑaaaaaaќaad",
+      "aadaaaaaaaaaaaad",
+      "aaeaaaaaaaaaaaae",
+      "aajaaaaaaaaaaaaj",
+      "aajaaaaaaaaaaaaj",
+      "aajaaaaaaaaaaaaj",
+      "aaeaaaaaaaabbbbe",
+      "aadaaϊaaaaabaaad",
+      "aadϯaϸaaaaabaaad",
+      "aaosϝteddddeaaao",
+      "aawiimeeeeeeniix",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aavmfffbbbbfffnu",
+      "aalbbbbbbbbbbbbl",
+      "aapbbbbbbbbbbbbp",
+      "aadbbbbbbbbbbbbd",
+      "aadbbbbbbbbbbbbd",
+      "aaebbbbbbbbbbbbe",
+      "aabbbbbbbbbbbbbb",
+      "aabbbbbbbbbbbbbb",
+      "aabbbbbbbbbbbbbb",
+      "aaebbbbbbbbbbbbe",
+      "aadaϐtbbbbbbrrrd",
+      "aadaaϏbbbbbbrrrd",
+      "aaoaРͽbbbbbbrrro",
+      "aawiimebbbbeniix",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

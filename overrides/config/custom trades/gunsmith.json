@@ -1,0 +1,303 @@
+{
+  "profession": "immersiveengineering:gunsmith",
+  "removeOtherTrades": true,
+  "maxTrades": 2,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "immersiveengineering:empty_casing",
+        "amount": 7,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 16,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "immersiveengineering:gunsmith_money_for_empty_casing"
+    },
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "immersiveengineering:empty_shell",
+        "amount": 7,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 16,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "immersiveengineering:gunsmith_money_for_empty_shell"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:wooden_grip",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 3,
+        "priceModifier": 0
+      },
+      "tradeExp": 12,
+      "maxUses": 1,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "immersiveengineering:gunsmith_wooden_grip_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:blueprint",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{blueprint:\"bullet\"}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 4,
+        "priceModifier": 0
+      },
+      "tradeExp": 25,
+      "maxUses": 1,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "immersiveengineering:gunsmith_blueprint_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:casull",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "immersiveengineering:gunsmith_casull_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:buckshot",
+        "amount": 3,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "immersiveengineering:gunsmith_buckshot_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:gunpart_barrel",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{generatePerks:1b,perks:{cooldown:0.69d,luck:-2.06d}}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 11,
+        "priceModifier": 0
+      },
+      "tradeExp": 45,
+      "maxUses": 1,
+      "priceMultiplier": 0.25,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "immersiveengineering:gunsmith_gunpart_barrel_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:gunpart_drum",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{generatePerks:1b,perks:{cooldown:0.63d,luck:-0.93d}}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 15,
+        "priceModifier": 0
+      },
+      "tradeExp": 45,
+      "maxUses": 1,
+      "priceMultiplier": 0.25,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "immersiveengineering:gunsmith_gunpart_drum_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:flare",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 10,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "immersiveengineering:gunsmith_flare_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:blueprint",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{blueprint:\"specialBullet\"}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 5,
+        "priceModifier": 0
+      },
+      "tradeExp": 30,
+      "maxUses": 1,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "immersiveengineering:gunsmith_blueprint_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:gunpart_hammer",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{generatePerks:1b,perks:{luck:-1.22d,noise:0.7d}}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 16,
+        "priceModifier": 0
+      },
+      "tradeExp": 45,
+      "maxUses": 1,
+      "priceMultiplier": 0.25,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "immersiveengineering:gunsmith_gunpart_hammer_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:silver",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 15,
+      "maxUses": 8,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "immersiveengineering:gunsmith_silver_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:he",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 4,
+        "priceModifier": 0
+      },
+      "tradeExp": 15,
+      "maxUses": 8,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "immersiveengineering:gunsmith_he_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:gunpart_drum",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{generatePerks:1b,perks:{cooldown:0.32d,luck:-0.11d}}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 28,
+        "priceModifier": 0
+      },
+      "tradeExp": 45,
+      "maxUses": 1,
+      "priceMultiplier": 0.25,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "immersiveengineering:gunsmith_gunpart_drum_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:gunpart_hammer",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{generatePerks:1b,perks:{luck:0.9950000000000001d}}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 22,
+        "priceModifier": 0
+      },
+      "tradeExp": 45,
+      "maxUses": 1,
+      "priceMultiplier": 0.25,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "immersiveengineering:gunsmith_gunpart_hammer_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "immersiveengineering:gunpart_barrel",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{generatePerks:1b,perks:{luck:0.35d}}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 17,
+        "priceModifier": 0
+      },
+      "tradeExp": 45,
+      "maxUses": 1,
+      "priceMultiplier": 0.25,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "immersiveengineering:gunsmith_gunpart_barrel_for_money"
+    }
+  ]
+}

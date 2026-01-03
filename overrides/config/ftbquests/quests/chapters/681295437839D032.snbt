@@ -1,0 +1,456 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "681295437839D032"
+	group: "49E4C12A809469C7"
+	icon: "minecraft:zombie_head"
+	id: "681295437839D032"
+	images: [
+		{
+			height: 3.0d
+			image: "ftblibrary:icons/controller"
+			rotation: 0.0d
+			width: 3.0d
+			x: -6.4d
+			y: 0.5d
+		}
+		{
+			height: 4.5d
+			image: "sona:textures/screens/g3.png"
+			rotation: 0.0d
+			width: 4.5d
+			x: -3.1d
+			y: -7.0d
+		}
+		{
+			height: 3.0d
+			image: "scalinghealth:item/chance_heart"
+			rotation: 0.0d
+			width: 3.0d
+			x: -3.1d
+			y: -1.9d
+		}
+		{
+			height: 2.0d
+			image: "minecraft:block/sculk_shrieker_inner_top"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.1d
+			y: -4.4d
+		}
+		{
+			height: 2.0d
+			image: "mutantsbuff:item/mutant_charged_creeper_egg"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.1d
+			y: 8.6d
+		}
+		{
+			height: 2.0d
+			image: "spore:item/living_core"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.1d
+			y: 0.6d
+		}
+		{
+			height: 2.5d
+			image: "zombiekit:item/sona_bakemono"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.1d
+			y: 3.3d
+		}
+		{
+			height: 2.0d
+			image: "mryh:item/combined_seal"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.2d
+			y: 6.2d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"整合包还是&a类惊变&f的整合包，所以阶段是重要标志之一"
+				"第一个阶段变化就是&b难度系统&f"
+				"第二个阶段变化就是&c怪物种类&f"
+				"第三个阶段变化就是&d尸潮组成&f"
+				"第四个阶段变化就是&e怪物能力&f"
+			]
+			id: "2C93CDC7BF317C7E"
+			tasks: [{
+				id: "1C7A27D6B997A1FD"
+				type: "checkmark"
+			}]
+			title: "机制"
+			x: -6.4d
+			y: 0.5d
+		}
+		{
+			description: [
+				"尸潮每个阶段都具有不同的尸潮类型与怪物种类"
+				"尸潮包含的怪物与当前阶段与上个阶段的怪物息息相关（由最近的两个阶段组成）"
+				"目前尸潮的触发方式有四种"
+				"①血月尸潮：血月尸潮分为三波，一波比一波数量多"
+				"②遗迹尸潮：如果在遗迹里，会概率引发尸潮事件，并打标记，玩家拥有十分钟的尸潮安全时间（不会产生尸潮，会产生怪物）"
+				"③随机尸潮：完全随机触发，会在聊天框提醒，概率较低，如果发生在白天，那么概率失效"
+				"④特殊尸潮：一些特殊事件引发的尸潮事件，比如，当你第一次挖掘cdu的时候！"
+			]
+			id: "7F6525325E2622BA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3EE4356510178ACF"
+				table_id: 2817020068662278935L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0FFDDA693A7208C2"
+				title: "尸潮"
+				type: "checkmark"
+			}]
+			x: -3.1d
+			y: -7.0d
+		}
+		{
+			description: [
+				"普通怪物会被玩家的活动声音吸引，在远处会被声音吸引，中距离被视觉吸引，而到了近处会被嗅觉吸引（128-48-16）"
+				"&a使用方块&f、"
+				"&bTNT&f、"
+				"&c末影珍珠&f、"
+				"&d挖掘方块(150难度)&f、"
+				"&e获得buff(随难度上涨获得buff越多越强)&f、"
+				"&9偷取物品（直接从玩家背包偷取，可能失效，300难度）&f"
+				"等能力，跟难度系统挂钩"
+			]
+			id: "2B56239997DB912F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22944688B261B1F1"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "41364298C77C18A0"
+				type: "checkmark"
+			}]
+			title: "普通怪物机制"
+			x: -3.1d
+			y: -4.4d
+		}
+		{
+			id: "00E0C4306A54E791"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "348174784A0438CD"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "更多怪物机制见悬赏章节"
+			tasks: [{
+				id: "57A58DD1A79F8E7C"
+				type: "checkmark"
+			}]
+			title: "特殊怪物机制"
+			x: -3.1d
+			y: 8.7d
+		}
+		{
+			description: [
+				"&a本检查点主要是针对孢子信息做说明"
+				"首先，孢子生物共有&c六种类别"
+				"感染生物&a进化体&b超进化体&c器官生物&d生成物&e灾厄级"
+				"其中&a进化体&b超进化体&e灾厄级&f三种类型具有特别高的减伤（高到离谱）"
+				"击败它们的唯一办法就是靠子弹数量取胜，通俗的讲，就是不能靠&a狙击枪&f去击杀了"
+				"特别小心&c雏形心智&f能不让它发育起来就不要让他发育"
+				"一方面是特别卡吃&bcpu运算&f，另一方面很占&e内存"
+				"所以现在被我限制在了&c失落维度"
+			]
+			id: "588781A1E64CA92C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DBE7280CF8AB7CC"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E6AEFD6B7D0246C"
+				type: "checkmark"
+			}]
+			title: "孢子怪物机制"
+			x: -3.1d
+			y: 0.6d
+		}
+		{
+			description: [
+				"&a&o难度值系统&f"
+				"随着难度值上升，所有的敌对生物的属性会获得较大变化"
+				"常见于怪物的血量、护甲、速度"
+				"并且在难度值的上升过程中，会依据难度值来赋予怪物不同程度的能力"
+				"使用物品（岩浆等）、"
+				"TNT、"
+				"末影珍珠、"
+				"挖掘方块(150难度)、"
+				"获得buff(随难度上涨获得buff越多越强)、"
+				"偷取物品（直接从玩家背包偷取，可能失效，300难度）"
+				"等能力，跟难度系统挂钩"
+				"&a&o难度值的计算&f"
+				"难度值是三个部分组成"
+				"区块难度+时间难度+玩家难度"
+				"区块难度：以出生点为起点，距离出生点越远，区块难度越高"
+				"时间难度：随着游玩时间的变化，难度值的上升程度会逐渐增加"
+				"玩家难度：存在个人难度和共同难度"
+				"个人难度"
+				"玩家击杀生物会不同程度加减难度值（敌对生物与中立生物会增加，死亡与击杀紫火怪物会减少）"
+				"共同难度"
+				"如果是服务器环境，那么两个或多个玩家互相靠近后，难度值会被平均，进而影响到周围的刷怪"
+			]
+			id: "14427B1B75771FAE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04DEA458B25EEAF1"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C85BEB83959B4B7"
+				type: "checkmark"
+			}]
+			title: "难度值系统"
+			x: -3.2d
+			y: -1.9d
+		}
+		{
+			description: [
+				""
+				"&a本整合包的刷怪控制完全由incontrol决定"
+				"1.开局前五天为安全时间（仅限白天，不刷怪），夜晚若非必要，请待在避难所！"
+				"2.每五天一次血月，血月会伴随着夜晚持续的尸潮事件"
+				"3.前五十天，在白天怪物会获得不同程度的缓慢效果，随着时间的增长，效果也会变小"
+				"4.前五十天，白天的刷怪上限很低，会随着时间的增长而增长"
+				"&a若出现以下情况，属于正常"
+				"①为什么刷不出来怪物？"
+				"怪物的刷怪数量到上限了，刷怪蛋也刷不出来；亮度问题，在亮度大于10以上的地方，怪物无法生成"
+				"②为什么某种怪物到目前为止没有见过刷新？"
+				"怪物种类受时间（阶段）控制，每个阶段（十天）会出现新的怪物种类，没到怪物需要的阶段"
+			]
+			id: "33975144F85A38E0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FF2EC5A6B54584F"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "InControl (在掌控中)"
+			tasks: [{
+				id: "67B1EF7A93C93B4F"
+				type: "checkmark"
+			}]
+			title: "刷怪系统"
+			x: -3.2d
+			y: 3.5d
+		}
+		{
+			id: "70CF1ECD7771FF8B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D6B651311F98EAC"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "&d待修"
+			tasks: [{
+				id: "6ABA8DAC0B7F5873"
+				type: "checkmark"
+			}]
+			title: "悬赏"
+			x: -3.2d
+			y: 6.6d
+		}
+		{
+			description: [
+				"&d菌体通用能力&f："
+				"1.在造成近战伤害时会向目标施加菌丝感染效果并持续30秒。"
+				""
+				"2.本质上具有Sweeping Edge，因为他的攻击具有AOE。"
+				""
+				"3.将创建巢穴"
+				""
+				"4.在死亡时有5%的几率生成支援孢气。"
+				""
+				"5.有1.0的击退抗性，这意味着他们不会被攻击击退。"
+				""
+				"6.不会试图聚集在一起，也不会跟随生物。"
+				""
+				"7.感染者和进化者会跟随"
+				""
+				"8.可以进行低空跳跃/冲刺，在水中快速追逐猎物。"
+				""
+				"9.如果目标距离小于10个方块，则可以透过墙壁看到实体。"
+				""
+				"10.能够使用杀戮点给自己加成，比如如果目标正在逃跑，则给自己力量或速度，如果生命值较低，他们也可以给自己生命恢复效果。"
+				""
+				"&d11.能够破坏硬度为3或以下的方块&f。"
+				""
+				"&e12.在困难模式中拥有其生命值的1/3的伤害上限。&f"
+				""
+				"13.像所有的孢子生物一样，在寒冷中表现出弱点"
+			]
+			icon: "spore:ogre_spawnegg"
+			id: "141FE2055487CED5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B228C46E763E60F"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "590B4AEDC347C91D"
+				type: "checkmark"
+			}]
+			title: "菌体通用能力"
+			x: 3.9000000000000004d
+			y: 0.6000000000000001d
+		}
+		{
+			description: [
+				"&d寄染生物通用能力："
+				"&f1.寄染生物攻击目标时将对目标施加菌丝感染（0:30）效果。"
+				""
+				"2.寄染生物有时会使用短距离飞扑突袭目标。"
+				""
+				"3.寄染生物在击杀生物后将积累点数，在损失生命时它们可以消耗1点点数来获得生命恢复（0：10）效果。"
+				""
+				"4.寄染生物在300秒内没有击杀任何单位的话将持续获得极度饥饿效果，因为该效果死亡时将在死亡位置生成一个人类遗骸。此时处于“饥饿”状态的被感染生物会寻找附近的人类遗骸进行”进食“。"
+				""
+				"5.寄染生物死亡时，有小概率产生一个支援孢气。"
+			]
+			icon: "spore:infected_human_spawnegg"
+			id: "49F6DE2DB1798B38"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2337012066B76F9A"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "2A7515E750216D2E"
+				type: "checkmark"
+			}]
+			title: "寄染生物通用能力"
+			x: -1.05d
+			y: 0.6000000000000001d
+		}
+		{
+			description: [
+				"&d适应值：&f"
+				"适应值是灾难生物的特定量词，每个灾难生物的适应值增长条件都不相同，"
+				"当一个灾难生物出现时，它的初始适应值为0，"
+				"当适应值达到900时它将转为&e灾难生物适应体&f，具体适应值增长条件如下："
+				""
+				"当血量未满的情况下，它将持续增加适应值，增长速度为1s一点适应值。"
+				"&3当三个雏形联合心智出现时，即一出生就是满适应值状态，将直接转化为适应状态。&f"
+				""
+				"&e适应体&f："
+				"当适应体出现时，他将获得以下属性加成：&c0.7*伤害和部分增伤无效等属性加成&f。"
+				""
+				"&b灾难生物通用能力：&f"
+				"1.灾难生物可以破坏硬度达到五的方块。"
+				""
+				"2.灾难生物可以指挥自己的感染小队【跟随灾难生物的一群感染生物】。"
+				""
+				"3.灾难生物可以使用特殊能力“孢子爆发”，是一种大型AOE攻击，可以增强战场内所有感染者并削弱敌人【对感染者附加增益效果，敌人施加负面效果】。"
+				""
+				"4.灾难生物可以在空闲时“扎根”，并在生命值低于30%时获得生命恢复效果。"
+				""
+				"&e5.灾难生物可以在受到伤害过多时减免受到的伤害【约为1/6最大血量且包括非常规伤害】&f"
+				""
+				"6.灾难生物可以生成支援孢气来不断召唤感染生物。"
+				""
+				"&d7.灾难生物可以强加载所在的区块。&f"
+				""
+				"8.灾难生物可以使腐生质系列的方块转变为可供感染生物穿行的隔膜。"
+				""
+				"9.灾难生物可以向雏形联合心智获取战斗发生地点的坐标，接着带领感染小队前往目标找寻破坏信号的原因，此时聊天栏会出现“我来了”语术，并在目标地点留下菌囊"
+			]
+			icon: "spore:hinden_spawnegg"
+			id: "1EC61949497C78B0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "040319AC00846396"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "2A0C42CA31C902C2"
+				type: "checkmark"
+			}]
+			title: "灾难生物通用能力"
+			x: 5.7d
+			y: 0.6000000000000001d
+		}
+		{
+			description: [
+				"1.所有的类器官生物都可以在水下呼吸。"
+				""
+				"2.其他可以做到这一点的感染生物是被感染的溺尸 ，进化体，凝袭魔。"
+				""
+				"3.类器官可以随时免费赋予自己积极的效果，例如生命恢复和防火与力量等。"
+				""
+				"4.不需要消耗杀戮点用来获得积极效果"
+			]
+			icon: "spore:thorn_spawnegg"
+			id: "178294E29F8ED8FF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "195D9B9AEFA4E539"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "7EF3CB29734547D6"
+				type: "checkmark"
+			}]
+			title: "类器官生物通用能力"
+			x: 2.25d
+			y: 0.6000000000000001d
+		}
+		{
+			description: [
+				"1.会主动攻击除了苦力怕外的非本模组生物，攻击目标时向目标施加菌丝感染II （0：30）效果。"
+				""
+				"2.在击杀生物后将积累点数，在损失生命时它们可以消耗1点点数来获得生命恢复（0：10）效果。"
+			]
+			icon: "spore:lacerator_spawnegg"
+			id: "3AE0A3E5D5BE78F2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "344F7FD75F289645"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "70A42AB58CC282D6"
+				type: "checkmark"
+			}]
+			title: "孢子进化体通用能力"
+			x: 0.6000000000000001d
+			y: 0.6000000000000001d
+		}
+	]
+	title: "怪物"
+}

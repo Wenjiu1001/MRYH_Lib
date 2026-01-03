@@ -1,0 +1,394 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "1CB982BE701FA53D"
+	group: "3E291F6D711037EB"
+	icon: "artifacts:villager_hat"
+	id: "1CB982BE701FA53D"
+	images: [{
+		height: 6.0d
+		image: "minecraft:textures/gui/hanging_signs/jungle.png"
+		rotation: 0.0d
+		width: 6.0d
+		x: -4.3d
+		y: 0.6d
+	}]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: "artifacts:villager_hat"
+			id: "26AED03FEDA4CDA9"
+			size: 3.0d
+			tasks: [{
+				id: "4C31EB498393E29E"
+				type: "checkmark"
+			}]
+			title: "任务与交易"
+			x: -4.3d
+			y: 1.5d
+		}
+		{
+			dependencies: ["26AED03FEDA4CDA9"]
+			icon: "supplementaries:clock_block"
+			id: "4D24E5CCDF9B0F7D"
+			size: 1.5d
+			tasks: [{
+				id: "5FF115DBA7B88CDB"
+				type: "checkmark"
+			}]
+			title: "游戏进程"
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4D24E5CCDF9B0F7D"]
+			description: [
+				"这里是一些碎碎念："
+				"关于不同的职业，打算在主线任务里设置一下不同的进展"
+				"也算是为以后主线任务做尝试（区别于常规主线进程）"
+			]
+			icon: "securitycraft:keycard_lv5"
+			id: "5FD6DE0B389189EC"
+			subtitle: "当前只能选择&b实验员"
+			tasks: [{
+				id: "59EF7FAA83521C26"
+				type: "checkmark"
+			}]
+			title: "剧情线任务"
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4D24E5CCDF9B0F7D"]
+			description: ["打开联合商店页面进行一次&a随时随地&f的交易！"]
+			icon: "ftbquests:book"
+			id: "0CEF8B20FC703EC0"
+			tasks: [{
+				id: "6FA8259B2A725AE6"
+				type: "checkmark"
+			}]
+			title: "FTB交易"
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4D24E5CCDF9B0F7D"]
+			description: [
+				"就像西方没有耶路撒冷！"
+				"村民有一颗从商的心"
+				"&e新增11种村民职业"
+			]
+			icon: "easy_villagers:villager"
+			id: "2620968C622F6CB0"
+			tasks: [{
+				id: "735ADDD43B53CFFD"
+				title: "我的世界没有村民"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["现在你可以做交易器来进行村民交易了。右键放入工作站点方块即可变更村民职业Shift+右键即可取出工作站点方块。"]
+			hide_dependency_lines: true
+			id: "0D7343A28F7EBE7A"
+			rewards: [{
+				count: 4
+				id: "685F18C5876A362D"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3542C92D61D98D5E"
+				item: "easy_villagers:trader"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["可将幼年村民放至其中，他将更快的长大。"]
+			hide_dependency_lines: true
+			id: "4F860966E35C5097"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CCD3C74305C14AB"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1AE867E9E2D42994"
+				item: "easy_villagers:incubator"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["简易村民内大多数设备都可通过漏斗等物流设备进行交互。所以你可以造一个自动交易所，选定交易项目，输入物品然后让村民自动交易吧"]
+			hide_dependency_lines: true
+			id: "542B41F82BB0D53D"
+			rewards: [{
+				id: "34B39FCE9C1692DC"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3CF6AB378E0D97DF"
+				item: "easy_villagers:auto_trader"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: [
+				"&e机械动力？"
+				"&d沉浸？"
+				"&c我通通都要！"
+			]
+			hide_dependency_lines: true
+			id: "59A444726CCA14C8"
+			shape: "square"
+			tasks: [
+				{
+					id: "00FB0B1E63E0CED0"
+					title: "末日机械师"
+					type: "checkmark"
+				}
+				{
+					id: "27FD2658A5751F47"
+					item: "create:brown_toolbox"
+					type: "item"
+				}
+			]
+			x: 9.1d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["&b蓝冰！蓝冰！蓝冰！"]
+			hide_dependency_lines: true
+			id: "5E5BD7DB091CEDAD"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "7EBD8DF8E7D7E59A"
+					title: "末日孢子学家"
+					type: "checkmark"
+				}
+				{
+					id: "4A4BAC39E29A392C"
+					item: "spore:cdu"
+					type: "item"
+				}
+			]
+			x: 6.7d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: [
+				"&d面对矿物焦虑，尸潮成群而无法下矿？"
+				"&e村民：我来助你！"
+				"（模组特殊矿物）"
+			]
+			hide_dependency_lines: true
+			id: "6295CA4852B82E0A"
+			shape: "square"
+			tasks: [
+				{
+					id: "4E65505F452346D3"
+					title: "末日矿石专家"
+					type: "checkmark"
+				}
+				{
+					id: "232F403D75F2EB75"
+					item: "minecraft:anvil"
+					type: "item"
+				}
+			]
+			x: 12.1d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: [
+				"&a如果钱多的无处用，来这里给警卫换一点装备吧！"
+				"&b当然，也是你前期换装备的最好去处！"
+			]
+			hide_dependency_lines: true
+			id: "6B5CF083A9815A67"
+			shape: "square"
+			tasks: [
+				{
+					id: "4900F0645BAF4676"
+					title: "末日装甲专家"
+					type: "checkmark"
+				}
+				{
+					id: "376F1C3F064C04C0"
+					item: "zombie_extreme:computer_monitor"
+					type: "item"
+				}
+			]
+			title: "末日装甲专家"
+			x: 10.1d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["&c弥补了一些下界物品不好获得的窘境"]
+			hide_dependency_lines: true
+			id: "3DDAA7B8777A4D07"
+			shape: "square"
+			tasks: [
+				{
+					id: "50533201D44CB428"
+					title: "末日下界学者"
+					type: "checkmark"
+				}
+				{
+					id: "01B5C28B593FDE28"
+					item: "minecraft:crying_obsidian"
+					type: "item"
+				}
+			]
+			x: 8.1d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["&e嗨嗨嗨！来了？"]
+			hide_dependency_lines: true
+			id: "0E7F9A9608FD8A9C"
+			shape: "square"
+			tasks: [
+				{
+					id: "5C641687C92D20DE"
+					title: "末日美食家"
+					type: "checkmark"
+				}
+				{
+					id: "4D885AE7801BED7F"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+			]
+			x: 11.1d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["&a医疗相关，药品，注射剂"]
+			hide_dependency_lines: true
+			id: "4606E893520674BB"
+			shape: "square"
+			tasks: [
+				{
+					id: "29C8A56AC1E5A735"
+					title: "末日医学师"
+					type: "checkmark"
+				}
+				{
+					id: "009FB3C913B8B6D1"
+					item: "apocalypsenow:medical_box"
+					type: "item"
+				}
+			]
+			x: 8.1d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["&d爆破开山、处理尸潮必备良药！"]
+			hide_dependency_lines: true
+			id: "236ECFE0BA252AFA"
+			shape: "square"
+			tasks: [
+				{
+					id: "57D3583C035214AF"
+					title: "末日爆破师"
+					type: "checkmark"
+				}
+				{
+					id: "2859C0EB2E4EA3F9"
+					item: "zombiekit:injector"
+					type: "item"
+				}
+			]
+			x: 9.1d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["&b一些杂物，特殊物品（可能有一种会很有用）"]
+			hide_dependency_lines: true
+			id: "6857A751D6575137"
+			shape: "square"
+			tasks: [
+				{
+					id: "11E86A01A1F1AABD"
+					title: "末日拾荒者"
+					type: "checkmark"
+				}
+				{
+					id: "0770C4D54AAFA227"
+					item: "apocalypsenow:trash_bin"
+					type: "item"
+				}
+			]
+			x: 12.1d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["&a石英不足？那就来尝试跟我交易！"]
+			hide_dependency_lines: true
+			id: "74C42DAA07BE50C1"
+			shape: "square"
+			tasks: [
+				{
+					id: "0003C3DBEBE59450"
+					title: "末日仓储专家"
+					type: "checkmark"
+				}
+				{
+					id: "6F69B755BE0DF862"
+					item: "refinedstorage:controller"
+					type: "item"
+				}
+			]
+			x: 10.1d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2620968C622F6CB0"]
+			description: ["&e居家必备"]
+			hide_dependency_lines: true
+			id: "23F020C4DFC6A510"
+			shape: "square"
+			tasks: [
+				{
+					id: "2CD2F69D4868A5F7"
+					title: "末日防御参谋"
+					type: "checkmark"
+				}
+				{
+					id: "0156309849F4DB01"
+					item: "securitycraft:keypad_chest"
+					type: "item"
+				}
+			]
+			x: 11.1d
+			y: 2.0d
+		}
+	]
+	title: "村民交易"
+}

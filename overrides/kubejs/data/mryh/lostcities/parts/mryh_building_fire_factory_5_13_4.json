@@ -1,0 +1,230 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "B",
+        "block": "create:vertical_framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "R",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:black_concrete"
+      },
+      {
+        "char": "萤",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dsouth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "T",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "唱",
+        "block": "doomsday_decoration:ironnetting[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "豹",
+        "block": "minecraft:dark_oak_door[facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "庚",
+        "block": "doomsday_decoration:door_13[facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "尺",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "叶",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "姓",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "minecraft:phantom"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "768s",
+          "x": -14,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 9,
+          "z": -340,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "升",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "话",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "与",
+        "block": "doomsday_decoration:guardrail[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "饥",
+        "block": "doomsday_decoration:door_13[facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "斐",
+        "block": "doomsday_decoration:door_13[facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "跪",
+        "block": "doomsday_decoration:door_13[facing\u003deast,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "acaaaaaaaaaaaaaa",
+      "ccaaaaaaaaaaaaaa",
+      "acaaaaccBRRRRRBc",
+      "Fcaaaacaaaaaaaaa",
+      "Fcaaaacaaaaaaaaa",
+      "Fcaa萤萤caaaaaaaaa",
+      "acaaTTcaaaaaaaaa",
+      "acaa唱acaaaaaaaaa",
+      "a豹aa唱acaaaaaaaaa",
+      "acaa庚acaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "acaaaaca尺aaaaa叶a",
+      "ccaaaac姓aaaaaaaa",
+      "aca升升acccccccccc",
+      "acaaaacaaaaaaaaa",
+      "acaa萤萤caaaaaaaaa",
+      "acaaTTcaaaaaaaaa",
+      "acaa唱acaaaaaaaaa",
+      "acaa唱acaaaaaaaaa",
+      "ae升升唱acaaaaaaaaa",
+      "acaa唱acaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "ckcccckccccccccc",
+      "ckcccckccccccccc",
+      "ckcccckkkkkkkkkk",
+      "ckcccckaaaaaaaaa",
+      "ckccTTkaaaaaaaaa",
+      "ckccaakaaaaaaaaa",
+      "ckccaakaaaaaaaaa",
+      "ckccaakaaaaaaaaa",
+      "ckccaakaaaaaaaaa",
+      "ckccaakaaaaaaaaa",
+      "kkkkkkkaaaaaaaaa",
+      "kkkkkkkaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "eeeeeeeaaaaaaaaa",
+      "eaaaaae话话话话话话话话话",
+      "eaaaaaeaaaaaaaaa",
+      "eaa与aaeaaaaaaaaa",
+      "eaa与aaeaaaaaaaaa",
+      "eaa与aaeaaaaaaaaa",
+      "饥aa与aaeaaaaaaaaa",
+      "斐aa与aaeaaaaaaaaa",
+      "eaa与aaeaaaaaaaaa",
+      "eeeeeeeaaaaaaaaa",
+      "eeeeeeeaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "caaaaacaaaaaaaaa",
+      "caaaaacaaaaaaaaa",
+      "caaaaacaaaaaaaaa",
+      "caaaaacaaaaaaaaa",
+      "caaaaacaaaaaaaaa",
+      "跪aaaaacaaaaaaaaa",
+      "庚aaaaacaaaaaaaaa",
+      "caaaaacaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "ceeeeecaaaaaaaaa",
+      "cccccccaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

@@ -1,0 +1,2484 @@
+{
+	autofocus_id: "03A1ADC1125DAF87"
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "5A490B44E9EB4FF4"
+	group: "47E693593563EFF4"
+	hide_quest_until_deps_visible: true
+	id: "5A490B44E9EB4FF4"
+	images: [{
+		height: 2.0d
+		image: "bc:textures/ammo/uv/tanta_s.png"
+		rotation: 0.0d
+		width: 2.0d
+		x: -6.5d
+		y: 15.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/reconstructor.png width:150 height:140 align:center}"
+				"培育灾难生物的温床"
+				"雏生联合心智检测到危险时召唤"
+				"&d能力：&f"
+				"类似于“孕育生命的子宫”，它会不断吞噬周边的低级感染体并发出咀嚼食物的声音，吞噬周围的低级感染体后它会变得越来越大，最终会成长成灾难生物。"
+				""
+				"当灾厄重建者生命值不满时，会持续获得生命恢复Ⅱ效果。"
+				""
+				"当灾厄重建者处于成长阶段3时被击杀也将产生灾难生物，灾难生物则会以一半的生命值诞生"
+			]
+			id: "047E5369D6751DFC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0C7DF6EDE6EE58F7"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E27178CA8AC871C"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59FA757EC96718D6"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3EC0495796969FD7"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "366E320D8D924C75"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:reconstructor"
+				id: "4187B571D46C16E8"
+				type: "kill"
+				value: 20L
+			}]
+			x: -3.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/vigil.png width:150 height:140 align:center}"
+				"&d能力：&f"
+				"如果哨戒者没有目标，则每15秒其波强度将重置一次。5分钟后，哨戒者会尝试挖洞并离开。"
+				""
+				"一旦哨戒者有了目标，他就会将其父级雏生联合心智的目标设置为与哨戒者相同的目标。"
+				""
+				"基本上哨戒者是成为雏生联合心智的眼睛。"
+				""
+				"如果哨戒者的目标是玩家，并且有直接的视线，玩家的屏幕上会显示一条消息（物品栏上方）。上面写着“你感觉被监视了......”他们还将获得不安效果五分钟。"
+				""
+				"如果哨戒者的目标进入~17.3格内，他会尝试挖洞并离开。如果哨戒者受到伤害也会挖洞并离开。而且，如果所有三波突袭都结束了，哨戒者将撤退。"
+				""
+				"如果哨戒者的目标不是太近，他将开始守夜突袭，守夜突袭有三波生物组成，每波的强度取决于玩家的强度"
+			]
+			id: "7E1E4ED95FB69C54"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "07A528A731102F0C"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CFCBA2C01901537"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FDC36CF75C82002"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0AF2434F4B9D3168"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4949DF99621CBF51"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:vigil"
+				id: "0A0AC935CD84ED12"
+				type: "kill"
+				value: 20L
+			}]
+			x: -1.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/umarmed.png width:140 height:150 align:center}"
+				"&d能力：&f"
+				"当恒守者受到攻击，他将会获得生命恢复效果。"
+				"&6恒守者有三种攻击方式："
+				"&f一种造成大量伤害的猛击攻击【产生攻击波来攻击远处的敌对生物】。"
+				""
+				"一种迫使玩家进入爬行状态的压制攻击。"
+				""
+				"一种是拥抱攻击，可以紧紧抱紧玩家并慢慢碾碎，并施加缓慢BUFF。"
+				"当恒守者受到远程攻击，他会将上半身蜷缩成一团，使受到的远程伤害大大减少，阻止玩家向它们射击"
+				"&3变种：&f"
+				"燃烧变体【黑色】，攻击时可以将目标点燃，且自身免疫火焰伤害。"
+				"腐蚀变体【绿色】，攻击可以向目标施加腐蚀效果。"
+				"胆汁变体【黄色】，攻击会向目标施加负面效果。"
+			]
+			id: "7A87BB69518EF374"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5315E6F2F3FE2573"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F5BFEAB41E02166"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7EDBA12BC442A455"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0235DF6DE0D0D06B"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "30537F39E55C3C19"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:umarmed"
+				id: "7F49B795AFC37149"
+				type: "kill"
+				value: 20L
+			}]
+			x: 0.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/usurper.png width:150 height:130 align:center}"
+				"僭主者拥有发射射弹的能力，每次发射1~4个射弹，"
+				"每个射弹效果各不相同，分别为腐蚀，菌丝感染，燃烧，爆炸"
+			]
+			id: "7DF8A2C8E9A037E0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5528B251F2DEC090"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "044635405DF67DD1"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54C8D40416A44141"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "647D5473A2F681B1"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6287B583B596FB70"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:usurper"
+				id: "166D1E97C80EB76E"
+				type: "kill"
+				value: 20L
+			}]
+			x: 2.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/braurei.png width:150 height:120 align:center}"
+				"酿毒体可以为一定半径内所有感染者带来积极的增益效果，"
+				"如果有玩家试图靠近它则会向玩家喷洒1~2种负面效果药水。"
+				"锅内药水的颜色会随药水效果的变化而变化"
+			]
+			id: "6E58E4DDF4F2EBB3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "70D79810C2D752F3"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3705B9285B433452"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "164A775E69BB8BDA"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "152419ED12224E01"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "342D299B85DD4CE5"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:braurei"
+				id: "613EB053184290EE"
+				type: "kill"
+				value: 20L
+			}]
+			x: 4.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/delusioner.png width:135 height:140 align:center}"
+				"妄念魔可以将友军的&c感染生物传送至战场的最前端，也可以马上传送回来&f。"
+				"传送过来的生物有一定几率获得&b隐身效果&f，并有可能处于&b半透明状态&f。"
+				""
+				"当妄念魔发现玩家且周围没有友军感染生物时他可以向玩家释放3只幻觉生物，这些幻觉生物会攻击玩家，并对玩家造成持续骚扰。"
+				""
+				"当有玩家靠近时，妄念魔可以发射带有菌丝感染的箭矢进行攻击。"
+			]
+			id: "19AB4042E46495ED"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5A57AD202C94C037"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "53F39763AADD9692"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "106FCC295E565194"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3668FDB5B62E9C8B"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "153D0393CD7A5124"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:delusioner"
+				id: "796CDCE505A2DE6D"
+				type: "kill"
+				value: 20L
+			}]
+			x: 6.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/verva.png width:150 height:130 align:center}"
+				"保育体完全从地下钻出来5秒钟后就会释放感染进化体，"
+				"&e如果是雏生联合心智 受到伤害时召唤的保育体则会召唤超进化生物。"
+				"&f释放出来的孢子生物将同时获得力量、抗性提升、生命恢复、速度效果。"
+			]
+			id: "669FAE5E8F87B142"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3CF949AFE5A13DF3"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5FC7DB717B0310AA"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "15629F158D03A374"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48827AE9F709E59F"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3BE2BF0F9721078A"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:verva"
+				id: "1672C4AB314377B6"
+				type: "kill"
+				value: 20L
+			}]
+			x: 8.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_contruct.png width:150 height:130 align:center}"
+				"当一个&6铁傀儡在死亡时拥有菌丝感染效果时生成&f，并会有70%的几率从方块上生成破碎版本。每10秒他会检查32个半径内有关联的感染者，进化者和实验者，并告诉他们走向破碎的铁傀儡。如果其中一个感染体进入破碎铁傀儡5.4个方块内，他们会进入铁傀儡的躯体并占领他。从而产生被感染的构造体"
+				"&d能力：&f"
+				"被感染的构造体有&a两个生命条&f，正常运行状况和机器运行状况，机器HP是一个辅助生命条，必须先将其摧毁才能对被感染的构造体造成真正的伤害。"
+				""
+				"如果被感染的构造体找到并打破任意类型的铁块，并将其添加到其总金属值中，则可以恢复机器HP，它可以破坏的每个方块都有不同的金属值，一个金属值等于一个机器HP，它每2秒尝试恢复一次机器生命值。"
+				""
+				"当被感染的构造体找到&b发射器&f时，被感染的构造体会将发射器放在肩膀上，发射器会在其纹理上获得菌丝体静脉。每当锁定目标时，它会周期性地发射倾斜的箭，造成菌丝感染效果并持续30秒，箭也有40%的几率被点燃，这将使目标着火8秒，他不在乎目标有究竟，他总是会射箭。"
+				""
+				"如果被感染的构造体的目标是玩家，并且玩家试图正在搭高来防御他时，被感染的构造体可以&6捡起附近的方块并将其扔向玩家&f，它可以捡起硬度高达4或更低的方块。"
+				""
+				"当被感染的构造体击中生物时会将它们击飞到非常高的空中，它通过向目标增加0.8Y速度（每刻的方块数）来实现这一点。"
+				"被感染的构造体可以在击杀生物时获得生命恢复效果。"
+				"被感染的构造体具有1.0击退抗性，这意味着他们无法被击退。"
+				"被感染的构造体在造成近战伤害时会向目标施加30秒的虚弱效果。"
+			]
+			id: "3BA04E87CC69E88E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "32C555166EF74AD4"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "385999EAFAC9B342"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2C2D88CA979A33EC"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A64433BA749E756"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "722BD1C1F1760B5B"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_contruct"
+				id: "78B8A2148A259977"
+				type: "kill"
+				value: 20L
+			}]
+			x: 10.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/gastgeber.png width:150 height:130 align:center}"
+				"菌主在世界中存在一段时间后，会把自己扎根在地面上，并开始感染半径25格内的方块。会在感染的方块上生成各种各样的感染装饰物，并将正常方块转化为被感染的形式。菌主每30秒执行一次这样的感染爆发，并产生小股孢子。每次爆发感染时，水平19格内和垂直&a16.55格内的生物会受到菌丝感染Ⅳ，持续30秒，虚弱持续20秒&f。600秒后菌主将取消扎根状态并移动到新区域进行感染。"
+				"&d能力：&f"
+				"菌主是中立生物，只会在被受到攻击时攻击。"
+				"菌主的击退能力非常高，是基础感染者的10倍，击退值为3.0。"
+			]
+			id: "0405C8F9D9651087"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "34797D4DF8B3F0B4"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66DA11A2ABEA1869"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44A4AF07C9402B9A"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DDEB16C28508E58"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0200065155DB2A8C"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:gastgaber"
+				id: "21A49B3EC693F7ED"
+				type: "kill"
+				value: 20L
+			}]
+			x: 12.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/scamper.png width:150 height:140 align:center}"
+				"窜扰者攻击时会留下带有菌丝感染效果的药水云。"
+				"窜扰者在存活600秒（10分钟）后将自然死亡，随后生成人类遗骸以及1-3个肉囊"
+			]
+			id: "0BFC0C87F60959F4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7E4800F5541615C9"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59697632A1B904E2"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6950380CA2AB3AB2"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4327365669336B9E"
+					table_id: 7551483626012885610L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "017C765A21284B21"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:scamper"
+				id: "711B4975ED53317D"
+				type: "kill"
+				value: 20L
+			}]
+			x: 14.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/specter.png width:150 height:140 align:center}"
+				"箱子，好吃"
+				"嚼嚼嚼"
+				"（游戏崩溃）"
+			]
+			id: "1FB24B30B3E12FFF"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:specter"
+				id: "06F97F861CC507DC"
+				type: "kill"
+				value: 20L
+			}]
+			title: "幽灵（已ban）"
+			x: 16.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3E5C9454B461C594"]
+			id: "03A1ADC1125DAF87"
+			subtitle: "&f很多人都去讨伐过&c孢子&f,但无一例外没有一人活着回来。祝你好运幸存者"
+			tasks: [{
+				id: "144E5F8E868BB920"
+				type: "checkmark"
+			}]
+			title: "&c孢子悬赏"
+			x: -6.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/lacerator.png width:150 height:120 align:center}"
+				"攻击无视无敌帧"
+				"能够跳过小的间隙"
+			]
+			id: "35D422F879013203"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "30C9AF5FA33E39AD"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45BDFC87A2D28AC8"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67F9399D0443AA24"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4BDF3A686B486DFD"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:lacerator"
+				id: "256368E61B0FC99E"
+				type: "kill"
+				value: 50L
+			}]
+			x: -3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/plagued.png width:150 height:120 align:center}"
+			]
+			id: "42EA5EFAF7A70838"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "042BB1F4F5205991"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6812A0E419672480"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "13E1727E5C71861A"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C7131D49E8AC338"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:plagued"
+				id: "1A0A5BE29F61916D"
+				type: "kill"
+				value: 50L
+			}]
+			x: -1.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/scavenger.png width:150 height:100 align:center}"
+			]
+			id: "00CCC1AA009FF447"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "097909E504E5AE52"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FC93F8C4D51549A"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B325442A251EDB8"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "53BFA95CE02036B5"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:scavenger"
+				id: "525CC2CB793EDE07"
+				type: "kill"
+				value: 50L
+			}]
+			x: 0.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/jagd.png width:150 height:100 align:center}"
+			]
+			id: "7FDF8BDA2A1AB87A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7B8AAD2140C09EF8"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "77D2B9537E9E04CB"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A0E55A1EAE96E60"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B30B8B9359CC13E"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:lacerator"
+				id: "506F434D59BF3047"
+				type: "kill"
+				value: 50L
+			}]
+			x: 2.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/bloater.png width:150 height:120 align:center}"
+			]
+			id: "2BF0094A945BE0C4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6FD0ED0CE929EB24"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05404941C0EBE83E"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1E52EE7816A6BEC8"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1D9132DF0F9EDAA9"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:bloater"
+				id: "0392C44F80D56CFC"
+				type: "kill"
+				value: 50L
+			}]
+			x: 4.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/knight.png width:150 height:120 align:center}"
+				"可破门而入"
+			]
+			id: "14ECE8FC7E15C62B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "009450CC0E0598A4"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05A36C3F9FF8EB4A"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0EA4226517ED72E8"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6702D8A3ACD859D5"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:knight"
+				id: "6E4B48D96C59E25F"
+				type: "kill"
+				value: 50L
+			}]
+			x: 6.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/griefer.png width:150 height:120 align:center}"
+				"在生命值过低时跑向目标，目标进入爆炸范围后停留并在3秒钟后爆炸"
+				"&b掉落物：&f"
+				"变异纤维"
+				"变异心脏"
+				"爪子碎片"
+				"盔甲碎片"
+				"内脏"
+				"肿瘤"
+			]
+			id: "46082E6A03FC638A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "092E72ABCC887764"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2E01DA2980EA9B2B"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10E77AF5D5C71BE0"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "674274B165BFFC39"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:griefer"
+				id: "76F8D8C3021ACE27"
+				type: "kill"
+				value: 50L
+			}]
+			x: 8.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/braiomil.png width:150 height:120 align:center}"
+				"进行近战攻击，造成伤害，30秒菌丝感染II效果。"
+				"舌舔者在行走时会冒出黑烟，造成100秒标记II，5秒中毒II"
+			]
+			id: "4B887209AA497F19"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "550F5921FD4EC6C9"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "532E121066A24E3D"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "412B9F3B367016B4"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "641BF53DD386D57F"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:braiomil"
+				id: "113C0CDB16271158"
+				type: "kill"
+				value: 50L
+			}]
+			x: 10.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/leaper.png width:150 height:120 align:center}"
+				"激跃者是一种感染进化体，发现目标时会挥动爪子进行近战攻击，每次造成伤害并击飞目标，"
+				"激跃者在空闲时会像僵尸一般游荡；"
+				"&d当存在攻击目标时存在两种特殊的行为：&f"
+				"1、高高跳起以快速接近攻击目标"
+				"2、较为频繁的低跳（类似原版的史莱姆）。"
+				"激跃者可以让感染生物骑在它的身上作战"
+			]
+			id: "450CE531E746CFAD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14BFEEB9159B5FE3"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "472FD1E0CCCACC4C"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6A2FC7DAD57FD9EB"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38921CAE0B0AFD75"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:leaper"
+				id: "1A870D517C4179A2"
+				type: "kill"
+				value: 50L
+			}]
+			x: 12.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/slasher.png width:150 height:120 align:center}"
+			]
+			id: "5F8285B862579B91"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4F5CBB219B86B9A8"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71717D4BAF4218CE"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04F8D1395BF6893D"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11557223760DA614"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:slasher"
+				id: "409412B6D737D3A9"
+				type: "kill"
+				value: 50L
+			}]
+			x: 14.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/spitter.png width:150 height:120 align:center}"
+				"远程攻击，对目标发射酸球，可对目标造成伤害并使目标获得15秒的腐蚀效果，"
+				"玩家距离喷吐者越近攻击速度越块"
+				"红色变种攻击速度较慢，但会发射爆炸弹"
+			]
+			id: "5D8E3F6232F84EB9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "34B7B956A0818A74"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "410F6FC81A2F82DF"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "12D7724FF1770DEF"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "396072251C763E44"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:spitter"
+				id: "79256EE324317881"
+				type: "kill"
+				value: 50L
+			}]
+			x: 16.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/howler.png width:150 height:120 align:center}"
+				"&e没有攻击能力，但是可以召唤&f被感染的人类，被感染的村民，被感染的掠夺者，菌骑士来战斗。"
+				"在友军战斗时，会给它们施加生命恢复，迅捷，力量，生命提升，抗性提升效果。"
+				"&b掉落物：&f"
+				"变异纤维"
+				"变异心脏"
+				"爪子碎片"
+				"盔甲碎片"
+				"脊椎碎片"
+				"大脑"
+			]
+			id: "6E40F5E9C826FD57"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "30D26D39F1CACE13"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38E4B4EB9662529A"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0327446CDDF9E513"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05065EC686A71EBF"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:howler"
+				id: "5A11847AB821A6FF"
+				type: "kill"
+				value: 50L
+			}]
+			x: 18.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/stalker.png width:150 height:120 align:center}"
+				"挥动爪子对目标造成伤害，且会为目标施加菌丝感染效果。"
+				"会根据生物群系进行伪装，躲在角落里伏击。"
+				"&b掉落物：&f"
+				"变异纤维"
+				"变异心脏"
+				"爪子碎片"
+				"盔甲碎片"
+				"脊椎碎片"
+				"变异脾脏"
+				"大脑"
+				"&d进化方向：&f"
+				"林中鹿菌"
+			]
+			id: "1DD1B38389F9648D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0909A0F6970AA0A4"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4BA31ED28A87DE9E"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5AA853F918AB0F85"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "405A2FC79DD1502D"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:stalker"
+				id: "6B6C8F424CE5B993"
+				type: "kill"
+				value: 50L
+			}]
+			x: 20.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/brute.png width:150 height:100 align:center}"
+				"对目标造成伤害7点伤害，且会为目标施加菌丝感染效果。"
+				"捡起地上的方块，扔向远处的敌人。"
+				"其他小型感染生物可以骑到它头上辅助战斗。"
+				"&b掉落物：&f"
+				"变异纤维"
+				"变异心脏"
+				"盔甲碎片"
+				"脊椎碎片"
+				"大脑"
+			]
+			id: "36ED9FDC282C5349"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "486DD12B0551A28B"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B79D7B482C8FD15"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D530B5892832B9C"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "32F06751428E51B7"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:brute"
+				id: "67BC5E44C6338B2D"
+				type: "kill"
+				value: 50L
+			}]
+			x: 22.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/busser.png width:150 height:110 align:center}"
+				"可以捡起感染怪物并将其丢向敌人身上"
+				"可以捡起玩家再带到高空扔下造成摔落伤害"
+				"自爆造成伤害并留下带有菌丝感染效果的药水云"
+				"向目标发射有毒抛射物造成伤害并施加中毒效果"
+			]
+			id: "7A537DCEDC238034"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "164B447CE1627EAB"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25F23999DB89C36A"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1822FE3837E5492F"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "576A0E2DCFF5E325"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:busser"
+				id: "4C12FEAD05962296"
+				type: "kill"
+				value: 50L
+			}]
+			x: 24.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/thorn.png width:150 height:150 align:center}"
+				"当棘刺者被攻击时，他将会返还一定的伤害，且自身的尖刺凸起，类似“荆棘”附魔"
+			]
+			id: "730BEC65A0008DE3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "08072ED1A2F53464"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B8DDC96E61D988E"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20542AE609E8C743"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11FFD387C7B91AB9"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:thorn"
+				id: "784153BE4014781D"
+				type: "kill"
+				value: 50L
+			}]
+			x: 26.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/volatele.png width:150 height:140 align:center}"
+				"挥动手臂，造成10点伤害并给敌人添加负面效果，如中毒、菌丝感染等"
+				"巫裂饕在受到伤害时可以给自身添加增益效果，如生命回复、迅捷等。"
+				"巫裂饕在生命值较低时有概率爆炸并留下带有虚弱、饥饿、标记、中毒效果的药水云。"
+			]
+			id: "447386F360954DDB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14BE1C9C425CC675"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "698E08AD69A73E32"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "659DABC3714CC565"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59255557A16AB952"
+					table_id: 8016258041218651021L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:volatile"
+				id: "147BC5F5B6E03623"
+				type: "kill"
+				value: 50L
+			}]
+			x: 28.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_human.png width:150 height:140 align:center}"
+				"最低等的感染生物之一，只会用爪子攻击并感染其他怪物"
+				"&a掉落物："
+				"&f变异纤维"
+				"变异脾脏"
+				"&d进化方向："
+				"&f邪灵"
+				"舔舐者"
+				"侵袭者"
+				"菌骑士"
+				"窜扰者（失败）"
+			]
+			id: "493E6739479DA98E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2A5AF75F40DD0D44"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66E3CB2F6C91A2CD"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "431A8EA3C9E9771A"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40CD3031E6E6915D"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_human"
+				id: "3A82F51C71EB27FF"
+				type: "kill"
+				value: 100L
+			}]
+			x: -3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_player.png width:150 height:140 align:center}"
+				"玩家被感染的形态，其基本保持的人类形态，拥有使用武器和装备盔甲的能力"
+				"&d特殊能力："
+				"&f生成时会继承玩家生前所装备的盔甲以及死时手持的武器，自然生成的寄染冒险家会随机装备皮革、锁链、铁质盔甲以及装备石质武器（剑、斧）、弓、打火石、盾牌其中的0-2个"
+			]
+			id: "691436A16DBD1236"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "114E283F3AD2F709"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1889A5A4BDBC7791"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0D299F182E1B96DF"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "310E170D0EB1969C"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_player"
+				id: "1C549AF0D2EC1A1A"
+				type: "kill"
+				value: 100L
+			}]
+			x: -1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_villager.png width:150 height:140 align:center}"
+				"最低等的感染生物之一，只会用爪子攻击并感染其他怪物"
+				"&b掉落物："
+				"&f变异的纤维"
+				"大脑"
+				"脊椎碎片"
+				"变异的心脏"
+				"&d进化方向："
+				"&f喷吐者"
+				"鞭笞者"
+				"激跃者"
+			]
+			id: "3EA30C5FB71978F5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "76378FB908118550"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44EDA27ABDDB276D"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A16E038F7FE9F17"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42F8EE7EDC043D19"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_villager"
+				id: "719E3ABD2786BC68"
+				type: "kill"
+				value: 100L
+			}]
+			x: 0.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_wanderer.png width:150 height:140 align:center}"
+				"会隐身靠近目标并发起强烈的攻击"
+			]
+			id: "2891146C17CC62A9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D16D9F023AF1D91"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "12630CB6D2DF9498"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70C857E13EFFDDE0"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E5EBFB0F3D23DF9"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_wanderer"
+				id: "22F9C54DBD16F975"
+				type: "kill"
+				value: 100L
+			}]
+			x: 2.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_witch.png width:150 height:140 align:center}"
+				"会向友方投掷增益药水以及向敌方投掷减益药水"
+				"&b掉落物："
+				"&r变异纤维"
+				"大脑"
+				"脊椎碎片"
+			]
+			id: "68F38FE5FDE51EDB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "72B582F1F1F80460"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B7961310A0E98F7"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "24B7D9D7D84646A3"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F6D9562AF42FDA5"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "loot"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_witch"
+				id: "2044B68177B6595A"
+				type: "kill"
+				value: 100L
+			}]
+			x: 4.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_pillager.png width:150 height:140 align:center}"
+				"拥有使用远程射击的能力"
+				"&e特殊能力：&f"
+				"寄染掠夺者"
+				"会向目标发射带有菌丝感染（0:05）的药水箭。"
+				"&b掉落物：&f"
+				"变异的纤维"
+				"大脑"
+				"变异的心脏"
+				"&d进化方向：&f"
+				"咆哮者"
+				"追迹者"
+				"蛮兽"
+			]
+			id: "58E085D52E35D853"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7FC10142E2A0BCD8"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D09FF8E3F066D27"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FBC37B704FC9E00"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "743464635E88AB6C"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_pillager"
+				id: "573E0F82120F04F2"
+				type: "kill"
+				value: 100L
+			}]
+			x: 6.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_vindicator.png width:150 height:140 align:center}"
+				"&b掉落物：&f"
+				"变异纤维"
+				"甲质残片"
+				"变异心脏"
+				"大脑"
+				"脊椎碎片"
+			]
+			id: "6E8450DAE611CF8C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5DA90E42BE4E614A"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "432F29F172812EA1"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "661A6E424ACDD3FE"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "68F826D76F40A548"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_vindicator"
+				id: "76C69A2EBD3F155A"
+				type: "kill"
+				value: 100L
+			}]
+			x: 8.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_evoker.png width:150 height:140 align:center}"
+				"受到大量伤害时掉落，可以使用不死图腾规避一次致命伤害"
+				"&e特殊能力：&f"
+				"被感染的唤魔者会将攻击目标拉到自己的身边。"
+				"被感染的唤魔者在受到致死伤害时，会触发并消耗持有的不死图腾。此时会触发不死图腾特效，其生命会保留1点，并获得防火（0:40）、生命恢复（0:45）、伤害吸收 II（0:05）效果。"
+				"被感染的唤魔者在受到一定量伤害后，其手臂上寄生的菌爪会脱落并主动攻击目标，此后其的攻击距离将从长距离攻击变更为正常的接触攻击。"
+				"&b掉落物：&f"
+				"变异纤维"
+				"甲质残片"
+				"爪子碎片"
+				"大脑"
+				"变异心脏"
+				"脊椎碎片"
+			]
+			id: "38705944D85B2035"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1B36869C3A8B69DF"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B53F1E758272012"
+					table_id: 8016258041218651021L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "37B3D9F1B2190264"
+					table_id: 8016258041218651021L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E6C6ACD66094F12"
+					table_id: 8016258041218651021L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_evoker"
+				id: "27B80CE7C9CA46FC"
+				type: "kill"
+				value: 100L
+			}]
+			x: 10.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_drowned.png width:150 height:140 align:center}"
+				"&b掉落物：&f"
+				"变异心脏"
+				"变异纤维"
+				"铜锭"
+			]
+			id: "28E8F6CFA7035E87"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1FC50D3FAC4D667A"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06EADCEFD8A7ED12"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B227D1851F9CCB2"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2DAD115BE391C5FE"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_drowned"
+				id: "64E6395FC1F108C8"
+				type: "kill"
+				value: 100L
+			}]
+			x: 12.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_husk.png width:150 height:140 align:center}"
+				"&b掉落物：&f"
+				"变异心脏"
+				"变异纤维"
+			]
+			id: "094DCFA0DB5F4CE8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "417D843C164B93F9"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "720331B571DFA441"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71961C1FB1C52B9D"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "633A50BE9C1FD541"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_husk"
+				id: "66C86FFE382D1992"
+				type: "kill"
+				value: 100L
+			}]
+			x: 14.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inf_hazmat.png width:150 height:140 align:center}"
+				"两种纹理：防化兵和研究员"
+				"&e特殊能力：&f"
+				"免疫来自CDU的冷冻伤害以及大部分的负面效果"
+			]
+			id: "07FABA6B8B3DE706"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2688DBA3FEFA6B1A"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0283065D994D8BD2"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D237E238A51DD39"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6351577F96A1E5F3"
+					table_id: 325945938852102405L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inf_hazmat"
+				id: "5FD88CD2C4B7B8FF"
+				type: "kill"
+				value: 100L
+			}]
+			x: 16.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/proto.png width:150 height:140 align:center}"
+				"雏生联合心智是一个真菌的超级大脑，控制着其真菌部落的发展，类似于真菌部落的“母体”"
+				""
+				"&d语术机制：&f"
+				"当满足不同的条件时雏生联合心智会在聊天框发送各种语术，这些语术都有不同的效果，并且出现后会伴随着不同诡异的音效用来提示玩家。"
+				"&c“忍受吧”:&f"
+				"当雏生联合心智被感染生物喂食的腐建心智产生时将会在聊天栏发送该语术，并会伴随着一段诡异的音效用于提示玩家它的降临。"
+				"&c“准备好”:&f"
+				"当感染生物被玩家或生物所击杀时会有一定几率触发(感染生物5%,进化者15%,类器官生物100%)，触发时如果没有可用的灾难生物，将会发送该语术，并且雏生联合心智会在它周围召唤灾厄重建者，同时也会产生一段诡异的音效，最后灾厄重建者最终将成长成灾难生物。"
+				"&c“我来了”:&f"
+				"当玩家或者生物击杀感染者将会有几率(感染生物5%,进化者15%,类器官生物100%)将信号发送到蜂巢思维，如果此时有可用灾难生物时将会把灾难生物派遣至战场并在聊天栏并发送该语术，被锁定的玩家耳边也将会出现诡异的音效，灾难生物将可能会带领感染小队锁定并追杀目标。"
+				""
+				"&a筑墙机制（已关闭）&f："
+				"雏生联合心智可以建造内、外两道穹顶来保护自己。穹顶由腐生质、钙化腐生质、毒性腐生质组成，组成穹顶的方块碰到超进化生物或灾难生物后会转化为可供孢子生物通行的隔膜，2.0.9d版本之后，筑墙将出现较大的改变,部分区域有一定几率会直接变成一部分感染方块，且有几率生成一个由&a胃生物质块组成的球体，该球体会有随机生成的大小并会直接生成在穹顶表面，内部包含有胆汁，且在建造时会生成由腐生质块、真菌外壳、腐矿核心方块组成的枝状物&f。组成穹顶的方块碰到超进化生物或灾难生物后会转化为可供孢子生物通行的隔膜。"
+				"穹顶的组成方块会被CDU转化为冻疮腐生质。"
+				""
+				"&6防御体系&f："
+				"如果感染生物发现敌对生物，感染生物会将敌对生物的确切位置【还可能将玩家详细信息】发送至&4蜂巢思维&f，接着雏生联合心智会创造灾厄重建者并召唤充能支援孢气，灾厄重建者生成后将会有低阶感染者靠近并被吞噬，用来生成灾难生物；具体参考灾厄重建者。如果有可用灾难生物那么它会直接找上玩家，并提前在聊天栏中发送语术“我来了”，然后灾难生物会向雏生联合心智那获取敌对生物或战斗发生地点的坐标，并可能带领感染小队向其进发，寻找其目标。"
+				"雏生联合心智如果检测到敌对生物或受到威胁，雏生联合心智会派遣类器官生物&b【 恒守者 僭主者 妄念魔 酿毒体 保育体 哨戒者】&f到敌对生物那里进行进攻，F:S 2.1.2版本后当检测到的敌对生物所在地区的方块硬度大于3时将不会再生成类器官生物。"
+				"当雏生联合心智的检测范围内检测到玩家或敌对生物或是前哨观察者检测到玩家或敌对生物时它们也能被召唤，其召唤的数量由雏生联合心智自由调配，当一个感染生物和雏生联合心智连接时他将能与之交流，如果感受到外部威胁将通知该感染体前往该地区"
+				""
+				"&9自身防御&f："
+				"当雏生联合心智受到攻击时它会在周围召唤一种特殊的保育体，在雏生联合心智受到攻击时召唤的保育体可以投送超进化感染生物来保护自己，反之如果不是受到攻击而召唤的保育体则不会投送超进化感染生物，而是投送感染进化体，因受到攻击而被召唤的保育体的召唤数量取决于敌人的数量以及最大生命值和防御力来调配。"
+				"如果玩家攻击雏生联合心智时距离太近将会受到伤害。"
+				"雏生联合心智可以增强支援孢气，将它变成充能支援孢气，充能支援孢气可以为感染生物提供积极药水效果并使它们产生杀戮点，并且雏生联合心智会主动在身上生成充能支援孢气以此生成感染体来攻击敌对生物并保护自己。"
+				"雏生联合心智一次最多受到40点伤害。"
+				"雏生联合心智在不存在攻击目标时会快速回血【约1点/每秒】"
+				""
+				"&e世界修改&f："
+				"当出现&6三个雏生联合心智时，灾难生物一出生就会转变为适应体并且感染生物生成时有30%概率立刻进化"
+				"&f雏生联合心智会&d强加载所在的区块&f"
+			]
+			id: "19CC44E6801195D6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "609A227FE2EEDA8B"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CA28AF42421C6F2"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "644F01BE5EB392C2"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20533F803466A266"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:proto"
+				id: "4D08C2B831EEA729"
+				type: "kill"
+				value: 10L
+			}]
+			x: -3.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/wendigo.png width:150 height:140 align:center}"
+				"&5可以破坏硬度达到三的方块"
+				""
+				"&6可以创建巢穴"
+				""
+				"&3可以将腐生质系列的方块转化为可供感染生物通行的隔膜"
+				""
+				"&d特殊能力：&f"
+				"林中鹿菌发现目标后可以模仿周围其他生物的声音引诱猎物并转为爬行状态同时将自身一部分变为绿色进行伪装后慢慢的靠近猎物，"
+				""
+				"当距离足够近时会迅速脱去伪装并发出诡异的声音全速向目标奔去进行近战攻击，造成15点范围伤害。"
+				""
+				"&c林中鹿菌在攻击玩家或生物时，将有2%的几率撕下玩家或生物的盔甲防具。"
+			]
+			id: "101B7AD02EC0E09F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "336B313A254BCE35"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F272C42D79ABF34"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "65623FA0EF8D1401"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5BA439E2FEDF0D82"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:wendigo"
+				id: "3350F9560C58CE42"
+				type: "kill"
+				value: 10L
+			}]
+			x: -1.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/inquisitor.png width:150 height:120 align:center}"
+				"殉道者获得的&6杀戮点越多，它能造成的伤害就越高，每次击杀都会使自己的伤害上涨0.5点，他最多可以获得两倍的基础伤害&f"
+				"殉道者的&e生命值越低，他的护甲值就越高&f"
+				"与其他生物相比，殉道者的攻击范围增加了【范围是碰撞箱宽度的平方根加3】"
+			]
+			id: "418FC32F1210E15F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "43E2D75ED20B10C0"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5BDB1683648E505A"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4036C926BAF9EECA"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0723E24F035D8BC4"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:inquisitor"
+				id: "2A598D709A0E033D"
+				type: "kill"
+				value: 10L
+			}]
+			x: 0.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/brot.png width:150 height:80 align:center}"
+				"会向周围的生物施加凋零，虚弱Ⅱ效果，攻击会向目标施加菌丝感染效果"
+			]
+			id: "455DC746660D3C87"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5DAB2FD0E1229FE5"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7716E1FF15812583"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01DA99E8995871C3"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "770C60E6F51B4536"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:brot"
+				id: "1A096F4BA0421C81"
+				type: "kill"
+				value: 10L
+			}]
+			x: 2.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/ogre.png width:150 height:140 align:center}"
+				"当食人魔击中玩家时，食人魔有20%的几率施展其吞噬能力，他会&6将玩家放入嘴中并持续造成高伤害&f。"
+				"这个能力是AOE攻击。玩家将处于游泳姿势。"
+				"并且&a可以通过蹲下逃脱&f，食人魔不会吞噬生物，只会吞噬玩家。"
+				""
+				"食人魔在与生物战斗时，可以快速转身向生物摆动尾巴。将他们甩回非常远的地方，造成5级&5击退&f。此攻击造成&5反胃效果&f，持续5秒。如果他用这个能力杀死了一个生物，食人魔的模型会发生变化。尾巴上会有一个被刺穿的感染者，他只能在2＋次普通攻击过去后才能执行此能力。"
+				""
+				"食人魔能够快速转身，摆动尾巴，捡起地上的方块并向目标投掷1~3格，&6它可以投掷硬度高达4的方块。该方块造成的伤害是10乘以此的方块的硬度&f，他不在乎目标有多远，只关心它能否看到它的目标。它会在攻击时每10秒尝试执行一次此技能。"
+				""
+				"&d食人魔可以向目标投掷感染生物和进化生物，使它们缓慢下落，持续10秒。攻击时每2秒尝试施展一次此技能"
+			]
+			id: "09B7D8C566F189EC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1000445452832F18"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "264F339AD9C59364"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38A66644E50B0AA5"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "09A095E05E7C8B8E"
+					table_id: 6942210942894182802L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:ogre"
+				id: "0925B1C157D02008"
+				type: "kill"
+				value: 10L
+			}]
+			x: 4.5d
+			y: 17.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/sieger.png width:150 height:140 align:center}"
+				"灾厄重建者成长成最大形态时产生"
+				"能力："
+				"当强袭魔的生命值达到最大生命值的1/4它的尾巴会脱落，并且无法再使用远程攻击，一旦恢复到最大生命值它的尾巴会再次长出来"
+				"当强袭魔死亡后地面上会留有残骸，反之如果没有接近地面则不会留下残骸"
+				"&b掉落物：&f"
+				"变异纤维"
+				"变异的心脏"
+				"盔甲碎片"
+				"脊椎碎片"
+				"肿瘤"
+				"大脑"
+			]
+			id: "730BD7EF72987DED"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E6242FFD8077B44"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27CE8145E5268994"
+					table_id: 5593524800650432849L
+					type: "random"
+				}
+				{
+					id: "60A9871A8E4974F0"
+					item: "mryh:ultimate_permession"
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:sieger"
+				id: "749107208CFF5CF2"
+				type: "kill"
+				value: 5L
+			}]
+			x: -3.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/gazenbreacher.png width:150 height:120 align:center}"
+				"灾厄重建者成长至最大形态时产生"
+				"&d能力：&f"
+				"凝袭魔在陆地上很慢，但在水中速度很快。"
+				""
+				"凝袭魔可以用声呐脉冲探测比它高或低的敌对生物。"
+				""
+				"如果凝袭魔受到足够的伤害，它将和孢围灾厄一样失去远程攻击器官，舌头；具体参考Licker。在它达到最大生命值时，它的舌头同样会重新长出来，当舌头的射弹射中敌人时会施加负面效果并造成伤害。"
+				""
+				"凝袭魔可以指挥感染小队，并从雏形心智获取战斗发生地点的坐标，并前往目标找寻破坏信号的原因，此时聊天栏会出现“我来了”的话语并可以在目标地点留下菌囊，具体可看警戒之眼。"
+				"&b掉落物：&f"
+				"变异纤维"
+				"变异的心脏"
+				"盔甲碎片"
+				"脊椎碎片"
+				"肿瘤"
+				"大脑"
+			]
+			id: "6987435B1E044182"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "443BB0F957CCF315"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05B527E2D8730E38"
+					table_id: 5593524800650432849L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:gazenbreacher"
+				id: "3E01A2AE9CEFFD8F"
+				type: "kill"
+				value: 5L
+			}]
+			x: -1.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/hindenburg.png width:150 height:120 align:center}"
+				"击中菌械空堡嘴巴将造成两倍伤害。"
+				"击中菌械空堡底部将造成 1.5 倍伤害，并引发小型爆炸"
+				"&d能力：&f"
+				"菌械空堡发现目标后会会漂浮在目标上方并从&6大炮向目标发射小簇爆炸肿瘤&f，爆炸肿瘤爆炸后会留下带有&c凋零、菌丝感染、虚弱、中毒、失明、腐蚀效果的药水云&f。"
+				""
+				"每隔2分钟菌械空堡会投下一颗巨大的肿瘤核弹，肿瘤核弹爆炸后会造成大量伤害并摧毁周围的方块，适应体投放的肿瘤核弹还会引燃周围的方块。"
+				""
+				"&b掉落物：&f"
+				"变异纤维"
+				"变异的心脏"
+				"盔甲碎片"
+				"脊椎碎片"
+				"肿瘤"
+				"大脑"
+			]
+			id: "14270F306E6B2B71"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "52AF7833E06407F4"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01FD6CB144EB40F4"
+					table_id: 5593524800650432849L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:hindenburg"
+				id: "31E1C1256410C689"
+				type: "kill"
+				value: 5L
+			}]
+			x: 0.5d
+			y: 19.0d
+		}
+		{
+			dependencies: ["03A1ADC1125DAF87"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob4/howitzer.png width:150 height:140 align:center}"
+				"灾厄重建者成长至最大形态时产生"
+				"&d能力：&f"
+				"菌械重炮可以从顶部的大嘴投射带有触须的肿瘤，并造成伤害，且投掷的肿瘤有四种类型："
+				""
+				"一种是可以在地面留下大面积弹坑的肿瘤；"
+				""
+				"一种是可以在弹坑留下胆汁的肿瘤；"
+				""
+				"一种是可以在弹坑留下感染进化体的肿瘤；"
+				""
+				"一种是可以在弹坑留下火焰的肿瘤。"
+				""
+				"菌械重炮发现距离自己较近的敌人时会跃起向前踩踏，踩踏时会有特别音效，且如果碰到悬空的方块悬空方块会直接落下。"
+				""
+				"菌械重炮拥有弱点部位，当弱点部位受到一定量的伤害时会掉下一个菌械重炮肢体，该实体拥有125点生命值但不具备攻击能力。"
+				""
+				"&a菌械重炮暂无适应性态&f"
+			]
+			id: "174F9409D29B6E56"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "37E00915AE23410C"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5BD7162656DFF206"
+					table_id: 5593524800650432849L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "spore:howitzer"
+				id: "192FC7FD0EF0638A"
+				type: "kill"
+				value: 5L
+			}]
+			x: 2.5d
+			y: 19.0d
+		}
+	]
+	title: "&c失落维度悬赏"
+}

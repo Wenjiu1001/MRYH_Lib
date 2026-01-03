@@ -1,0 +1,908 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "405D7A23CFC68B7B"
+	group: "17E387F90B228EC1"
+	id: "405D7A23CFC68B7B"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			dependencies: ["65E6800D8AA4BF3B"]
+			icon: "apocalypsenow:bricktoys"
+			id: "497E280352ADCE39"
+			size: 1.5d
+			subtitle: "&f你好我是杂物商饺子，我这里出售一些&a小玩意&f。"
+			tasks: [{
+				id: "4D15729E7DD55D0A"
+				type: "checkmark"
+			}]
+			title: "&b杂物商"
+			x: 2.7d
+			y: -3.3000000000000003d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:gunpowder"
+			id: "6B3B5B97A46364E5"
+			rewards: [{
+				count: 64
+				id: "4D1B8A06A8298C77"
+				item: "minecraft:gunpowder"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "22449D94EC98C93B"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "1组火药"
+			x: 7.0d
+			y: -1.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:bone"
+			id: "4D2BAE8EF9E635DF"
+			rewards: [{
+				count: 64
+				id: "3BDBE96D9C850D0B"
+				item: "minecraft:bone"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "5DD65FC753BE8033"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "1组骨头"
+			x: 8.100000000000001d
+			y: -4.3d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:andesite"
+			id: "50E03F199437E097"
+			rewards: [{
+				count: 64
+				id: "2619192A1385DE34"
+				item: "minecraft:andesite"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "2F4F3E9BE681AA16"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "1组安山岩"
+			x: 8.100000000000001d
+			y: -3.3d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:kelp"
+			id: "3DCF50F3B3884E48"
+			rewards: [{
+				count: 128
+				id: "0C3B74B920A59180"
+				item: "minecraft:kelp"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "214E3792351A0384"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "1组海带"
+			x: 7.0d
+			y: -4.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			description: ["十点经验值换一个附魔瓶"]
+			id: "7F1E1336DB76F033"
+			rewards: [{
+				id: "1060C1FAF3D9DA1A"
+				item: "minecraft:experience_bottle"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "提交经验等级可以忽视"
+			tasks: [{
+				id: "1DD0DDA19CE50D0E"
+				points: true
+				type: "xp"
+				value: 10L
+			}]
+			title: "经验点数10"
+			x: 8.100000000000001d
+			y: -2.3d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "mpworld:diamond"
+				}
+			}
+			id: "56A586BAAD5E1A63"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B6EFF73BE641578"
+				table_id: 4327625748582789488L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "7464607275CDA261"
+				item: {
+					Count: 1
+					id: "endrem:magical_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "魔力之眼兑换矿物"
+			x: 1.1d
+			y: -1.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "mryh:medium_permession"
+			id: "6AFEC2EFEA9B16EC"
+			rewards: [{
+				id: "15C88122B58D9BD0"
+				item: "mryh:medium_permession"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "6063D8B296DD5286"
+					item: {
+						Count: 1
+						id: "endrem:magical_eye"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive20"
+					criterion: ""
+					disable_toast: true
+					id: "025E836AB9B999B7"
+					type: "advancement"
+				}
+			]
+			title: "魔力之眼兑换中级许可"
+			x: 2.2d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: ["497E280352ADCE39"]
+			icon: "mryh:high_permession"
+			id: "7A27591AA2AF07C6"
+			rewards: [{
+				id: "35F43DF267A8649A"
+				item: "mryh:high_permession"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "0C87EB97F14A98BC"
+					item: {
+						Count: 1
+						id: "endrem:magical_eye"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive60"
+					criterion: ""
+					disable_toast: true
+					id: "6AE8188CA1328123"
+					type: "advancement"
+				}
+			]
+			title: "魔力之眼兑换高级许可"
+			x: 3.3d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: ["497E280352ADCE39"]
+			icon: "mryh:ultimate_permession"
+			id: "45ACA604D0972C82"
+			rewards: [{
+				id: "6E911BC1FB1BCA29"
+				item: "mryh:ultimate_permession"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "1A03F911756AFBF7"
+					item: {
+						Count: 1
+						id: "endrem:magical_eye"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive80"
+					criterion: ""
+					disable_toast: true
+					id: "5558DC3CBDDC291D"
+					type: "advancement"
+				}
+			]
+			title: "魔力之眼兑换究极许可"
+			x: 4.4d
+			y: -1.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			disable_toast: true
+			icon: "minecraft:blaze_rod"
+			id: "21BB6BDA9038CD63"
+			rewards: [{
+				id: "0D37CAF7A641E098"
+				item: "minecraft:blaze_rod"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 12L
+					id: "18A3544A4497051C"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive30"
+					criterion: ""
+					disable_toast: true
+					id: "2AFCE70F26D0889A"
+					type: "advancement"
+				}
+			]
+			title: "烈焰棒购买"
+			x: 6.0d
+			y: -3.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			disable_toast: true
+			icon: "minecraft:blaze_rod"
+			id: "16E4AB669D104A49"
+			rewards: [{
+				count: 50
+				id: "545D83ACE25A52A1"
+				item: "minecraft:blaze_rod"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 600L
+					id: "08CEAC5DBBCAD0FF"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive30"
+					criterion: ""
+					disable_toast: true
+					id: "65D0788BC175873A"
+					type: "advancement"
+				}
+			]
+			title: "烈焰棒购买"
+			x: 6.0d
+			y: -2.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:netherite_scrap"
+			id: "393930C91AA3BA71"
+			rewards: [{
+				count: 10
+				id: "059DDD66E5960F43"
+				item: "minecraft:netherite_scrap"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 100L
+					id: "539DC1900780EC75"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive80"
+					criterion: ""
+					disable_toast: true
+					id: "56E75F15C82AA4DC"
+					type: "advancement"
+				}
+			]
+			title: "一座山的下界合金"
+			x: 7.0d
+			y: -2.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:netherite_scrap"
+			id: "36D567C273F09F12"
+			rewards: [{
+				id: "61F2AB16AA79768C"
+				item: "minecraft:netherite_scrap"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 10L
+					id: "1D22C8010BE3C736"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive80"
+					criterion: ""
+					disable_toast: true
+					id: "20334CCA116EA58D"
+					type: "advancement"
+				}
+			]
+			title: "1个下界合金碎片"
+			x: 7.0d
+			y: -3.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			id: "7CF5C694023D3EAF"
+			rewards: [{
+				count: 32
+				id: "363732C051E0C2BF"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					id: "0F1D981CB602237B"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive90"
+					criterion: ""
+					disable_toast: true
+					id: "21DF420112D17626"
+					type: "advancement"
+				}
+			]
+			title: "下界之星换钱"
+			x: 6.0d
+			y: -1.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:nether_star"
+			id: "60567A43A3C3021B"
+			rewards: [{
+				id: "212F11A216EE4CEE"
+				item: "minecraft:nether_star"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "3E7CA4DE53321E22"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive100"
+					criterion: ""
+					disable_toast: true
+					id: "7BA8E67D5EF151CD"
+					type: "advancement"
+				}
+			]
+			title: "1个下界之星"
+			x: 6.0d
+			y: -4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+			]
+			disable_toast: true
+			icon: "zombie_extreme:batteries"
+			id: "581194A0D06DAA59"
+			rewards: [{
+				count: 3
+				id: "63A86077D627727C"
+				item: "zombie_extreme:batteries"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "74558D550A1F599B"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&a电池购买"
+			x: -0.5d
+			y: -4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+			]
+			disable_toast: true
+			icon: "zombie_extreme:energy_battery"
+			id: "51D40BF9A929C411"
+			rewards: [{
+				id: "644CBC111368E454"
+				item: "zombie_extreme:energy_battery"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "775A8CAD505B9114"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a能量电池购买"
+			x: -1.5d
+			y: -4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+			]
+			disable_toast: true
+			icon: "zombie_extreme:uranium_rod"
+			id: "25D1C4EDBC3BF4F2"
+			rewards: [{
+				id: "1C0910FEE97F5168"
+				item: "zombie_extreme:uranium_rod"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "38C45B7E462476FE"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a铀棒购买"
+			x: -2.5d
+			y: -4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+			]
+			disable_toast: true
+			icon: "zombie_extreme:circuit_diagram"
+			id: "2547F1A951B27A37"
+			rewards: [{
+				id: "67B6632B0BC4D980"
+				item: "zombie_extreme:circuit_diagram"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "5D3651D8E223684D"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a电路图购买"
+			x: -2.4999999999999996d
+			y: -3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+			]
+			disable_toast: true
+			icon: "apocalypsenow:aabattery"
+			id: "18533D3D4193F4F2"
+			rewards: [{
+				count: 3
+				id: "23B0D9432FC37B3B"
+				item: "apocalypsenow:aabattery"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "26B34FB464055C1B"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&aAA电池购买"
+			x: -1.4999999999999996d
+			y: -3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+			]
+			disable_toast: true
+			icon: "zombie_extreme:saw_blade"
+			id: "00D917C73191F16E"
+			rewards: [{
+				count: 3
+				id: "57B721CF744E2BDA"
+				item: "zombie_extreme:saw_blade"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5401FB5474BA0BFE"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&a锯片购买"
+			x: -0.49999999999999956d
+			y: -3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+				"40363C55F1856093"
+			]
+			disable_toast: true
+			icon: "zombie_extreme:fulguria_fuel_rod"
+			id: "224A3D40B0165E91"
+			rewards: [{
+				count: 2
+				id: "114D94071B1DBA5B"
+				item: "zombie_extreme:fulguria_fuel_rod"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "78D4651948F15A6D"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&a富勒燃料棒购买"
+			x: -0.5d
+			y: -1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+				"40363C55F1856093"
+			]
+			disable_toast: true
+			icon: "zombiekit:energy_rod"
+			id: "7C3D0A486FE0F366"
+			rewards: [{
+				count: 2
+				id: "189A4C7FA3351BC6"
+				item: "zombiekit:energy_rod"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "6559EC1F946F9225"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&a燃料棒购买"
+			x: -1.5d
+			y: -1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+				"40363C55F1856093"
+			]
+			disable_toast: true
+			icon: "scalinghealth:heart_crystal"
+			id: "48FC5639950AC57C"
+			rewards: [{
+				count: 2
+				id: "5C23A324FE0A5FB6"
+				item: "scalinghealth:heart_crystal"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 24L
+				id: "7936967639AE5EA9"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&a心晶购买"
+			x: -2.5d
+			y: -1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+				"40363C55F1856093"
+			]
+			disable_toast: true
+			icon: "scalinghealth:power_crystal"
+			id: "75FDED2464714E05"
+			rewards: [{
+				count: 2
+				id: "5A91C2A0B2DF8F49"
+				item: "scalinghealth:power_crystal"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 48L
+				id: "6FD645E42F80A8F2"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&a力晶购买"
+			x: -2.4999999999999996d
+			y: -2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+				"40363C55F1856093"
+			]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "refinedstorage:64k_storage_disk"
+				tag: {
+					Id: [I;
+						1180840091
+						352470120
+						-1752463933
+						1008087448
+					]
+				}
+			}
+			id: "54E73B7C8DBB0EE2"
+			rewards: [{
+				id: "6978CF2E9F760960"
+				item: {
+					Count: 1
+					id: "refinedstorage:64k_storage_disk"
+					tag: {
+						Id: [I;
+							-1198572403
+							1872642928
+							-2115203871
+							718951422
+						]
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "6B2F443D167DA859"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "&a64K存盘购买"
+			x: -1.4999999999999996d
+			y: -2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"497E280352ADCE39"
+				"2B02105EF7863886"
+				"0065DF81D5F82D8C"
+				"40363C55F1856093"
+			]
+			disable_toast: true
+			icon: "zombiekit:blueprint_of_drone"
+			id: "741F644082C95B10"
+			rewards: [{
+				id: "0A74342501724C61"
+				item: "zombiekit:blueprint_of_drone"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "192D2973BB830567"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&a无人机蓝图购买"
+			x: -0.49999999999999956d
+			y: -2.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:scute"
+			id: "0269F0659C67CF60"
+			rewards: [{
+				count: 5
+				id: "41705DA3FFB7C6B7"
+				item: "minecraft:scute"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "273F6F13DAD28676"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "一些鳞甲"
+			x: 8.1d
+			y: -1.3d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:blaze_spawn_egg"
+			id: "145F77ED1D994EBE"
+			rewards: [{
+				count: 2
+				id: "4DB136116BB36556"
+				item: "minecraft:blaze_spawn_egg"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 32L
+					id: "248A9FD16363A0A8"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+				{
+					advancement: "minecraft:survive/survive30"
+					criterion: ""
+					id: "71BB1123BDBD4ADD"
+					type: "advancement"
+				}
+			]
+			title: "烈焰人刷怪蛋"
+			x: 8.1d
+			y: -5.4d
+		}
+		{
+			can_repeat: true
+			dependencies: ["497E280352ADCE39"]
+			icon: "minecraft:chorus_fruit"
+			id: "541EA61286C83E05"
+			rewards: [{
+				count: 5
+				id: "7E5C5D4256932FFA"
+				item: "minecraft:chorus_fruit"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "3BE7611E89CFFD57"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "一些紫颂果"
+			x: 9.3d
+			y: -3.3d
+		}
+	]
+	title: "杂物商"
+}

@@ -1,0 +1,7 @@
+{
+  "config.entity_texture_features.property_explanation.nbt_vehicle": "NBT载具\n选择生物骑乘的实体是否必须具有匹配的NBT数据值。\n与NBT属性完全相同，但适用于被骑乘的实体，如果不存在则为false。\n§anbtVehicle.<n>.<nbtPath>=<exists:|raw:|print_raw:|print:|range:|regex:|iregex:|pattern:|ipattern:|string_list>",
+  "config.entity_texture_features.property_explanation.block_above": "上方方块\n根据实体上方的第一个非空气方块变化，无论距离多远。\n例如：blockAbove.1=oak_leaves\n§ablockAbove.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_above_solid": "上方固体方块\n根据实体上方的第一个固体非空气方块变化，无论距离多远，只有在找到第一个固体方块时才会触发。\n例如：blockAboveSolid.1=stone\n§ablockAboveSolid.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_below": "下方方块\n根据实体下方的第一个非空气方块变化，无论距离多远。\n例如：blockBelow.1=oak_leaves\n§ablockBelow.<n>=<list>",
+  "config.entity_texture_features.property_explanation.block_below_solid": "下方固体方块\n根据实体下方的第一个固体非空气方块变化，无论距离多远，只有在找到第一个固体方块时才会触发。\n例如：blockBelowSolid.1=oak_leaves\n§ablockBelowSolid.<n>=<list>"
+}

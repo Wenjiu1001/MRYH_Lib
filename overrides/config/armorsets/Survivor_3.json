@@ -1,0 +1,79 @@
+{
+  "armorSetName": "Survivor_3",
+  "performanceMode": true,
+  "head": {
+    "itemKey": "apocalypsenow:un_armor_helmet",
+    "mixAndMatch": [
+      "apocalypsenow:construction_helmet",
+      "apocalypsenow:swatriotcontrol_helmet",
+      "apocalypsenow:military_riot_armor_helmet",
+      "apocalypsenow:hazmat_suit_helmet",
+      "apocalypsenow:military_urban_helmet",
+      "apocalypsenow:advanced_hazmat_suit_helmet"
+    ]
+  },
+  "chest": {
+    "itemKey": "apocalypsenow:un_armor_chestplate",
+    "mixAndMatch": [
+      "apocalypsenow:construction_chestplate",
+      "apocalypsenow:swatriotcontrol_chestplate",
+      "apocalypsenow:military_riot_armor_chestplate",
+      "apocalypsenow:hazmat_suit_chestplate",
+      "apocalypsenow:military_urban_chestplate",
+      "apocalypsenow:advanced_hazmat_suit_chestplate"
+    ]
+  },
+  "legs": {
+    "itemKey": "apocalypsenow:un_armor_leggings",
+    "mixAndMatch": [
+      "apocalypsenow:construction_leggings",
+      "apocalypsenow:swatriotcontrol_leggings",
+      "apocalypsenow:military_riot_armor_leggings",
+      "apocalypsenow:hazmat_suit_leggings",
+      "apocalypsenow:military_urban_leggings",
+      "apocalypsenow:advanced_hazmat_suit_leggings"
+    ]
+  },
+  "boots": {
+    "itemKey": "apocalypsenow:un_armor_boots",
+    "mixAndMatch": [
+      "apocalypsenow:construction_boots",
+      "apocalypsenow:swatriotcontrol_boots",
+      "apocalypsenow:military_riot_armor_boots",
+      "apocalypsenow:hazmat_suit_boots",
+      "apocalypsenow:military_urban_boots",
+      "apocalypsenow:advanced_hazmat_suit_boots"
+    ]
+  },
+  "partialBonusRequiredAmount": 2,
+  "partialSetBonuses": [
+    {
+      "type": "attribute",
+      "name": "minecraft:generic.attack_damage",
+      "value": 2.0,
+      "modifierUUID": "5de6c218-fa28-4fd3-84af-11dd5ab14f6b",
+      "description": "tooltips.mryh.armor.Survivor_3.1",
+      "attributeOperation": 0,
+      "interactionType": "self",
+      "hideBonusDescription": false,
+      "onlyImmuneToNewEffects": false
+    }
+  ],
+  "fullSetBonuses": [
+    {
+      "type": "attribute",
+      "name": "minecraft:generic.attack_damage",
+      "value": 2.0,
+      "modifierUUID": "60cff411-02ec-41cf-a47a-773c2d5001f0",
+      "description": "tooltips.mryh.armor.Survivor_3.1",
+      "attributeOperation": 0,
+      "interactionType": "self",
+      "hideBonusDescription": false,
+      "onlyImmuneToNewEffects": false
+    }
+  ],
+  "hideGeneratedTooltip": false,
+  "customTooltips": [
+      "tooltips.mryh.armor.Survivor"
+  ]
+}

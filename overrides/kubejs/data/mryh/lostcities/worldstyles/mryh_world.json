@@ -1,0 +1,79 @@
+{
+  "outsidestyle": "outside",
+  "settings": {
+    "railwayavoidance": "ignore"
+  },
+  "multisettings": {
+    "areasize": 15,
+    "minimum": 1,
+    "maximum": 5,
+    "correctstylefactor": 0.8,
+    "attempts": 200
+  },
+  "scattered": {
+    "areasize": 15,
+    "chance": 0.8,
+    "weightnone": 20,
+    "list": [
+      {
+        "name": "mryh:mryh_building_oilrig_water",
+        "weight": 10,
+        "maxheightdiff": 100,
+        "biomes": {
+          "if_any": [
+            "#minecraft:is_deep_ocean"
+          ]
+        }
+      }
+    ]
+  },
+  "citybiomemultipliers": [
+{
+      "multiplier": 1,
+      "biomes": {
+        "if_any": [
+          "#minecraft:is_overworld"
+        ]
+      }
+    }
+  ],
+  "citystyles": [
+    {
+      "factor": 0.5,
+      "citystyle": "mryh:mryh_all_style"
+    },
+    {
+      "factor": 9.0,
+      "biomes": {
+        "if_any": [
+          "biomesoplenty:wasteland",
+          "biomesoplenty:wasteland_steppe",
+          "biomesoplenty:dryland"
+        ]
+      },
+      "citystyle": "mryh:mryh_fallout_style"
+    }
+  ],
+  "parts": {
+    "highways": {
+      "bridge": [
+        "mryh:mryh_base_highway_bridge"
+      ],
+      "bridge_bi": [
+        "mryh:mryh_base_highway_bridge_bi"
+      ],
+      "tunnel": [
+        "mryh:mryh_base_highway_tunnel"
+      ],
+      "tunnel_bi": [
+        "mryh:mryh_base_highway_tunnel_bi"
+      ],
+      "open": [
+        "mryh:mryh_base_highway_open"
+      ],
+      "open_bi": [
+        "mryh:mryh_base_highway_open_bi"
+      ]
+    }
+  }
+}

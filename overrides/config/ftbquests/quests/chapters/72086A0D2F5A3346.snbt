@@ -1,0 +1,880 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "72086A0D2F5A3346"
+	group: "4552EDCCDCC8F458"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_visible: true
+	icon: {
+		Count: 1
+		id: "touhou_little_maid:maid_beacon"
+		tag: {
+			StorageData: { }
+		}
+	}
+	id: "72086A0D2F5A3346"
+	images: [
+		{
+			height: 10.0d
+			image: "touhou_little_maid:item/shrine"
+			rotation: 0.0d
+			width: 10.0d
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			height: 30.0d
+			image: "touhou_little_maid:textures/gui/altar_icon.png"
+			rotation: 0.0d
+			width: 30.0d
+			x: 1.0d
+			y: 1.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			id: "3FA968BCB472B9EC"
+			rewards: [{
+				id: "59E1045446E25717"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "touhou_little_maid:memorizable_gensokyo"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			shape: "gear"
+			subtitle: "&c相关的教学都在书里面，记得好好看书"
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "5B42208D8A982623"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&b不要丢三落四啦"
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "touhou_little_maid:power_point"
+			id: "592AE5C1049D83D5"
+			rewards: [{
+				auto: "no_toast"
+				id: "3F6F9B04BC9D2350"
+				item: "touhou_little_maid:power_point"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "2FD04675B1B6FE61"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&a\"P\"y交易"
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			id: "355C61B1C9D18485"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F8AB0B02E50E3A7"
+				table_id: 4327625748582789488L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7D4478D3377430D1"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:hakurei_gohei"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "0F6D30157624ED5C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CF8BAD0F6EE1BF4"
+				table_id: 4327625748582789488L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "22EDC7F349402078"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:sanae_gohei"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["71A129E23540D0F4"]
+			description: ["&l&cMy master"]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "touhou_little_maid:entity_placeholder"
+				tag: {
+					RecipeId: "touhou_little_maid:altar/spawn_box"
+				}
+			}
+			id: "2055F20402DCB43B"
+			rewards: [
+				{
+					id: "3DBD00DDD44EF56F"
+					item: "touhou_little_maid:smart_slab_init"
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "5E62AA00B1BB84F0"
+					item: "minecraft:enchanted_golden_apple"
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "heart"
+			subtitle: "&c为什么&k女仆不能贴贴呢?"
+			tasks: [
+				{
+					id: "2FB982BF2D89B832"
+					item: "mryh:high_permession"
+					type: "item"
+				}
+				{
+					id: "0AD74C80A465480D"
+					item: "minecraft:cake"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "4C6031A30D56C2B1"
+					item: "apocalypsenow:highvaluemoneyblock"
+					type: "item"
+				}
+			]
+			title: "&a保护好&k女仆"
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			id: "06C005821418C99F"
+			rewards: [{
+				id: "1448F95DFEF1AC68"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "63B3A323CEA33180"
+				item: "touhou_little_maid:maid_backpack_small"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			id: "49379BAFDD574D47"
+			rewards: [{
+				id: "04C9717921E04C68"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6ECAC1380D709AE6"
+				item: "touhou_little_maid:maid_backpack_middle"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			id: "0F348D0D5798A5A3"
+			rewards: [{
+				id: "4133350DEF92D866"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "52CF14E970812A43"
+				item: "touhou_little_maid:maid_backpack_big"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			id: "0ADA9F6AF13B149E"
+			rewards: [{
+				id: "790F27FFA4C9FD9D"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "634F14D7DBC30821"
+				item: "touhou_little_maid:crafting_table_backpack"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			id: "5BC807E18F6F6970"
+			rewards: [{
+				id: "22528C7F57F46E67"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "72E6AC8EE83B867B"
+				item: "touhou_little_maid:ender_chest_backpack"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			id: "334944F179FBD94E"
+			rewards: [{
+				id: "7A6AED7D5EE8F2A4"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7EC403DE3BC7D0A9"
+				item: "touhou_little_maid:furnace_backpack"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			id: "1DA44C1C9E7660CA"
+			rewards: [{
+				id: "0000B1DD8A843F9B"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5524B2BEF3311DAA"
+				item: "touhou_little_maid:tank_backpack"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "09CD2AA19BF1C6FB"
+			rewards: [{
+				id: "5608B1E9BC14D4E7"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B79B504537381D9"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:fire_protect_bauble"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			id: "3649063833627BCF"
+			rewards: [{
+				id: "0FE85896EA24F20D"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4BD22F3F385BE5D1"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:projectile_protect_bauble"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			id: "491707D7CF1D1497"
+			rewards: [{
+				id: "49437CA351F69727"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "240ABFA0F780022F"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:ultramarine_orb_elixir"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.0d
+		}
+		{
+			id: "4A30D0097CB001D8"
+			rewards: [{
+				id: "38899AC7919011EE"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "75995D754AC56777"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:explosion_protect_bauble"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			id: "4AEDAF9676D85E20"
+			rewards: [{
+				id: "285ECE1373343103"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1CA40B961BDB7C18"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:fall_protect_bauble"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			id: "745244D2FC1CAF4E"
+			rewards: [{
+				id: "4A3BE275E289DC75"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6A18AB7BF6025301"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:drown_protect_bauble"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			id: "00C637D494133B22"
+			rewards: [{
+				id: "7953C91F2A9FDA99"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F25D8E0702368D4"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:nimble_fabric"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.0d
+		}
+		{
+			id: "548F05825F41B71C"
+			rewards: [{
+				id: "1085DA0AEF9C4943"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "72EB5CEC86E1F676"
+				item: "touhou_little_maid:item_magnet_bauble"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			id: "7164F9972EE2B898"
+			rewards: [{
+				id: "2427FCE179770D5E"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "503D365ABC6C71AF"
+				item: "touhou_little_maid:mute_bauble"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			id: "7618DDAAFEDB1F4C"
+			rewards: [{
+				id: "47242273982E996B"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3017C4116A2F6D3D"
+				item: "touhou_little_maid:wireless_io"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			id: "0789168F37AA6B62"
+			rewards: [{
+				id: "7A2C14AFBB87EF75"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4CAB52BBC8E64A12"
+				item: "touhou_little_maid:trumpet"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 10.0d
+		}
+		{
+			id: "5180378FC02E896B"
+			rewards: [{
+				id: "1CBF81FAEE61F727"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "69B6FD6B5A61D731"
+				item: "touhou_little_maid:servant_bell"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			id: "662CFA07B1BC166E"
+			rewards: [{
+				id: "156226E409124F97"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "49BF5A9445B2D871"
+				item: "touhou_little_maid:red_fox_scroll"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			id: "1F5CB0DB52F35614"
+			rewards: [{
+				id: "0A55389EB5EBE29C"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B120B514D837719"
+				item: "touhou_little_maid:white_fox_scroll"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			id: "3320410F74023CEF"
+			rewards: [{
+				id: "300CC08214BC403E"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4585CF6DE99AA7EC"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:camera"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			id: "68C2857A80D160D9"
+			rewards: [{
+				id: "2E5BC1D461D19832"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "41ECBD8B2756CDCF"
+				item: "touhou_little_maid:kappa_compass"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "44FFFF942EC12573"
+			rewards: [{
+				id: "45B5689A34E95C69"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3FFB94C1781FBF10"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:extinguisher"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			id: "67096BDAE6EE1542"
+			rewards: [{
+				id: "2439EDF990653C34"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "1B150145351ECCC2"
+				item: "touhou_little_maid:broom"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "touhou_little_maid:garage_kit"
+				tag: {
+					EntityInfo: {
+						MaidTaskDataMaps: { }
+						ModelId: "touhou_little_maid:hakurei_reimu_type_b"
+						id: "touhou_little_maid:maid"
+					}
+				}
+			}
+			id: "6853044DA4AA2BCD"
+			rewards: [{
+				command: "/effect give @p minecraft:luck 120 0"
+				elevate_perms: true
+				exclude_from_claim_all: true
+				icon: {
+					Count: 1
+					id: "touhou_little_maid:garage_kit"
+					tag: {
+						EntityInfo: {
+							MaidTaskDataMaps: { }
+							ModelId: "touhou_little_maid:hakurei_reimu_type_b"
+							id: "touhou_little_maid:maid"
+						}
+					}
+				}
+				id: "12605E7388F07851"
+				title: "灵梦的一撇"
+				type: "command"
+			}]
+			shape: "gear"
+			subtitle: "&b给灵梦捐钱，会有好运呦~"
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "7DB784E4818E4F86"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&c募捐处"
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			id: "45118D32676CAB44"
+			rewards: [{
+				id: "119B38AE9974D43D"
+				item: "minecraft:golden_apple"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "1AA49641C7190987"
+				item: "touhou_little_maid:cchess"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			id: "7F97867C3C667C20"
+			rewards: [{
+				id: "68103E266385450E"
+				item: "minecraft:golden_apple"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "702AE6E49AB8797F"
+				item: "touhou_little_maid:gomoku"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			id: "15F16CCE5A7655C1"
+			rewards: [{
+				id: "24661451331CCF1E"
+				item: "minecraft:golden_apple"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "20B4787DFFC169B0"
+				item: "touhou_little_maid:wchess"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			id: "72D6227BC5B340BE"
+			tasks: [{
+				id: "13F0882945F327FA"
+				item: {
+					Count: 1
+					id: "touhou_little_maid:chisel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			id: "462788AEE22A0457"
+			rewards: [{
+				id: "7B338875B66DEF52"
+				item: "minecraft:golden_apple"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "485473E000200AC4"
+				item: "touhou_little_maid:keyboard"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			id: "46D800E11B3AB042"
+			rewards: [{
+				id: "33A642514FAF4E58"
+				item: "minecraft:golden_apple"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "1013C2A77C44FF36"
+				item: "touhou_little_maid:bookshelf"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "23850A143A017733"
+			rewards: [{
+				id: "27BD7C79A7788F7A"
+				item: "minecraft:golden_apple"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "0181112B83CD562B"
+				item: "touhou_little_maid:computer"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 4.5d
+		}
+		{
+			id: "57133ECE8BB7E4A1"
+			rewards: [{
+				id: "226FEEDEC13E98F8"
+				item: "touhou_little_maid:substitute_jizo"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				consume_items: true
+				id: "0FA700020CD92262"
+				item: "minecraft:dragon_egg"
+				type: "item"
+			}]
+			title: "&c非常&b&k非常非常......&c 的交易"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"0F6D30157624ED5C"
+				"46D800E11B3AB042"
+				"0F348D0D5798A5A3"
+				"3320410F74023CEF"
+				"4AEDAF9676D85E20"
+				"1DA44C1C9E7660CA"
+				"06C005821418C99F"
+				"15F16CCE5A7655C1"
+				"49379BAFDD574D47"
+				"7164F9972EE2B898"
+				"491707D7CF1D1497"
+				"5180378FC02E896B"
+				"45118D32676CAB44"
+				"57133ECE8BB7E4A1"
+				"334944F179FBD94E"
+				"0789168F37AA6B62"
+				"548F05825F41B71C"
+				"4A30D0097CB001D8"
+				"745244D2FC1CAF4E"
+				"0ADA9F6AF13B149E"
+				"44FFFF942EC12573"
+				"3649063833627BCF"
+				"72D6227BC5B340BE"
+				"1F5CB0DB52F35614"
+				"23850A143A017733"
+				"00C637D494133B22"
+				"7618DDAAFEDB1F4C"
+				"09CD2AA19BF1C6FB"
+				"7F97867C3C667C20"
+				"68C2857A80D160D9"
+				"462788AEE22A0457"
+				"5BC807E18F6F6970"
+				"355C61B1C9D18485"
+				"662CFA07B1BC166E"
+				"67096BDAE6EE1542"
+			]
+			hide: true
+			hide_dependency_lines: true
+			id: "3C5C573202B01FAC"
+			rewards: [{
+				id: "64647BCAB49696B4"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AllTypeCreative: 1b
+					}
+				}
+				type: "item"
+			}]
+			shape: "heart"
+			subtitle: "&e&k在遥远的幻想乡，一直流传着一个故事……"
+			tasks: [{
+				consume_items: true
+				disable_toast: true
+				id: "7679FA4FB54777FD"
+				item: "touhou_little_maid:substitute_jizo"
+				type: "item"
+			}]
+			title: "&e离别之物"
+			x: 1.0d
+			y: 15.0d
+		}
+		{
+			description: ["&l&b获取女仆方式为 初级凭证仅限一个，中级凭证仅限一个，家园仅限一个。高级凭证之后将会在本页面解锁无限获取"]
+			id: "0BE1A93FD9E87C55"
+			rewards: [{
+				id: "79B2F54EF101C573"
+				item: "minecraft:cake"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "女仆的生成已经被&cban "
+			tasks: [{
+				id: "7ACC0F85DFEBE209"
+				title: "女仆获取"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 0.9d
+		}
+	]
+	title: "&e幻想乡来客（自动战斗女仆）"
+}

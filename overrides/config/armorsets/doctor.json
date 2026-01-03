@@ -1,0 +1,72 @@
+{
+    "armorSetName": "doctor",
+    "performanceMode": true,
+    "additionalSetPieces": [
+        {
+            "itemKey": "apocalypsenow:facemask"
+        }
+    ],
+    "chest": {
+        "itemKey": "apocalypsenow:nurse_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:nurse_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:nurse_boots",
+        "mixAndMatch": []
+    },
+    "mainHand": {
+        "itemKey": "apocalypsenow:scalpel",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 4,
+    "partialSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:haste",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.doctor.1",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:strength",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.doctor.2",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.doctor.3",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.attack_damage",
+            "value": 5,
+            "modifierUUID": "82c0e6f3-bd15-4072-9201-c7eb5d4ddbc8",
+            "description": "tooltips.mryh.armor.doctor.4",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.doctor"
+    ]
+}

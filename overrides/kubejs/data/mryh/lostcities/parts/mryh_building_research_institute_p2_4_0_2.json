@@ -1,0 +1,822 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:coal_ore"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "范",
+        "block": "create:fluid_tank[bottom\u003dtrue,shape\u003dwindow_nw,top\u003dfalse]",
+        "tag": {
+          "Window": "1b",
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "Size": 2,
+          "Luminosity": 0,
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "1b",
+            "Whistles": 0
+          },
+          "LastKnownPos": {
+            "X": 214,
+            "Y": -10,
+            "Z": -104
+          },
+          "x": 214,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -10,
+          "Height": 4,
+          "z": -104,
+          "id": "create:fluid_tank",
+          "TankContent": {
+            "Amount": 0,
+            "FluidName": "minecraft:empty"
+          }
+        }
+      },
+      {
+        "char": "担",
+        "block": "create:fluid_tank[bottom\u003dtrue,shape\u003dwindow_ne,top\u003dfalse]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 185,
+            "Y": 2,
+            "Z": -97
+          },
+          "Luminosity": 0,
+          "x": 185,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 2,
+          "z": -97,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 184,
+            "Y": 2,
+            "Z": -97
+          }
+        }
+      },
+      {
+        "char": "e",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "柔",
+        "block": "create:fluid_tank[bottom\u003dtrue,shape\u003dwindow_sw,top\u003dfalse]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 184,
+            "Y": 2,
+            "Z": -96
+          },
+          "Luminosity": 0,
+          "x": 184,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 2,
+          "z": -96,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 184,
+            "Y": 2,
+            "Z": -97
+          }
+        }
+      },
+      {
+        "char": "济",
+        "block": "create:fluid_tank[bottom\u003dtrue,shape\u003dwindow_se,top\u003dfalse]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 194,
+            "Y": -4,
+            "Z": -99
+          },
+          "Luminosity": 0,
+          "x": 194,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -4,
+          "z": -99,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 193,
+            "Y": -4,
+            "Z": -100
+          }
+        }
+      },
+      {
+        "char": "ё",
+        "block": "immersiveengineering:diesel_generator[facing\u003dnorth,mirrored\u003dfalse,multiblockslave\u003dtrue]",
+        "tag": {
+          "posInMB": {
+            "X": 1,
+            "Y": 2,
+            "Z": 1
+          },
+          "x": 217,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -8,
+          "z": -102,
+          "id": "immersiveengineering:diesel_generator_dummy"
+        }
+      },
+      {
+        "char": "掉",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "科",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "undead_revamp2:theheavy"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 153,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -10,
+          "z": -68,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "居",
+        "block": "doomsday_decoration:shelf_4[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 222,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 4,
+          "Items": [],
+          "z": -101,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "碍",
+        "block": "apocalypsenow:reinforced_door[facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "泉",
+        "block": "apocalypsenow:reinforced_door[facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "柳",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dwest,left\u003dfalse,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 222,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -10,
+          "Items": [],
+          "z": -99,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "勿",
+        "block": "refurbished_furniture:oak_desk[facing\u003dwest,left\u003dtrue,right\u003dtrue]"
+      },
+      {
+        "char": "俗",
+        "loot": "mryh:chest_loot_research_institute",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dwest,left\u003dtrue,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 222,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 2,
+          "Items": [],
+          "z": -96,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "云",
+        "block": "create:fluid_tank[bottom\u003dfalse,shape\u003dwindow_nw,top\u003dfalse]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "1b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 214,
+            "Y": -8,
+            "Z": -104
+          },
+          "Luminosity": 0,
+          "x": 214,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -8,
+          "z": -104,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 214,
+            "Y": -10,
+            "Z": -104
+          }
+        }
+      },
+      {
+        "char": "极",
+        "block": "create:fluid_tank[bottom\u003dfalse,shape\u003dwindow_ne,top\u003dfalse]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 215,
+            "Y": 4,
+            "Z": -104
+          },
+          "Luminosity": 0,
+          "x": 215,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 4,
+          "z": -104,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 214,
+            "Y": 2,
+            "Z": -104
+          }
+        }
+      },
+      {
+        "char": "负",
+        "block": "create:fluid_tank[bottom\u003dfalse,shape\u003dwindow_sw,top\u003dfalse]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 214,
+            "Y": 4,
+            "Z": -103
+          },
+          "Luminosity": 0,
+          "x": 214,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 4,
+          "z": -103,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 214,
+            "Y": 2,
+            "Z": -104
+          }
+        }
+      },
+      {
+        "char": "压",
+        "block": "create:fluid_tank[bottom\u003dfalse,shape\u003dwindow_se,top\u003dfalse]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 215,
+            "Y": 3,
+            "Z": -103
+          },
+          "Luminosity": 0,
+          "x": 215,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 3,
+          "z": -103,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 214,
+            "Y": 2,
+            "Z": -104
+          }
+        }
+      },
+      {
+        "char": "侧",
+        "block": "immersiveengineering:diesel_generator[facing\u003dnorth,mirrored\u003dfalse,multiblockslave\u003dfalse]",
+        "tag": {
+          "consumeTick": 0,
+          "tank0": {
+            "Amount": 0,
+            "FluidName": "minecraft:empty"
+          },
+          "x": 217,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "active": "0b",
+          "y": 3,
+          "z": -101,
+          "id": "immersiveengineering:diesel_generator_master",
+          "componentNBT": [
+            {
+              "rsEnablesMachine": "0b"
+            }
+          ]
+        }
+      },
+      {
+        "char": "钓",
+        "block": "apocalypsenow:reinforced_door[facing\u003deast,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "圾",
+        "block": "apocalypsenow:reinforced_door[facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "翔",
+        "block": "doomsday_decoration:folder_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "恢",
+        "block": "immersiveengineering:connector_hv[facing\u003ddown,waterlogged\u003dfalse]",
+        "tag": {
+          "toMachine": {
+            "energy": 0
+          },
+          "toNet": {
+            "energy": 0
+          },
+          "x": 218,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 4,
+          "z": -99,
+          "id": "immersiveengineering:hv_conn"
+        }
+      },
+      {
+        "char": "鬼",
+        "block": "create:fluid_tank[bottom\u003dfalse,shape\u003dwindow_nw,top\u003dtrue]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 184,
+            "Y": 5,
+            "Z": -97
+          },
+          "Luminosity": 0,
+          "x": 184,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 5,
+          "z": -97,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 184,
+            "Y": 2,
+            "Z": -97
+          }
+        }
+      },
+      {
+        "char": "察",
+        "block": "create:fluid_tank[bottom\u003dfalse,shape\u003dwindow_ne,top\u003dtrue]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 185,
+            "Y": -1,
+            "Z": -97
+          },
+          "Luminosity": 0,
+          "x": 185,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -1,
+          "z": -97,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 184,
+            "Y": -4,
+            "Z": -97
+          }
+        }
+      },
+      {
+        "char": "散",
+        "block": "create:fluid_tank[bottom\u003dfalse,shape\u003dwindow_sw,top\u003dtrue]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 219,
+            "Y": -7,
+            "Z": -95
+          },
+          "Luminosity": 0,
+          "x": 219,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -7,
+          "z": -95,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 219,
+            "Y": -10,
+            "Z": -96
+          }
+        }
+      },
+      {
+        "char": "卫",
+        "block": "create:fluid_tank[bottom\u003dfalse,shape\u003dwindow_se,top\u003dtrue]",
+        "tag": {
+          "Boiler": {
+            "ActiveHeat": 0,
+            "Engines": 0,
+            "PassiveHeat": "0b",
+            "Supply": "0.0f",
+            "Update": "0b",
+            "Whistles": 0
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "LastKnownPos": {
+            "X": 215,
+            "Y": -1,
+            "Z": -103
+          },
+          "Luminosity": 0,
+          "x": 215,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -1,
+          "z": -103,
+          "id": "create:fluid_tank",
+          "Controller": {
+            "X": 214,
+            "Y": -4,
+            "Z": -104
+          }
+        }
+      },
+      {
+        "char": "h",
+        "block": "minecraft:gray_concrete"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bbbbuubbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbuubbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "fffffbbbbbbbbbbb",
+      "aaaaafffbbbbbbbb",
+      "aaaaaf范担fffbbbbb",
+      "aaeaaf柔济ёёёffbbb",
+      "aaeaafa掉ёёё科affb",
+      "aaeeefa掉ёёёaaf居f",
+      "aaeaa碍a掉ёёёaafaa",
+      "aaeaa泉a掉ёёё掉af柳a",
+      "aafaafaaaaaaaf勿a",
+      "aaaaaffaaaaaaf俗a"
+    ],
+    [
+      "bbbububbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbubbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "eeeeebbbbbbbbbbb",
+      "aaaaaeeebbbbbbbb",
+      "aaaaae云极eeebbbbb",
+      "aaeaae负压ёёёeebbb",
+      "aaeaaeaaёёёaaeeb",
+      "aaeeeeaaё侧ёaaeae",
+      "aaeaa钓aaёёёaaeaa",
+      "aaeaa圾aaёёё掉aeaa",
+      "aaeaaeaaaaaaae翔a",
+      "aaaaaeeaaaaaae翔a"
+    ],
+    [
+      "bbbuuubbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbubbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "eeeeebbbbbbbbbbb",
+      "aaaaaeeebbbbbbbb",
+      "aaaaae云极eeebbbbb",
+      "aaeaae负压ёёёeebbb",
+      "aaeaaeaaaёaaaeeb",
+      "aaeeeeaaёёёaae居e",
+      "aaeaafaaaёaaaeaa",
+      "aaeaafaaaa恢掉aeaa",
+      "ffefaeaaaaaaaeaa",
+      "aaaafeeaaaaaaeaa"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbuubbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "eeeeebbbbbbbbbbb",
+      "aaaaaeeebbbbbbbb",
+      "aaaaae鬼察eeebbbbb",
+      "aaeaae散卫aaaeebbb",
+      "aaeaaeaaaaaaaeeb",
+      "aaeeeeaaaaaaaeae",
+      "aaeaaeaaaaaaaea科",
+      "aaeaaeaaaaa掉aeaa",
+      "eeeeaeaaaaa掉aeaa",
+      "aaaaeeeaaaa掉aeaa"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "hhhhhbbbbbbbbbbb",
+      "aaaaahhhbbbbbbbb",
+      "aaaaaeaahhhbbbbb",
+      "aaeaaeaaaaahhbbb",
+      "aaeaaeaaaaaaahhb",
+      "aaeeeeaaaaaaaeah",
+      "aaeaaeaaaaaaaeaa",
+      "aaeeeeaaaaaaaeaa",
+      "hhhheeaaaaaaaeaa",
+      "aaaahhhaaaaaaeaa"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "hhhhhbbbbbbbbbbb",
+      "eeeeehhhbbbbbbbb",
+      "eeeeeeeehhhbbbbb",
+      "eeeeeeeeeeehhbbb",
+      "eeeeeeeeeeeeehhb",
+      "eeeeeeeeeeeeeeeh",
+      "eeeeeeeeeeeeeeee",
+      "eeeeeeeeeeeeeeee",
+      "hhhheeeeeeeeeeee",
+      "ffffhhheeeeeeeee"
+    ]
+  ]
+}

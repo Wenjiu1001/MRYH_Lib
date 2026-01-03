@@ -1,0 +1,105 @@
+{
+  "outsidestyle": "outside",
+  "settings": {
+    "railwayavoidance": "ignore"
+  },
+  "multisettings": {
+    "areasize": 15,
+    "minimum": 0,
+    "maximum": 5,
+    "correctstylefactor": 0.5,
+    "attempts": 10
+  },
+  "scattered": {
+    "areasize": 15,
+    "chance": 0.1,
+    "weightnone": 30,
+    "list": [
+      {
+        "name": "mryh:mryh_building_oilrig_water",
+        "weight": 40,
+        "maxheightdiff": 100,
+        "biomes": {
+          "if_any": [
+            "#minecraft:is_deep_ocean"
+          ]
+        }
+      }
+    ]
+  },
+  "citybiomemultipliers": [
+    {
+      "multiplier": 1,
+      "biomes": {
+        "if_any": [
+          "#minecraft:is_overworld"
+        ]
+      }
+    }
+  ],
+  "citystyles": [
+    {
+      "factor": 1,
+      "citystyle": "citystyle_standard"
+    },
+    {
+      "factor": 99999.0,
+      "biomes": {
+        "if_any": [
+          "minecraft:forest",
+          "biomesoplenty:lavender_forest",
+          "biomesoplenty:coniferous_forest"
+        ]
+      },
+      "citystyle": "citystyle_villa"
+    },
+    {
+      "factor": 99999.0,
+      "biomes": {
+        "if_any": [
+          "minecraft:desert",
+          "biomesoplenty:shrubland",
+          "minecraft:meadow",
+          "biomesoplenty:cold_desert",
+          "biomesoplenty:moor",
+          "biomesoplenty:marsh",
+          "biomesoplenty:bog"
+        ]
+      },
+      "citystyle": "citystyle_town"
+    },
+    {
+      "factor": 99999.0,
+      "biomes": {
+        "if_any": [
+          "biomesoplenty:wasteland",
+          "biomesoplenty:wasteland_steppe",
+          "biomesoplenty:dryland"
+        ]
+      },
+      "citystyle": "citystyle_desert"
+    }
+  ],
+  "parts": {
+    "highways": {
+      "bridge": [
+        "mryh:mryh_base_highway_bridge"
+      ],
+      "bridge_bi": [
+        "mryh:mryh_base_highway_bridge_bi"
+      ],
+      "tunnel": [
+        "mryh:mryh_base_highway_tunnel"
+      ],
+      "tunnel_bi": [
+        "mryh:mryh_base_highway_tunnel_bi"
+      ],
+      "open": [
+        "mryh:mryh_base_highway_open"
+      ],
+      "open_bi": [
+        "mryh:mryh_base_highway_open_bi"
+      ]
+    }
+  }
+}

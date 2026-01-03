@@ -1,0 +1,305 @@
+[
+    {
+        "function": "hordes:multiple",
+        "value": [
+            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes10"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 10
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 0
+                        }
+                    }
+                ]
+            },
+            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes20"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 20
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 10
+                        }
+                    }
+                ]
+            },            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes30"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 30
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 20
+                        }
+                    }
+                ]
+            },            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes40"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 40
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 30
+                        }
+                    }
+                ]
+            },            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes50"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 50
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 40
+                        }
+                    }
+                ]
+            },            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes60"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 60
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 50
+                        }
+                    }
+                ]
+            },            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes70"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 70
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 60
+                        }
+                    }
+                ]
+            },            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes80"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 80
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 70
+                        }
+                    }
+                ]
+            },            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes90"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 90
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 80
+                        }
+                    }
+                ]
+            },            {
+                "function": "hordes:set_spawntable",
+                "value": [
+                    "hordes:hordes100"
+                ],
+                "conditions": [
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": "<=",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 100
+                        }
+                    },
+                    {
+                        "name": "hordes:comparison",
+                        "value": {
+                            "type": "double",
+                            "operation": ">",
+                            "value1": {
+                                "name": "hordes:day"
+                            },
+                            "value2": 90
+                        }
+                    }
+                ]
+            }
+        ],
+        "conditions": [
+            {
+                "name": "hordes:random",
+                "value": 0.3
+            }
+        ]
+    }
+]

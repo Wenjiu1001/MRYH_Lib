@@ -1,0 +1,515 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "h",
+        "block": "doomsday_decoration:cement"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:grass_block[snowy\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "樱",
+        "block": "doomsday_decoration:wastepaper_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "宾",
+        "block": "doomsday_decoration:wastepaper_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "宫",
+        "block": "saros_road_blocks_mod:street_light_pole[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "蓓",
+        "block": "doomsday_decoration:remains_333[facing\u003dsouth]"
+      },
+      {
+        "char": "繁",
+        "block": "doomsday_decoration:blood[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "廖",
+        "block": "doomsday_decoration:blood[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "庚",
+        "block": "doomsday_decoration:blood_4[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "恁",
+        "block": "doomsday_decoration:bottle[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "己",
+        "mob": "mryh:mob_school",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "zombie_extreme:runner"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 569,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -41,
+          "z": 218,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "ҭ",
+        "loot": "mryh:chest_loot_school",
+        "block": "refurbished_furniture:oak_crate[open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 565,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -29,
+          "Items": [],
+          "z": 225,
+          "id": "refurbished_furniture:crate"
+        }
+      },
+      {
+        "char": "彰",
+        "block": "doomsday_decoration:acrate_2[waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 461,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": 309,
+          "id": "doomsday_decoration:acrate"
+        }
+      },
+      {
+        "char": "叽",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:trashcan_2[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 478,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": 247,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "慕",
+        "block": "doomsday_decoration:blood[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "沦",
+        "block": "doomsday_decoration:blood_6[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "晒",
+        "block": "doomsday_decoration:anticollisionbucket_2[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "于",
+        "block": "zombie_extreme:sand_bag[facing\u003dnorth]"
+      },
+      {
+        "char": "嘟",
+        "block": "doomsday_decoration:cornerironmesh[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "荷",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:acrate_2[waterlogged\u003dfalse]",
+        "tag": {
+          "x": 476,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "Items": [],
+          "z": 251,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "懊",
+        "block": "doomsday_decoration:remains_66[facing\u003deast]"
+      },
+      {
+        "char": "筱",
+        "block": "doomsday_decoration:remains_222[facing\u003dsouth]"
+      },
+      {
+        "char": "妥",
+        "block": "doomsday_decoration:blood_5[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "白",
+        "block": "doomsday_decoration:ironnetting[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "匀",
+        "block": "doomsday_decoration:anticollisionbucket[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "鲫",
+        "block": "doomsday_decoration:spotlight[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "屏",
+        "block": "doomsday_decoration:blood_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "谤",
+        "block": "doomsday_decoration:remains_5[facing\u003dnorth]"
+      },
+      {
+        "char": "廷",
+        "block": "zombie_extreme:sand_bag[facing\u003dwest]"
+      },
+      {
+        "char": "赠",
+        "block": "zombie_extreme:sand_bag[facing\u003deast]"
+      },
+      {
+        "char": "笠",
+        "block": "doomsday_decoration:door_13[facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "蒙",
+        "block": "zombie_extreme:sand_bag[facing\u003dsouth]"
+      },
+      {
+        "char": "关",
+        "block": "doomsday_decoration:ironnetting[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "韦",
+        "block": "doomsday_decoration:cornerironmesh[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "卅",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:trashcan_3[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 482,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": 304,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "市",
+        "block": "doomsday_decoration:ironnetting[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "恃",
+        "loot": "mryh:chest_loot_public_deadbody",
+        "block": "doomsday_decoration:remains_1[facing\u003deast]",
+        "tag": {
+          "ForgeData": {},
+          "x": 547,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -44,
+          "Items": [],
+          "z": 290,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "晦",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:trashcan_3[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 467,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": 293,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "容",
+        "block": "doomsday_decoration:ironnetting[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "澡",
+        "block": "doomsday_decoration:trashbag_3[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "卸",
+        "block": "doomsday_decoration:wastepaper_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "盆",
+        "block": "doomsday_decoration:trashbag_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "鹤",
+        "block": "doomsday_decoration:wastepaper_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "债",
+        "block": "apocalypsenow:bear_trap"
+      },
+      {
+        "char": "搁",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:trashcan_3[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 489,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -54,
+          "Items": [],
+          "z": 295,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "蛎",
+        "block": "doomsday_decoration:door_13[facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "寰",
+        "block": "doomsday_decoration:floodlight[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "萎",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:trashcan_2[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 451,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": 332,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "彗",
+        "loot": "mryh:chest_loot_school",
+        "block": "doomsday_decoration:trashcan_4[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 526,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": 291,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "矣",
+        "block": "zombie_extreme:wire"
+      },
+      {
+        "char": "综",
+        "block": "saros_road_blocks_mod:street_light[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "囚",
+        "block": "zombiekit:barbed_wire[facing\u003dnorth,stage\u003d0]"
+      },
+      {
+        "char": "耸",
+        "block": "createaddition:barbed_wire[facing\u003dsouth,vertical\u003dfalse]"
+      },
+      {
+        "char": "膳",
+        "block": "createaddition:barbed_wire[facing\u003dnorth,vertical\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "kkdkkdkkdkkdhhhh",
+      "kkdkkdkkdkkdhhhh",
+      "kkdkkdkkdkkdhhhh",
+      "kkdkkdkkdkkdhhhh",
+      "kkdkkdkkdkkdhhhh",
+      "kdkkdkkkdkkdhhhh",
+      "kdkkdkkdkkkdhhhh",
+      "kdkkdkkdkkdchhhh",
+      "dkkkdkkdkkdchhhh",
+      "dkkdkkkdkkdchhhh",
+      "dkkdkkdkkkdchhhh",
+      "kkkdkkdkkdcchhhh",
+      "kkdkkkdkkdcchhhh",
+      "kkdkkdkkkdcchhhh",
+      "kdkkkdkkdbcchhhh",
+      "kdkkdkkkdbcchhhh"
+    ],
+    [
+      "aaaaaa樱aaa宾a宫aaa",
+      "aaaaaaaaaaaaa宾aa",
+      "aaaaaaaaaaa樱aaaa",
+      "aaaaa蓓aaa樱aa繁樱aa",
+      "aaaaa廖庚恁aa繁aaaaa",
+      "aaaaaa廖aaaa己ҭ彰叽a",
+      "aa慕a廖a沦aa晒于嘟于ҭ荷懊",
+      "aa筱aaa妥aa于荷a宫a白匀",
+      "己aa鲫屏a谤廷于赠ҭaaa笠a",
+      "蒙蒙关ҭ赠赠aҭ赠赠aaaa韦a",
+      "蒙卅ҭ彰ҭҭ市aaaaaaҭ蒙a",
+      "aaaaa赠ҭaaaaaa荷恃a",
+      "aaaaaaaaaaaa晦容澡卸",
+      "aaaaaaaaaaa于彰容aa",
+      "关关aaaaaaaҭ蒙廷宫aaa",
+      "ҭ廷荷ҭ蒙关关关关ҭ廷蒙盆aa鹤"
+    ],
+    [
+      "aaaaaaaaaaaa宫aaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaa屏债a债a",
+      "aaaaaaaaaaa嘟于荷荷a",
+      "aaaaaaaa屏搁荷a宫a白债",
+      "屏aaaaaaa于赠aaaa蛎a",
+      "蒙关关ҭ赠aaҭ赠aaaaa韦a",
+      "aaa寰廷ҭ市aaaaaaҭ萎a",
+      "aaaaa赠彰aaaaaa荷aa",
+      "aaaaaaaaaaaaa容aa",
+      "aaaaaaaaaaa于彰容aa",
+      "关关aaaaaaaa蒙a宫aaa",
+      "a彗市ҭ蒙关关关关ҭ廷晒aaaa"
+    ],
+    [
+      "aaaaaaaaaaaa宫aaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa屏屏a",
+      "aaaaaaaaaaa嘟荷荷匀a",
+      "aaaaaaaaaa荷a宫a白a",
+      "aaaaaaaa于于aaaa白a",
+      "关关关赠彰aa于aaaaaa韦a",
+      "aaaaa赠市aaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa容aa",
+      "aaaaaaaaaaa廷矣容aa",
+      "关关aaaaaaaa廷a宫aaa",
+      "aa市荷ҭ关关关关关蒙债aaaa"
+    ],
+    [
+      "aaaaaaaaaaaa综aaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaa嘟aaaa",
+      "aaaaaaaaaaaa综aaa",
+      "aaaaaaaa囚囚aaaaaa",
+      "关矣矣矣矣aa耸aaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaa矣矣aaa",
+      "耸耸aaaaaaaaaa综aaa",
+      "aaaaaaa膳膳膳矣aaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

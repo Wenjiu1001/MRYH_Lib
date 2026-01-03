@@ -1,0 +1,461 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:cherry_leaves[distance\u003d7,persistent\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:cherry_leaves[distance\u003d7,persistent\u003dtrue,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "g",
+        "block": "biomesoplenty:flesh"
+      },
+      {
+        "char": "精",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "zombie_extreme:boomer"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 244,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -21,
+          "z": -69,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "p",
+        "block": "minecraft:polished_deepslate"
+      },
+      {
+        "char": "室",
+        "block": "create:fluid_pipe[down\u003dtrue,east\u003dfalse,north\u003dfalse,south\u003dfalse,up\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "x": 150,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -54,
+          "z": -61,
+          "up": {},
+          "id": "create:fluid_pipe",
+          "down": {
+            "OpenEnd": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty",
+              "Location": {
+                "Face": "DOWN",
+                "Pos": {
+                  "X": 150,
+                  "Y": -54,
+                  "Z": -61
+                }
+              },
+              "Pulling": "0b"
+            }
+          }
+        }
+      },
+      {
+        "char": "马",
+        "block": "minecraft:deepslate_tiles"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:crimson_nylium"
+      },
+      {
+        "char": "扣",
+        "block": "doomsday_decoration:floodlight[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "诠",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dtrue,north\u003dfalse,south\u003dtrue,up\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "east": {},
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "south": {},
+          "x": 193,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -51,
+          "z": -65,
+          "id": "create:fluid_pipe"
+        }
+      },
+      {
+        "char": "式",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dtrue,north\u003dfalse,south\u003dfalse,up\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]",
+        "tag": {
+          "east": {
+            "OpenEnd": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty",
+              "Location": {
+                "Face": "EAST",
+                "Pos": {
+                  "X": 151,
+                  "Y": -56,
+                  "Z": -61
+                }
+              },
+              "Pulling": "0b"
+            }
+          },
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "west": {
+            "OpenEnd": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty",
+              "Location": {
+                "Face": "WEST",
+                "Pos": {
+                  "X": 151,
+                  "Y": -56,
+                  "Z": -61
+                }
+              },
+              "Pulling": "0b"
+            }
+          },
+          "x": 151,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -56,
+          "z": -61,
+          "id": "create:fluid_pipe"
+        }
+      },
+      {
+        "char": "供",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "south": {},
+          "north": {},
+          "x": 213,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -44,
+          "z": -62,
+          "id": "create:fluid_pipe"
+        }
+      },
+      {
+        "char": "历",
+        "block": "supplementaries:cog_block[power\u003d0]"
+      },
+      {
+        "char": "舌",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dfalse,up\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "north": {},
+          "west": {},
+          "x": 206,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "z": -57,
+          "id": "create:fluid_pipe"
+        }
+      },
+      {
+        "char": "克",
+        "block": "minecraft:crimson_roots"
+      },
+      {
+        "char": "橘",
+        "block": "minecraft:weeping_vines[age\u003d7]"
+      },
+      {
+        "char": "岭",
+        "block": "create:fluid_pipe[down\u003dtrue,east\u003dtrue,north\u003dfalse,south\u003dfalse,up\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "east": {},
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "x": 150,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -53,
+          "z": -61,
+          "id": "create:fluid_pipe",
+          "down": {}
+        }
+      },
+      {
+        "char": "唤",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dfalse,north\u003dfalse,south\u003dfalse,up\u003dtrue,waterlogged\u003dfalse,west\u003dtrue]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "west": {},
+          "x": 187,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -22,
+          "z": -101,
+          "up": {},
+          "id": "create:fluid_pipe"
+        }
+      },
+      {
+        "char": "谎",
+        "block": "minecraft:weeping_vines_plant"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:warped_nylium"
+      },
+      {
+        "char": "菌",
+        "block": "create:fluid_pipe[down\u003dtrue,east\u003dfalse,north\u003dfalse,south\u003dtrue,up\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "south": {},
+          "x": 189,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -47,
+          "z": -62,
+          "up": {},
+          "id": "create:fluid_pipe",
+          "down": {}
+        }
+      },
+      {
+        "char": "锣",
+        "block": "create:fluid_pipe[down\u003dfalse,east\u003dtrue,north\u003dtrue,south\u003dfalse,up\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]",
+        "tag": {
+          "east": {},
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "north": {},
+          "x": 189,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -47,
+          "z": -59,
+          "id": "create:fluid_pipe"
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bhnbbbbbbbbggggb",
+      "bhbbbbbbbbbbgg精p",
+      "bhbbbbbbbbbb室bb马",
+      "bhbbbbbbbbbbbbbp",
+      "bhbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbiiibbb",
+      "bbbbbbbbbiiiiiib",
+      "bbbbbbbbiiiiiib扣",
+      "bbbbbbbbbiiiibbb",
+      "bbbbbbbbbbbibbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "bhgbbbbbbbbggb诠式",
+      "bhnbbbbbbbbbbb供b",
+      "bhgbbbbbbbbb历式舌b",
+      "bhgbbbbbbbbbbbbb",
+      "bhnbbbbbbbbbbbbb",
+      "bnbbbbbbbbbbbbbb",
+      "bnbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbiiibbb",
+      "bbbbbbbbbiiiiibb",
+      "bbbbbbbbbiiibbbb",
+      "bbbbbbbbbiib克bbi",
+      "bbbbbbbbbbbbbbbi",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "bhgbbbbbbbbbbbbb",
+      "bhgbbbbbbbbbbbbb",
+      "bhgbbbbbbbbb室bbb",
+      "bhnbbbbbbbbbbbbb",
+      "bhgbbbbbbbbbbbbb",
+      "bhgbbbbbbbbbbbbb",
+      "bhgbbbbbbbbbbbbb",
+      "bbhbbbbbbbbbbbbb",
+      "bbhbbbbbbbiiibbb",
+      "bbnbbbbbbiiibbbb",
+      "bbbbbbbbbiibbbbb",
+      "bbbbbbbbbbbbbbbi",
+      "bbbbbbbbbbbbbbii",
+      "bbbbbbbbbbbbbbii",
+      "bbbbbbbbbbbbbbbi",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "bgbbbbbbbbbbbbbb",
+      "bhnbbbbbbbbbbbbb",
+      "bhgbbbbbbbbb室bbb",
+      "bhgbbbbbbbbbbbbb",
+      "bhgbbbbbbbbbbbbb",
+      "bhnbbbbbbbbbbbbb",
+      "bhnbbbbbbbbbbbbb",
+      "bbiibbbbbbbbbbbb",
+      "bbhibbbbbbiibbbb",
+      "bbhnbbbbbii橘bbbb",
+      "bbhbbbbbbib橘bbbb",
+      "bbbhbbbbbbbbbbbb",
+      "bbbhbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbii",
+      "bbbbbbbbbbbbbbii",
+      "bbbbbbbbbbbbbbii"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bgbbbbbbbbbbbbb马",
+      "bhbbbbbbbbbb岭唤bp",
+      "bhbbbbbbbbbbbbbp",
+      "bhbbbbbbbbbbbbbb",
+      "bhnbbbbbbbbbbbbb",
+      "bhnbbbbbbbbbbbbb",
+      "bbhnbbbbbbbbbbbb",
+      "bbhibbbbbbiibbbb",
+      "bbhibbbbbii谎bbbb",
+      "bbhibbbbbib谎bbbb",
+      "bbbhnbbbbbbbbbbb",
+      "bbbhnbbbbbbbbbbb",
+      "bbbbhbbbbbbbbbbb",
+      "bbbbhbbbbbbbbiib",
+      "bbbbbhbbbbbbbimm"
+    ],
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbp",
+      "bbbbbbbbbbbbb菌b马",
+      "bbbbbbbbbbbbb供bp",
+      "bbbbbbbbbbbbb供bb",
+      "bhbbbbbbbbbbb锣式式",
+      "bhbbbbbbbbbbbbbb",
+      "bbibbbbbbbbbbbbb",
+      "bbhbbbbbbbbibbbb",
+      "bbhibbbbbbiibbbb",
+      "bbhibbbbbib谎bbbb",
+      "bbbhnbbbbbbbbbbb",
+      "bbbhnbbbbbbbbbbb",
+      "bbbbhnbbbbbbbbbb",
+      "bbbbhnbbbbbbbbbb",
+      "bbbbbhnbbbbbbibb"
+    ]
+  ]
+}

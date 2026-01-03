@@ -1,0 +1,806 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "d",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "气",
+        "block": "minecraft:spruce_door[facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "恶",
+        "loot": "mryh:chest_loot_public_medicine",
+        "block": "apocalypsenow:medical_storage[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 125,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 11,
+          "Items": [],
+          "z": -704,
+          "id": "apocalypsenow:medical_storage"
+        }
+      },
+      {
+        "char": "响",
+        "block": "minecraft:spruce_door[facing\u003deast,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Φ",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "apocalypsenow:runner_48"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "606s",
+          "x": 140,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 0,
+          "z": -707,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "战",
+        "block": "minecraft:spruce_door[facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "何",
+        "block": "minecraft:spruce_door[facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "底",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "码",
+        "block": "minecraft:spruce_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "里",
+        "block": "minecraft:spruce_door[facing\u003dsouth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "致",
+        "block": "doomsday_decoration:pottedplant_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "兵",
+        "loot": "mryh:chest_loot_public_medicine",
+        "block": "apocalypsenow:medical_storage[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 120,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 1,
+          "Items": [],
+          "z": -697,
+          "id": "apocalypsenow:medical_storage"
+        }
+      },
+      {
+        "char": "性",
+        "block": "doomsday_decoration:crt[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "做",
+        "block": "doomsday_decoration:host[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "h",
+        "block": "create:vertical_framed_glass"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:lime_terracotta"
+      },
+      {
+        "char": "永",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:white_kitchen_storage_cabinet[facing\u003dnorth,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 122,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -38,
+          "Items": [],
+          "z": -714,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "治",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:white_kitchen_storage_cabinet[facing\u003dnorth,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 120,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": -711,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "北",
+        "block": "minecraft:spruce_trapdoor[facing\u003deast,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "跟",
+        "block": "minecraft:spruce_trapdoor[facing\u003dsouth,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "军",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:white_kitchen_storage_cabinet[facing\u003deast,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 120,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 27,
+          "Items": [],
+          "z": -698,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "元",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:white_kitchen_storage_cabinet[facing\u003deast,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 116,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 27,
+          "Items": [],
+          "z": -716,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "i",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "球",
+        "block": "doomsday_decoration:aircondition[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "读",
+        "block": "doomsday_decoration:fluorescentlamp_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "期",
+        "block": "minecraft:spruce_door[facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "求",
+        "block": "doomsday_decoration:wastepaper_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "产",
+        "block": "refurbished_furniture:white_kitchen_cabinetry[facing\u003dnorth,shape\u003ddefault]"
+      },
+      {
+        "char": "压",
+        "block": "refurbished_furniture:white_basin[facing\u003dnorth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 126,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 0,
+          "z": -704,
+          "id": "refurbished_furniture:basin"
+        }
+      },
+      {
+        "char": "舍",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dwest,left\u003dfalse,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 122,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 0,
+          "Items": [],
+          "z": -698,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "青",
+        "block": "minecraft:spruce_door[facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Ҭ",
+        "block": "minecraft:white_bed[facing\u003dsouth,occupied\u003dfalse,part\u003dfoot]",
+        "tag": {
+          "x": 122,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 0,
+          "z": -703,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "形",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dwest,left\u003dtrue,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 118,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 10,
+          "Items": [],
+          "z": -702,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "八",
+        "block": "minecraft:spruce_door[facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Ѻ",
+        "block": "minecraft:white_bed[facing\u003dsouth,occupied\u003dfalse,part\u003dhead]",
+        "tag": {
+          "x": 129,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 0,
+          "z": -714,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "预",
+        "block": "refurbished_furniture:white_bath[facing\u003dwest,type\u003dhead]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 125,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 20,
+          "z": -702,
+          "id": "refurbished_furniture:bath"
+        }
+      },
+      {
+        "char": "寻",
+        "block": "refurbished_furniture:white_bath[facing\u003dwest,type\u003dbottom]",
+        "tag": {
+          "x": 126,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 0,
+          "z": -702,
+          "id": "refurbished_furniture:bath"
+        }
+      },
+      {
+        "char": "幕",
+        "block": "refurbished_furniture:white_toilet[facing\u003dsouth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 127,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -30,
+          "z": -702,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "打",
+        "block": "refurbished_furniture:white_bath[facing\u003dnorth,type\u003dhead]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 135,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -30,
+          "z": -700,
+          "id": "refurbished_furniture:bath"
+        }
+      },
+      {
+        "char": "例",
+        "block": "doomsday_decoration:pottedplant[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "哦",
+        "block": "apocalypsenow:papertrashvariant[facing\u003dnorth]"
+      },
+      {
+        "char": "小",
+        "block": "minecraft:spruce_door[facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "坏",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dnorth,left\u003dtrue,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 126,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 15,
+          "Items": [],
+          "z": -700,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "敢",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dnorth,left\u003dfalse,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 127,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 0,
+          "Items": [],
+          "z": -700,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "此",
+        "block": "refurbished_furniture:white_bath[facing\u003dnorth,type\u003dbottom]",
+        "tag": {
+          "x": 135,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -30,
+          "z": -699,
+          "id": "refurbished_furniture:bath"
+        }
+      },
+      {
+        "char": "李",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "琴",
+        "block": "apocalypsenow:papertrash[facing\u003dsouth]"
+      },
+      {
+        "char": "轻",
+        "block": "minecraft:spruce_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "常",
+        "block": "minecraft:spruce_door[facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "员",
+        "block": "refurbished_furniture:white_basin[facing\u003deast]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 120,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 5,
+          "z": -698,
+          "id": "refurbished_furniture:basin"
+        }
+      },
+      {
+        "char": "贴",
+        "block": "doomsday_decoration:shelf_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "限",
+        "block": "refurbished_furniture:white_toilet[facing\u003dwest]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 118,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -30,
+          "z": -697,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "原",
+        "block": "refurbished_furniture:white_kitchen_cabinetry[facing\u003deast,shape\u003ddefault]"
+      },
+      {
+        "char": "佳",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dwest,left\u003dtrue,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 122,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 25,
+          "Items": [],
+          "z": -697,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "济",
+        "block": "apocalypsenow:paperstrash[facing\u003dwest]"
+      },
+      {
+        "char": "叶",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "doomsday_decoration:shelf_4[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 116,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -35,
+          "Items": [],
+          "z": -716,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "弄",
+        "block": "doomsday_decoration:trashbag[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "把",
+        "block": "doomsday_decoration:wastepaper_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "人",
+        "block": "doomsday_decoration:office_chair[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "飞",
+        "block": "minecraft:white_bed[facing\u003deast,occupied\u003dfalse,part\u003dfoot]",
+        "tag": {
+          "x": 126,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 0,
+          "z": -694,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "视",
+        "block": "minecraft:white_bed[facing\u003deast,occupied\u003dfalse,part\u003dhead]",
+        "tag": {
+          "x": 127,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 0,
+          "z": -693,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "多",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "zombie_extreme:trash_bucket[facing\u003dnorth]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 136,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 5,
+          "Items": [],
+          "z": -702,
+          "id": "zombie_extreme:trash_bucket"
+        }
+      },
+      {
+        "char": "Ϋ",
+        "block": "refurbished_furniture:oak_table[east\u003dtrue,north\u003dfalse,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ӝ",
+        "block": "refurbished_furniture:oak_table[east\u003dtrue,north\u003dfalse,south\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "ά",
+        "block": "refurbished_furniture:oak_table[east\u003dfalse,north\u003dfalse,south\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "威",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d16]"
+      },
+      {
+        "char": "半",
+        "block": "zombie_extreme:empty_cans[facing\u003dnorth]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaad气aaaaab恶aa",
+      "aaaaaba响aaaabaaa",
+      "aaaaabΦ战aaaabaaa",
+      "aaaaabbbbbbbbbbb",
+      "aaaaabaaabaaa何Φa",
+      "aaaaabaaa底aaaa码里",
+      "aaaaabaaab致aaaaa",
+      "aaaaabaa兵baaaaaa",
+      "aaaaabbbbbaaaaaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabaaaa性做aaaa",
+      "aaaaabbhdddhbbdb",
+      "aaaaalaaaaaaaaab",
+      "aaaaalaaaaaaaaaa",
+      "aaaaalaaaaaaaaaa"
+    ],
+    [
+      "aaaaadaaaaaab永治a",
+      "aaaaab北aaaaabaaa",
+      "aaaaab北aaaaabaaa",
+      "aaaaabbbbbbbbbbb",
+      "aaaaabaaabaaaa跟跟",
+      "aaaaabaaacaaaaaa",
+      "aaaaabaa军baaaaaa",
+      "aaaaabaa元baaaaaa",
+      "aaaaabbbbbaaaaaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabbhdddhbbdb",
+      "aaaaalaaaaaaaaab",
+      "aaaaalaaaaaaaaaa",
+      "aaaaalaaaaaaaaaa"
+    ],
+    [
+      "aaaaadaaiiaabaaa",
+      "aaaaabaaaaaabaaa",
+      "aaaaabaaaaaabaaa",
+      "aaaaabbbbbbbbbbb",
+      "aaaaabaaabaaaaaa",
+      "aaaaabaiabaaaaaa",
+      "aaaaabaaab球a读iaa",
+      "aaaaabaaabaaaaaa",
+      "aaaaabbbbbaaaaaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabaiaaaaiiaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabbhdddhbbdb",
+      "aaaaalaaaaaaaaab",
+      "aaaaalaaaaaaaaaa",
+      "aaaaalaaaaaaaaaa"
+    ],
+    [
+      "aaaaadbbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaebbbbbbbbbb",
+      "aaaaaeehdddheede",
+      "aaaaalaaaaaaaaab",
+      "aaaaalaaaaaaaaaa",
+      "aaaaalaaaaaaaaaa"
+    ],
+    [
+      "aaaaad期aa求aac产压a",
+      "aaaaac舍青aaҬҬcaaa",
+      "aaaaac形八aaѺѺc预寻幕",
+      "aaaaaccccccccccc",
+      "aaaaac打aac例a哦小坏敢",
+      "aaaaac此aa李a琴琴a轻常",
+      "aaaaacaa员c舍aa贴aa",
+      "aaaaac限a原c佳aaaaa",
+      "aaaaaccccc形aa济a叶",
+      "aaaaac弄aa把aaaaaa",
+      "aaaaacaaaa人aaa飞视",
+      "aaaaac多把aΫӝάaa飞视",
+      "aaaaacchdddhccdc",
+      "aaaaalaaaaaaaaab",
+      "aaaaalaaaaaaaaaa",
+      "aaaaalaaaaaaaaaa"
+    ],
+    [
+      "aaaaad气aaaaab恶aa",
+      "aaaaaba响a威aabaaa",
+      "aaaaabΦ战aaaabaaa",
+      "aaaaabbbbbbbbbbb",
+      "aaaaabaaabaaa何aΦ",
+      "aaaaabaaa底aaaa码里",
+      "aaaaabaaab致aaaaa",
+      "aaaaabaa兵baaaaaa",
+      "aaaaabbbbbaaaaaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabaaaaaaaaaa",
+      "aaaaabaaa半性做aaaa",
+      "aaaaabbhdddhbbdb",
+      "aaaaalaaaaaaaaab",
+      "aaaaalaaaaaaaaaa",
+      "aaaaalaaaaaaaaaa"
+    ]
+  ]
+}

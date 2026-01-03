@@ -1,0 +1,116 @@
+{
+    "armorSetName": "Exoskeleton",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "zombiekit:exo_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "zombiekit:exo_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "zombiekit:exo_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "zombiekit:exo_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 3.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Exoskeleton.1",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:strength",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Exoskeleton.2",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:speed",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Exoskeleton.3",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:night_vision",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Exoskeleton.4",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "puffish_attributes:player.melee_damage",
+            "value": 0.8,
+            "modifierUUID": "fa19b7be-4482-45f6-8166-9ffbd7c9d256",
+            "description": "tooltips.mryh.armor.Exoskeleton.5",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:regeneration",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Exoskeleton.6",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:jump_boost",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Exoskeleton.7",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:absorption",
+            "value": 2.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Exoskeleton.8",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 8,
+            "modifierUUID": "83947b34-ad3c-46e6-951e-69ca2038e3fd",
+            "description": "tooltips.mryh.armor.Exoskeleton.9",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Exoskeleton",
+        "tooltips.mryh.armor.Exoskeleton_1",
+        "tooltips.mryh.armor.Exoskeleton_2"
+    ]
+}

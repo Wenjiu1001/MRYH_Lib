@@ -1,0 +1,230 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "h",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "u",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "住",
+        "block": "doomsday_decoration:leftescalator[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:chain[axis\u003dy,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "G",
+        "block": "doomsday_decoration:roundlamps[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ѻ",
+        "block": "doomsday_decoration:roundlamps[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "字",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "念",
+        "block": "doomsday_decoration:leftescalator[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "A",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "努",
+        "block": "apocalypsenow:reinforced_door[facing\u003dnorth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "r",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "έ",
+        "block": "apocalypsenow:ventblock"
+      },
+      {
+        "char": "付",
+        "block": "immersiveengineering:conveyor_extract[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "conveyorBeltSubtypeNBT": {
+            "cover": "immersiveengineering:steel_scaffolding_standard",
+            "direction": 0,
+            "relativeExtractDir": 2,
+            "transferCooldown": -1,
+            "transferTickrate": 8
+          },
+          "x": 14,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -25,
+          "z": -60,
+          "id": "immersiveengineering:extract"
+        }
+      },
+      {
+        "char": "抱",
+        "block": "immersiveengineering:redstone_breaker[active\u003dtrue,facing\u003ddown,waterlogged\u003dfalse]",
+        "tag": {
+          "wires": 0,
+          "rotation": 1,
+          "x": 51,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -15,
+          "z": -49,
+          "id": "immersiveengineering:redstonebreaker",
+          "inverted": "0b"
+        }
+      },
+      {
+        "char": "巧",
+        "block": "apocalypsenow:reinforced_door[facing\u003dnorth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "s",
+        "block": "immersiveengineering:slab_steel_scaffolding_wooden_top[type\u003dbottom,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "bbhhhbbbbbbhhbbb",
+      "abaaaaaaaabaabaa",
+      "abaaaaaaaabu住bat",
+      "abaaGaaѻaab字abta",
+      "abaaaaaaaabaabbb",
+      "abaaaaaaaabaaaaa",
+      "bbbbbbbbbbbaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaGaaaaaaaaaGaa",
+      "aaaaaaaaGaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbbb",
+      "abaaaaaaabaaaaaa",
+      "abaaaaaaabaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "ffhhhffffffhhfff",
+      "bbbbbbbbbbbaabaa",
+      "bbbbbbbbbbb念abat",
+      "bbbbbbbbbbbuabta",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "AAAAAAAAAAbhhbbb",
+      "aaaaaaaaaabaabbb",
+      "aaaaaaaaaabaabbb",
+      "aaaaaaaaaab念abbb",
+      "aaaaaaaaaab努bbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "rrarraaaaaaaaaaa",
+      "rrarrέέέέέέέέrrέ"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "aaaaaaaaaabhhbbb",
+      "aaaaaaaaaabaabaa",
+      "aaaaaaaaaabaab付a",
+      "aaaaaaaaaabaab抱a",
+      "aaaaaaaaaab巧bbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "ssassaaaaaaaaaaa",
+      "ssassaaaaaaaassa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "aaaaaaaaaabbbbbb",
+      "aaaaaaaaaabaabbb",
+      "aaaaaaaaaabaabbb",
+      "aaaaaaaaaabaabbb",
+      "aaaaaaaaaabbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaabaa",
+      "aaaaaaaaaabbbbaa",
+      "aaaaaaaaaabbbbaa",
+      "aaaaaaaaaabbbbaa",
+      "aaaaaaaaaabbbbaa",
+      "aaaaaaaaaabbbbaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

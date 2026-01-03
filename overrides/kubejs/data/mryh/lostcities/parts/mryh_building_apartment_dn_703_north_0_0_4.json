@@ -1,0 +1,746 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:vine[east\u003dfalse,north\u003dfalse,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:smooth_quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "g",
+        "block": "minecraft:diorite"
+      },
+      {
+        "char": "Η",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "undead_revamp2:the_moonflower"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 5,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -47,
+          "z": -6,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "u",
+        "block": "doomsday_decoration:waterpipe_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Κ",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "9",
+        "block": "immersiveengineering:steel_slope[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": 10,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -36,
+          "z": -10,
+          "totalLength": 1,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "Ҋ",
+        "block": "doomsday_decoration:roundlamps_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "D",
+        "block": "create:framed_glass_trapdoor[facing\u003dwest,half\u003dtop,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Λ",
+        "block": "create:framed_glass_trapdoor[facing\u003dsouth,half\u003dtop,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:vine[east\u003dtrue,north\u003dfalse,south\u003dfalse,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "x",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "s",
+        "block": "biomesoplenty:hanging_cobweb_strand"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:chain[axis\u003dy,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϊ",
+        "block": "doomsday_decoration:aircondition[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ͱ",
+        "block": "minecraft:spruce_trapdoor[facing\u003dnorth,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "A",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Δ",
+        "block": "doomsday_decoration:fluorescentlamp_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "0",
+        "block": "doomsday_decoration:fluorescentlamp_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ͱ",
+        "block": "minecraft:quartz_stairs[facing\u003deast,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "O",
+        "block": "minecraft:quartz_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "c",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "M",
+        "block": "doomsday_decoration:rightescalator[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "p",
+        "block": "create:vertical_framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "j",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "Y",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "ϝ",
+        "block": "refurbished_furniture:spruce_table[east\u003dtrue,north\u003dfalse,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ϗ",
+        "block": "refurbished_furniture:spruce_table[east\u003dfalse,north\u003dfalse,south\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "ω",
+        "block": "doomsday_decoration:wastepaper_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ѝ",
+        "block": "minecraft:dark_oak_door[facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ι",
+        "block": "refurbished_furniture:white_toilet[facing\u003deast]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 14,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -49,
+          "z": -11,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "Ό",
+        "block": "minecraft:white_bed[facing\u003dwest,occupied\u003dfalse,part\u003dhead]",
+        "tag": {
+          "x": 3,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -49,
+          "z": -10,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": ";",
+        "block": "minecraft:white_bed[facing\u003dwest,occupied\u003dfalse,part\u003dfoot]",
+        "tag": {
+          "x": 4,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -49,
+          "z": -10,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "ΰ",
+        "loot": "mryh:chest_loot_apartment",
+        "block": "refurbished_furniture:oak_drawer[facing\u003deast,left\u003dtrue,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 10,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -34,
+          "Items": [],
+          "z": -10,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "Φ",
+        "loot": "mryh:chest_loot_apartment",
+        "block": "apocalypsenow:washing_machine[facing\u003deast]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 12,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -44,
+          "Items": [],
+          "z": -10,
+          "id": "apocalypsenow:washing_machine"
+        }
+      },
+      {
+        "char": "φ",
+        "block": "refurbished_furniture:white_bath[facing\u003dsouth,type\u003dbottom]",
+        "tag": {
+          "x": 14,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -49,
+          "z": -10,
+          "id": "refurbished_furniture:bath"
+        }
+      },
+      {
+        "char": "ѷ",
+        "block": "minecraft:cave_vines[age\u003d6,berries\u003dfalse]"
+      },
+      {
+        "char": "Ͽ",
+        "block": "doomsday_decoration:wastepaper_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ν",
+        "loot": "mryh:chest_loot_apartment",
+        "block": "refurbished_furniture:oak_drawer[facing\u003deast,left\u003dfalse,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 10,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -49,
+          "Items": [],
+          "z": -9,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "ς",
+        "block": "refurbished_furniture:white_basin[facing\u003dwest]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 12,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -39,
+          "z": -9,
+          "id": "refurbished_furniture:basin"
+        }
+      },
+      {
+        "char": "ϑ",
+        "block": "refurbished_furniture:white_bath[facing\u003dsouth,type\u003dhead]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 14,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -34,
+          "z": -9,
+          "id": "refurbished_furniture:bath"
+        }
+      },
+      {
+        "char": "ϸ",
+        "block": "minecraft:quartz_stairs[facing\u003dsouth,half\u003dtop,shape\u003douter_left,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ι",
+        "block": "doomsday_decoration:wastepaper_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϻ",
+        "block": "minecraft:spruce_door[facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dfalse]"
+      },
+      {
+        "char": "ξ",
+        "block": "minecraft:spruce_door[facing\u003dnorth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ε",
+        "block": "minecraft:white_bed[facing\u003dsouth,occupied\u003dfalse,part\u003dfoot]",
+        "tag": {
+          "x": 8,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -39,
+          "z": -7,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "l",
+        "block": "immersiveengineering:sheetmetal_iron"
+      },
+      {
+        "char": "Ͻ",
+        "block": "minecraft:quartz_stairs[facing\u003dnorth,half\u003dtop,shape\u003douter_right,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ͳ",
+        "block": "minecraft:spruce_door[facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Ϝ",
+        "loot": "mryh:chest_loot_apartment",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dsouth,left\u003dfalse,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 5,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -39,
+          "Items": [],
+          "z": -6,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "ϟ",
+        "block": "refurbished_furniture:oak_kitchen_cabinetry[facing\u003dsouth,shape\u003ddefault]"
+      },
+      {
+        "char": "ύ",
+        "block": "minecraft:white_bed[facing\u003dsouth,occupied\u003dfalse,part\u003dhead]",
+        "tag": {
+          "x": 8,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -39,
+          "z": -6,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "Ϸ",
+        "block": "doomsday_decoration:wastepaper_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ύ",
+        "block": "doomsday_decoration:airconditioning[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϵ",
+        "block": "minecraft:dark_oak_door[facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ϧ",
+        "block": "doomsday_decoration:trashbag_3[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Љ",
+        "block": "zombie_extreme:empty_cans[facing\u003dsouth]"
+      },
+      {
+        "char": "р",
+        "block": "doomsday_decoration:guardrail[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "щ",
+        "loot": "mryh:chest_loot_public_deadbody",
+        "block": "doomsday_decoration:remains_4[facing\u003deast]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 3,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -34,
+          "Items": [],
+          "z": -3,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ї",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d18]"
+      },
+      {
+        "char": "ϩ",
+        "block": "create:vertical_framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "Ϥ",
+        "block": "doomsday_decoration:crt[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϥ",
+        "block": "doomsday_decoration:host[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ф",
+        "block": "minecraft:dark_oak_door[facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Χ",
+        "block": "minecraft:potted_cherry_sapling"
+      },
+      {
+        "char": "ʹ",
+        "block": "create:framed_glass_trapdoor[facing\u003dsouth,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:cave_vines_plant[berries\u003dfalse]"
+      },
+      {
+        "char": "Ѭ",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d6]"
+      },
+      {
+        "char": "ϒ",
+        "block": "apocalypsenow:papersvariant_2[facing\u003deast]"
+      },
+      {
+        "char": "m",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ϳ",
+        "block": "minecraft:spruce_door[facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dtrue,powered\u003dfalse]"
+      },
+      {
+        "char": "Ω",
+        "block": "minecraft:spruce_door[facing\u003dnorth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "1",
+        "block": "minecraft:spruce_door[facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ϯ",
+        "block": "minecraft:dark_oak_door[facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Ϙ",
+        "block": "minecraft:dark_oak_door[facing\u003dnorth,half\u003dupper,hinge\u003dright,open\u003dtrue,powered\u003dfalse]"
+      },
+      {
+        "char": "Б",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d17]"
+      },
+      {
+        "char": "Ќ",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d4]"
+      },
+      {
+        "char": "ά",
+        "loot": "mryh:chest_loot_apartment",
+        "block": "refurbished_furniture:birch_kitchen_storage_cabinet[facing\u003deast,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 10,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -32,
+          "Items": [],
+          "z": -10,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "ϖ",
+        "loot": "mryh:chest_loot_apartment",
+        "block": "refurbished_furniture:birch_kitchen_storage_cabinet[facing\u003deast,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 10,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -37,
+          "Items": [],
+          "z": -9,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "ͳ",
+        "block": "minecraft:spruce_trapdoor[facing\u003dnorth,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "з",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d14]"
+      },
+      {
+        "char": "F",
+        "block": "minecraft:spruce_trapdoor[facing\u003dwest,half\u003dtop,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ў",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d7]"
+      },
+      {
+        "char": "в",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d9]"
+      },
+      {
+        "char": "Њ",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d5]"
+      },
+      {
+        "char": "Ч",
+        "block": "doomsday_decoration:roundlamps_3[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ѩ",
+        "block": "minecraft:cave_vines_plant[berries\u003dtrue]"
+      },
+      {
+        "char": "ѡ",
+        "block": "biomesoplenty:hanging_cobweb[age\u003d3]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaahhhhhaaffa",
+      "aabbbbbbbbbbbbbb",
+      "aagaaaaaaaabΗaab",
+      "aubaΚΚaaΚΚ9bҊDΛb",
+      "aigaaaaaaa9baDab",
+      "aibaaaaaabbbbbbb",
+      "aibaxxaaabsabkab",
+      "aabϊaͰͰaabaabakb",
+      "aabbbbbbbbAabbbb",
+      "aagasΔaaaaAaaaab",
+      "aigaa0aaaaaaͱOab",
+      "aigcccccccccbbbb",
+      "aigabababfffbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaahhhhhaaffa",
+      "aaeeeeeeeeeeeeee",
+      "aaebbbbbbbbbbbbe",
+      "auebbbbbbbbbbbbe",
+      "aiebbbbbbbbbbbbe",
+      "aiebbbbbbbbbbbbe",
+      "aiebbbbbbbbbbkae",
+      "aaebbbbbbbbbbake",
+      "aaebbbbbbbbbbbbe",
+      "aaebbbbbbbbbaaae",
+      "aiebbbbbbbbbOMae",
+      "aiecccccccccbbbe",
+      "aieagababfffeeee"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaah  ahaaffa",
+      "aadpjjpY  dddddd",
+      "aadϝϗaωaaaaЍaaιd",
+      "audΌ;aaaaaΰdΦaφd",
+      "aѷdΌ;Ͽaaaaνdςaϑd",
+      "aϸdaaaaΙaddddddd",
+      "aͱdaaϻξaεdaalkad",
+      "aϽdaͲϜͲϟύdϷalakd",
+      "aΎdϵ dddddaadddd",
+      "aadaaϧЉaaϿaрaaad",
+      "aidщaaaωaaїaMaad",
+      "aidcccccccccbbbd",
+      "aidabababfffdddd"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaah hahaaffa",
+      "aabϩjjpjY bbbbbb",
+      "aabϤϥaaaaaaФaaab",
+      "aubaaaaaaaΧbaaʹb",
+      "aobaaaaaaѬϒbaaab",
+      "aamaaaaaabbbbbbg",
+      "aamaaϳΩaabaalkab",
+      "aama1a1aabaalakb",
+      "aΎbϯϘbbbbbaБbbbb",
+      "aagЌaaaaaaaaaaab",
+      "aigaaaЌaaasaaaab",
+      "aigccccccccabbbb",
+      "aigabababfffbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaahhhahaaffa",
+      "aabpjjpjjpbbbbbg",
+      "aabaaaaaaaadaaag",
+      "aubaaaaaaaάbaaʹm",
+      "aobБaaaaasϖbaaab",
+      "aamaaaaaabbbbbbb",
+      "aamaaͳͳaabзadkab",
+      "aamaFΗFaabaadakb",
+      "aabddbbbbbasbbbb",
+      "aagsaaaўaaaaaaвb",
+      "aigaaasaaasЊaaab",
+      "aigccccccccabbbb",
+      "aigabababfffbbbb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaahhhhaaaffa",
+      "aabbbbbbbbbbbbbb",
+      "aabaaaaaaaabaaag",
+      "aubaxxaaxx9bЧDΛg",
+      "aѩbsaaaaas9baDΗb",
+      "aabѡaaaaabbbbbbb",
+      "aabaxxaaabsabkab",
+      "aabϊaͰͰaabaabakb",
+      "aabbbbbbbbAsbbbb",
+      "aabsaAasaaAaaasb",
+      "aigaa0saaassaaab",
+      "aigccccccccabbbb",
+      "aibabababfffbbbb"
+    ]
+  ]
+}

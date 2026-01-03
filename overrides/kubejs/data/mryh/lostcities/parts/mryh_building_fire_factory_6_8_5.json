@@ -1,0 +1,222 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "赏",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "A",
+        "block": "doomsday_decoration:pole[axis\u003dz,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "V",
+        "block": "immersiveengineering:slab_sheetmetal_iron[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "欣",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "f",
+        "block": "immersiveengineering:slab_steel_scaffolding_grate_top[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "展",
+        "block": "immersiveengineering:slab_steel_scaffolding_grate_top[type\u003ddouble,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "I",
+        "block": "doomsday_decoration:ladder_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "v",
+        "block": "doomsday_decoration:pole[axis\u003dy,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "E",
+        "block": "doomsday_decoration:ladder_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "姓",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "minecraft:phantom"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "768s",
+          "x": -14,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 9,
+          "z": -340,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "撞",
+        "block": "minecraft:iron_block"
+      },
+      {
+        "char": "谓",
+        "loot": "mryh:chest_loot_fire_factory",
+        "block": "refurbished_furniture:oak_crate[open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -22,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -48,
+          "Items": [],
+          "z": -236,
+          "id": "refurbished_furniture:crate"
+        }
+      },
+      {
+        "char": "L",
+        "block": "doomsday_decoration:ladder_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "J",
+        "block": "doomsday_decoration:ladder_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaa赏aaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "VaaAaaaaaaaaaaaa",
+      "aVaAaaaaaaaaaaaa",
+      "aVaAaaaaaaaaaaaa",
+      "aVaAaaaaaaaaaaaa",
+      "VaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaa欣aaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "ffffaaaaaaaaaaaa",
+      "fff展aaaaaaaaaaaa",
+      "ffffaaaaaaaaaaaa",
+      "ffffaaaaaaaaaaaa",
+      "ffffaaaaaaaaaaaa",
+      "ffffaaaaaaaaaaaa",
+      "ffffaaaaaaaaaaaa",
+      "ffffaaaaaaaaaaaa",
+      "ffffaaaaaaaaaaaa",
+      "ffffaaaaaaaaaaaa",
+      "fff展aaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaIaaaaaaaaaaaa",
+      "aaavEaaaaaaaaaaa",
+      "aaaIaaaaaaaaaaaa",
+      "姓撞aIaaaaaaaaaaaa",
+      "撞谓aIaaaaaaaaaaaa",
+      "谓谓谓Iaaaaaaaaaaaa",
+      "谓谓aIaaaaaaaaaaaa",
+      "aaaIaaaaaaaaaaaa",
+      "aaaIaaaaaaaaaaaa",
+      "aaaIaaaaaaaaaaaa",
+      "LLLvEaaaaaaaaaaa",
+      "aaaJaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaavaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "a谓aaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaavaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaAaaaaaaaaaaaa",
+      "aaa欣aaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaavaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaa赏aaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaaAaaaaaaaaaaaa",
+      "aaa欣aaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

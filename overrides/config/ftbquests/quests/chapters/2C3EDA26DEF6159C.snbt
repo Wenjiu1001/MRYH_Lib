@@ -1,0 +1,888 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2C3EDA26DEF6159C"
+	group: "429D7DFD6FF1CE78"
+	icon: "artifacts:villager_hat"
+	id: "2C3EDA26DEF6159C"
+	images: [{
+		height: 18.0d
+		image: "minecraft:block/respawn_anchor_top"
+		rotation: 0.0d
+		width: 18.0d
+		x: -11.2d
+		y: 0.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"开局引导："
+				""
+				"欢迎你，新人。本整合包新增大量与原版不同的生存机制，&c请务必牢记以下几点"
+			]
+			icon: "minecraft:clock"
+			id: "53FFD8C4002FCC16"
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "想办法活下去！"
+			tasks: [{
+				id: "35C661DE2FB748B4"
+				type: "checkmark"
+			}]
+			title: "你来到了一个灾难的世界"
+			x: -16.0d
+			y: -2.8d
+		}
+		{
+			dependencies: ["136A0699182C9333"]
+			description: [
+				"本包科技为非必需内容"
+				""
+				"即：可通过搜刮与任务、抽奖来完成所有内容"
+				""
+				"（发展科技将会是你的进展异常迅速）"
+				""
+			]
+			icon: "create:goggles"
+			id: "37FC10148968D41D"
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "流浪玩家可以不发展科技"
+			tasks: [{
+				id: "0CCB75A4A414F135"
+				type: "checkmark"
+			}]
+			title: "7.科技发展"
+			x: -13.13d
+			y: -1.9500000000000002d
+		}
+		{
+			dependencies: ["2632BE21FCBC42A9"]
+			description: [
+				"主要前期的资源来源于&d职业物资&f（选择职业后获得）"
+				""
+				"在你&6阅读FTB各种任务说明&f的时候，会有一些简单的奖励供你领取"
+				""
+				"&e（在阅读的时候一定要保证所在之处安全）"
+			]
+			icon: "minecraft:chest"
+			id: "49D1C8481E7B42E8"
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "任务线职业物资"
+			tasks: [{
+				id: "16CEB02BA0DFAD36"
+				type: "checkmark"
+			}]
+			title: "1.新手的物资"
+			x: -8.97d
+			y: -1.9500000000000002d
+		}
+		{
+			dependencies: ["697292C1CA00CCD4"]
+			description: [
+				"1.枪械主要来源是&b箱子战利品&f，或者通过&a主线解锁许可&f来进行制造"
+				""
+				"2.饰品主要来源于&e抽奖&f"
+				""
+				"3.装备主要来源于&c箱子战利品&f。或者后期发展&d机械动力&f来制作更厉害的护甲"
+			]
+			icon: "tacz:gun_smith_table"
+			id: "068C6EE8E72A6F2D"
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "我会变得更加强大！"
+			tasks: [{
+				id: "1D400A85511CE431"
+				type: "checkmark"
+			}]
+			title: "5.枪械、饰品与装备信息"
+			x: -13.39d
+			y: 2.08d
+		}
+		{
+			dependencies: ["53FFD8C4002FCC16"]
+			description: [
+				"首先要做的是&a找到安全的位置&f，比如高处或者密封室内，这是首要的。"
+				""
+				"接下来请继续&d阅读须知和选择剧情主线&f，拿到所有&e新手物品&f，最重要的是&b枪械和强化器&f。"
+				""
+				"&6着手建造并强化你的庇护所&f，之后拿好你的枪，如果你所在的房子有箱子记得搜刮。"
+				""
+				"接下来，你将&c面对尸潮，尽量少受伤，避免失血和感染。"
+				""
+				"请注意！你&d只有五天的新手保护期！&f（仅限白天）"
+				""
+				"请留意我要对你述说的&e以下几点！"
+				"&a（所有内容与疑问都可以在信息大章节查看！）"
+			]
+			icon: "minecraft:crafting_table"
+			id: "2632BE21FCBC42A9"
+			rewards: [{
+				id: "33C778848348CD98"
+				item: {
+					Count: 1
+					id: "securitycraft:universal_block_reinforcer_lvl1"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "活下去的关键"
+			tasks: [{
+				id: "69A30E7247AC09E9"
+				type: "checkmark"
+			}]
+			title: "第一天"
+			x: -11.159999999999998d
+			y: -2.76d
+		}
+		{
+			dependencies: ["068C6EE8E72A6F2D"]
+			description: [
+				"当前只有实验员的任务线，&d后续会增加剧情线&f"
+				""
+				"很多重要的物品会随着玩家&a推进主线来解锁"
+			]
+			icon: "ftbquests:book"
+			id: "136A0699182C9333"
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "目前只能选择&b实验员"
+			tasks: [{
+				id: "0857B9BB38D1E614"
+				type: "checkmark"
+			}]
+			title: "6.任务线"
+			x: -14.040000000000001d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49D1C8481E7B42E8"]
+			description: [
+				"&a1.温度&f"
+				""
+				"&d篝火&f可以稳定温度环境，但不能影响极端温度。&c严重时会带来很多负面效果&f"
+				"温度的影响条件：气候，季节，群系，昼夜"
+				""
+				"&b2.水分&f"
+				""
+				"水分和饥饿一样有饱和度效果，&a影响玩家的自然回血&f。可以通过喝水和吃高水分的食物来补充水分条"
+				""
+				"&e3.技能&f（K键呼出）"
+				""
+				"技能点的获取为&6生存天数&f"
+				"开局可获得六点技能点，往后每生存十天就可获得6点技能点"
+				"在&2第一百天获得技能点&f之后，再也不会获得技能点"
+				""
+				"&d4.医疗&f"
+				""
+				"&c流血值&f：当玩家被攻击时概率减少，护甲与盔甲韧性会减弱影响，可以使用药品清除"
+				"&a感染值&f：当玩家被攻击时概率增加，护甲与盔甲韧性会减弱影响，可以使用药品清除"
+				"&6辐射&f：荒地群系具有辐射，需要准备防辐射药品或佩戴防护装备进入"
+				""
+				"&c5.死亡惩罚&f"
+				""
+				"本整合包有着&c类似于七咒之戒的死亡惩罚机制&f："
+				"&d当死于非命的时候，会扣除两点生命值上限&f，不过不用担心，&6扣除的生命值上限可以通过使用心晶补回&f。"
+			]
+			icon: "minecraft:player_head"
+			icon_scale: 1.1d
+			id: "1C5019F2D4542DBD"
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "重点"
+			tasks: [{
+				id: "51F8E0187505A04C"
+				type: "checkmark"
+			}]
+			title: "2.玩家的注意点"
+			x: -8.32d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67200C3586CCE7A9"]
+			description: [
+				"1.难度值会随着&a时间&f与&6活动&f增长，进而增加&d怪物的属性&f"
+				""
+				"2.&e每十天&f将会解锁不同种类的怪物"
+				""
+				"3.在野外遇到尸潮一定要&c赶紧回到安全的地方！"
+			]
+			icon: "minecraft:zombie_head"
+			icon_scale: 1.1d
+			id: "697292C1CA00CCD4"
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "躲避尸潮！"
+			tasks: [{
+				id: "7144D919090E829C"
+				type: "checkmark"
+			}]
+			title: "4.怪物信息"
+			x: -11.180000000000001d
+			y: 2.8600000000000003d
+		}
+		{
+			dependencies: ["1C5019F2D4542DBD"]
+			description: [
+				"维度分为主世界、下界（无法前往）、失落维度（孢子）、末地（菌群领主）"
+				""
+				"&a玩家在主世界生存建家，&d在失落维度刷高级材料，&e末地打最后boss&f"
+				""
+				"（前往失落维度的方法见主线任务）"
+				""
+				"箱子战利品方面："
+				"&d杂物、矿物、材料、枪械、子弹、配件、装备、医疗用品&f等等等等&e应有尽有！"
+				" "
+				"实体战利品方面："
+				"掉落&e各种矿物、&a钱与&d特殊材料"
+			]
+			icon: "minecraft:end_portal_frame"
+			id: "67200C3586CCE7A9"
+			shape: "hexagon"
+			size: 1.3d
+			subtitle: "资源获取的重要问题！"
+			tasks: [{
+				id: "5DA068831BD533B9"
+				type: "checkmark"
+			}]
+			title: "3.世界（维度）与战利品信息"
+			x: -8.97d
+			y: 2.2100000000000004d
+		}
+		{
+			description: [
+				"本包包含两套时间系统，&d刷怪时间系统&f与&a原版时间系统&f"
+				""
+				"&c如果使用了作弊的调时间，那么可能会破坏一些功能&f"
+				""
+				"如何正确调整天数？请保持以下两种指令统一"
+				""
+				"&b/incontrol days 天数"
+				""
+				"&b/time set 天数d"
+			]
+			icon: "supplementaries:clock_block"
+			id: "43A08DC7501F4F18"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "4D04446DE1100490"
+				title: "有关时间的问题"
+				type: "checkmark"
+			}]
+			x: -5.850000000000001d
+			y: 4.5d
+		}
+		{
+			description: [
+				"对着方块&a左键&f可以强化指向的方块"
+				"&6右键&f使用放入方块可以强化对应方块"
+				"强化方块用&e通用方块移除器&f拆除"
+			]
+			id: "425DA9BE21FFD3A0"
+			rewards: [{
+				id: "5F55B8C6F0788D1A"
+				item: {
+					Count: 1
+					id: "securitycraft:universal_block_remover"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 2.0d
+			subtitle: "您最得力的帮手！"
+			tasks: [{
+				id: "49D87A59968560D3"
+				item: {
+					Count: 1
+					id: "securitycraft:universal_block_reinforcer_lvl1"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.4d
+			y: -2.8d
+		}
+		{
+			description: [
+				"&b30天后生存将变得很困难"
+				"（此为世界规则，多人联机请商量着来）"
+			]
+			icon: "minecraft:respawn_anchor"
+			id: "68CD701015D7406D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DEC714E160F7058"
+				table_id: 3638066311907069159L
+				type: "choice"
+			}]
+			shape: "gear"
+			size: 4.0d
+			subtitle: "&a推荐死亡不掉落"
+			tasks: [{
+				id: "350E1289AA3DAE9F"
+				type: "checkmark"
+			}]
+			title: "选择模式"
+			x: -11.2d
+			y: 0.0d
+		}
+		{
+			description: [
+				"无法入睡存在几种情况："
+				"&a1.怪物在附近游荡。&f"
+				"原版就有的机制。"
+				"&d2.血月无法入睡。&f"
+				"血月升起时会提醒你，怪物活动期间你将无法入睡。"
+				"&c3.尸潮事件。&f"
+				"这是最难判断是否能够入睡的情况，尸潮mod会判定你处于尸潮事件中而阻止你入睡。"
+				"&64.难度模组。&f"
+				"主要表现在提示你会增加难度，多点几次就能入睡。"
+			]
+			icon: "minecraft:red_bed"
+			id: "1E11FB8EA886BD72"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "3327986C08A56CDA"
+				title: "CDU获取"
+				type: "checkmark"
+			}]
+			title: "为什么无法入睡？"
+			x: -15.000000000000002d
+			y: 4.5d
+		}
+		{
+			description: ["任意枪械放到合成栏就行，但是注意&c不要把自己用的武器给合了！"]
+			icon: {
+				Count: 1
+				id: "endrem:magical_eye"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "55FEC065CDBA4D1A"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "7752D8994FCA9BA1"
+				title: "CDU获取"
+				type: "checkmark"
+			}]
+			title: "枪械之眼怎么来的？"
+			x: -8.850000000000001d
+			y: 4.5d
+		}
+		{
+			description: [
+				"在辐射区域（荒地、旱地等）寻找军事研究所，那里会有CDU存在"
+				"临时添加了一个合成配方（会删除）"
+				"孢子材料在击败主世界存在的孢子怪物其中一种就可以获得"
+				"提示：主世界孢子怪物存在，寄染生物类型与邪灵"
+			]
+			icon: "spore:cdu"
+			id: "271E7B8E45FC3173"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "13D3CC2D9441320F"
+				title: "CDU获取"
+				type: "checkmark"
+			}]
+			title: "CDU如何获取？"
+			x: -10.350000000000001d
+			y: 4.5d
+		}
+		{
+			description: [
+				""
+				"当你使用附魔台进行附魔但显示&a“无附魔能力”&f的时候。"
+				"你需要&d先附魔别的武器、工具或装备再来查看&f。"
+				"这是因为&c附魔能力是有限的，可能刚好随机到无法附魔的情况&f，"
+				"这其实是原版也会有的，只不过原版附魔较多，附魔能力强，才不会发生这种情况"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "mryh:unbreakable"
+						lvl: 1s
+					}]
+				}
+			}
+			id: "717BCA35378EE20D"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "1117232F21C03A85"
+				title: "CDU获取"
+				type: "checkmark"
+			}]
+			title: "枪械附魔为什么显示“无附魔能力”？"
+			x: -7.350000000000001d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&6动态难度（调节单个玩家）：求生、末世、绝境、湮灭&f"
+				""
+				" &a   求生&f"
+				"        怪物属性"
+				"            生命值x0.5，攻击x1.0，护甲x1.0，速度x0.8"
+				"        玩家受伤程度"
+				"            x0.8"
+				""
+				" &d   末世&f"
+				"        怪物属性"
+				"            生命值x1.0，攻击x1.0，护甲x1.0，速度x1.0"
+				"        玩家受伤程度"
+				"            x1.0"
+				""
+				" &e   绝境&f"
+				"        怪物属性"
+				"            生命值x1.5，攻击x1.2，护甲x1.2，速度x1.1"
+				"        玩家受伤程度"
+				"            x1.5"
+				""
+				" &c   湮灭&f"
+				"        怪物属性"
+				"            生命值x2.0，攻击x1.5，护甲x1.5，速度x1.2"
+				"        玩家受伤程度"
+				"            x2"
+				""
+				""
+				"&6原版规则难度（调节全部玩家）：简单、普通、困难&f"
+				" "
+				" &a  简单&f"
+				"        怪物属性"
+				"            生命值x0.5，攻击x1.0，护甲x1.0，速度x0.8"
+				"        玩家受伤程度"
+				"            x0.8"
+				""
+				" &d   普通&f"
+				"        怪物属性"
+				"            生命值x1.0，攻击x1.0，护甲x1.0，速度x1.0"
+				"        玩家受伤程度"
+				"            x1.0"
+				""
+				" &e   困难&f"
+				"        怪物属性"
+				"            生命值x2.0，攻击x1.5，护甲x1.5，速度x1.2"
+				"        玩家受伤程度"
+				"            x1.5"
+			]
+			icon: "scalinghealth:chance_heart"
+			icon_scale: 1.25d
+			id: "1B514284E240E24C"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "7D6A0D181FF8C2B2"
+				title: "难度调整（可动态）"
+				type: "checkmark"
+			}]
+			x: -17.0d
+			y: -5.8d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1B514284E240E24C"]
+			icon: {
+				Count: 1
+				id: "minecraft:wooden_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "55550D5E3E4D408A"
+			rewards: [{
+				command: "/mryh difficult @s 1"
+				elevate_perms: true
+				id: "7C53960D1E748B58"
+				title: "祈祷希望"
+				type: "command"
+			}]
+			shape: "diamond"
+			size: 1.6d
+			tasks: [{
+				id: "7B38B6F2B12429D5"
+				title: "求生"
+				type: "checkmark"
+			}]
+			x: -13.920000000000002d
+			y: -5.760000000000001d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1B514284E240E24C"]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "481FAB0AF25EDF6E"
+			rewards: [{
+				command: "/mryh difficult @s 2"
+				elevate_perms: true
+				id: "2ECCDF3CAD593490"
+				title: "直面末世吧"
+				type: "command"
+			}]
+			shape: "pentagon"
+			size: 1.6d
+			tasks: [{
+				id: "35818ECAB5F6E573"
+				title: "末世"
+				type: "checkmark"
+			}]
+			x: -11.200000000000001d
+			y: -5.760000000000001d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1B514284E240E24C"]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "63A6A7C0866D7584"
+			rewards: [{
+				command: "/mryh difficult @s 3"
+				elevate_perms: true
+				id: "161169508F64183B"
+				title: "不可轻易陷入绝境之中"
+				type: "command"
+			}]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				id: "2FDC62372E8744C4"
+				title: "绝境"
+				type: "checkmark"
+			}]
+			x: -8.160000000000002d
+			y: -5.760000000000001d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1B514284E240E24C"]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "32AD1288A43D7BD2"
+			rewards: [{
+				command: "/mryh difficult @s 4"
+				elevate_perms: true
+				id: "1D18BB9A85228B8B"
+				title: "万物归于虚无"
+				type: "command"
+			}]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				id: "296107E273721B49"
+				title: "湮灭"
+				type: "checkmark"
+			}]
+			x: -5.280000000000001d
+			y: -5.760000000000001d
+		}
+		{
+			description: [
+				"&a1.出生点附近搜索"
+				"&b2.图书馆搜索自然指南针，医院获取防化服"
+				"&63.荒地探索实验室"
+				"&94.失落维度刷孢子"
+				"&d5.发展科技制作装备"
+				"&c6.进入末地，尝试终结末日"
+				"&f后期如果无聊，尝试去搜集十六颗创世之匙，或者制作外骨骼套装"
+			]
+			icon: "artifacts:villager_hat"
+			id: "5FEE8DE18082FECF"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "2EF1E1DA990626BF"
+				type: "checkmark"
+			}]
+			title: "新手向-新版本流程"
+			x: -18.0d
+			y: 4.5d
+		}
+		{
+			description: ["按G调整开火模式，就正常了"]
+			icon: "tacz:gun_smith_table"
+			id: "5D073A04275D4A17"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "4CE2FB960B55A403"
+				title: "未知开火模式"
+				type: "checkmark"
+			}]
+			x: -16.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"当前是暂时无法解决"
+				"所以在每次进入游戏时，会赠送三个经验瓶，来恢复血量"
+				"没错，&e吸取经验会恢复正常"
+				"&l&b或者尝试进入到MRYH文件夹内，进入defaultconfigs文件夹，删除solcarrot-server.toml文件解决。"
+			]
+			icon: "scalinghealth:heart_crystal"
+			id: "6DBEC43B97825A64"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "5924C748F50F4B7E"
+				title: "关于开局血量一点的异常"
+				type: "checkmark"
+			}]
+			x: -13.500000000000002d
+			y: 4.5d
+		}
+		{
+			description: [
+				""
+				"一般来说&a不影响游戏正常进行&f，&e大多数情况下&f都是因为&d战利品或者建筑生成出了点问题&f，将会在以后版本修复"
+			]
+			icon: "minecraft:tnt"
+			id: "77CD8D9DA8B31C5F"
+			shape: "square"
+			size: 1.5d
+			subtitle: "&cThere was an error generating a chunk. See log for details!"
+			tasks: [{
+				id: "70D6A7980D0FA708"
+				title: "CDU获取"
+				type: "checkmark"
+			}]
+			title: "聊天栏为什么显示红色错误"
+			x: -4.350000000000001d
+			y: 4.5d
+		}
+		{
+			description: [
+				"&l&b修改城市预设要去MRYH文件夹内寻找【defaultconfig】文件夹删掉失落城市预设【lostcities-server.toml】文件。"
+				"不需要担心没有建筑，原版内容已经修改，依旧可以正常刷新。"
+			]
+			icon: "minecraft:smooth_stone"
+			id: "6D6A6BA2DD10D5F1"
+			shape: "square"
+			size: 1.5d
+			subtitle: "更改城市预设，需要动游戏文件"
+			tasks: [{
+				id: "311B83DE83D371CF"
+				title: "CDU获取"
+				type: "checkmark"
+			}]
+			title: "全城市怎么办"
+			x: -12.000000000000002d
+			y: 4.5d
+		}
+		{
+			description: [
+				""
+				"&aAlt+Y&f打开模组配置界面，如果需要取消渲染ysm摸些，点击&d扳手形状&f的按钮进行设置"
+			]
+			icon: "minecraft:writable_book"
+			id: "668F13480B15241B"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "7F75050E7422BEDF"
+				type: "checkmark"
+			}]
+			title: "YSM皮肤如何更改？"
+			x: -18.0d
+			y: 6.6000000000000005d
+		}
+		{
+			description: [
+				""
+				"在其他条件一致的情况下，寻找特殊建筑，将会获得更加珍贵的战利品。"
+				"比如，辐射区域的&d监狱、军事研究所&f。"
+				"比如，常规区域的&e警察局、银行等"
+			]
+			icon: "minecraft:writable_book"
+			id: "4CFB3339FB988827"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "4CCD8093C4D4F88F"
+				type: "checkmark"
+			}]
+			title: "物资哪些建筑更好？"
+			x: -16.5d
+			y: 6.6000000000000005d
+		}
+		{
+			description: [
+				""
+				"当前版本与上一版本一样，可通过寻找一种&d地下要塞的结构&f，在&a箱子&f里寻找头颅"
+			]
+			icon: "minecraft:writable_book"
+			id: "2E3ACDA005A9B012"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "0278A6C5F52CA6AD"
+				type: "checkmark"
+			}]
+			title: "头颅去哪里找？"
+			x: -15.0d
+			y: 6.6d
+		}
+		{
+			description: [
+				""
+				"旧版本的&d流血条会直接代码杀&f，流血条清空后就无法救援。"
+				"但是新版本的流血系统是&e百分比扣血，容错大大增加"
+			]
+			icon: "minecraft:writable_book"
+			id: "0BADB7D18AE85951"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "2EF99186B6675B8F"
+				type: "checkmark"
+			}]
+			title: "队友为什么无法救援就直接死亡了？"
+			x: -13.5d
+			y: 6.6d
+		}
+		{
+			description: [
+				""
+				"在旧版本的情况下，选择采用&a高伤高频的攻击方式&f"
+				"在新版本的情况下，可以使用&e狙击枪进行附魔冷冻射击战术&f，来应对&6真菌的限伤"
+			]
+			icon: "minecraft:writable_book"
+			id: "693ABD6252D52D5F"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "742A71B3063D4044"
+				type: "checkmark"
+			}]
+			title: "真菌怪物该怎么打？"
+			x: -12.0d
+			y: 6.6d
+		}
+		{
+			description: [
+				""
+				"后续会在FTB简单陈列一些&a特殊建筑的图像信息&f，&d当前版本可以在频道&f&e查看精品帖子&f来对照查看"
+			]
+			icon: "minecraft:writable_book"
+			id: "2ED5440DB79CE703"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "724DB0BC77960874"
+				type: "checkmark"
+			}]
+			title: "我该如何知道建筑的外观？"
+			x: -10.350000000000001d
+			y: 6.6000000000000005d
+		}
+		{
+			description: [
+				""
+				"许可有三种获取方式"
+				"&a第一种是剧情任务主线解锁购买获得"
+				"&d第二种是通过天数与枪械之匙在商店进行兑换"
+				"&e第三种是通过图书馆在一定难度与幸运条件下搜索获取"
+			]
+			icon: "minecraft:writable_book"
+			id: "2C4804982E6BFC8E"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "6E07849C75318F67"
+				type: "checkmark"
+			}]
+			title: "各种许可怎么获得？"
+			x: -8.850000000000001d
+			y: 6.6000000000000005d
+		}
+		{
+			description: [
+				""
+				"当&a第一次创建世界时卡住100%&f是&e正在加成城市内容，耐心等待即可&f"
+				"当你&a并非第一次在启动游戏后&f，进入存档，那么可能触发了模组提前加载的情况，导致存档卡在100%无法进入，这时候建议&d关掉客户端，重新登录"
+			]
+			icon: "minecraft:writable_book"
+			id: "77B4BA83663DB47A"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "32E068927D6382F6"
+				type: "checkmark"
+			}]
+			title: "为什么世界删除不掉？进度卡100%？"
+			x: -7.3500000000000005d
+			y: 6.6000000000000005d
+		}
+		{
+			description: [
+				""
+				"据多次观测，其不生效可能与电脑环境有关"
+				"这里给出一种解决方法"
+				"在确保有&a管理员权限&f的情况下，输入"
+				"/advancement grant 玩家名字 only minecraft:survive/survive系列"
+			]
+			icon: "minecraft:writable_book"
+			id: "5A97F137B115B692"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "787E02A3AEAAD79D"
+				type: "checkmark"
+			}]
+			title: "末日登演等时间成就没有触发"
+			x: -5.8500000000000005d
+			y: 6.6000000000000005d
+		}
+		{
+			description: [
+				""
+				"按e打开背包，人物框右上角一个剑一样的标志，点进去后，就能看见当前属性"
+			]
+			icon: "minecraft:writable_book"
+			id: "60EA3FE879D8CC85"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "1FCD7CB52A0D238B"
+				type: "checkmark"
+			}]
+			title: "怎么查看当前属性和能力？"
+			x: -4.3500000000000005d
+			y: 6.6000000000000005d
+		}
+	]
+	title: "&e新手引导（必看）"
+}

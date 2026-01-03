@@ -1,0 +1,2786 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "24345EA8087E9523"
+	group: "17E387F90B228EC1"
+	id: "24345EA8087E9523"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			dependencies: ["65E6800D8AA4BF3B"]
+			description: ["&f你好幸存者，我是回收商寒逆拔。如果你有多余的物资可以来我这售卖，童叟无欺价格公道!嗯？收这些材料拿去干嘛？这个嘛……就不要多问了"]
+			icon: "apocalypsenow:trashblue"
+			id: "7803ED0B372AF256"
+			ignore_reward_blocking: true
+			size: 1.5d
+			subtitle: "【很多任务都是一次性的，单次高报酬,因为村民兑换的情况，杂物也是一次性兑换，避免倒卖的资源导致的过于溢出】"
+			tasks: [{
+				id: "40B37564CB30D77F"
+				type: "checkmark"
+			}]
+			title: "&b回收商"
+			x: -7.500000000000001d
+			y: 1.8000000000000003d
+		}
+		{
+			can_repeat: false
+			dependencies: ["7803ED0B372AF256"]
+			icon: "minecraft:copper_ingot"
+			id: "6C0B0485737343C1"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "0082221C92FC092C"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "4F75D70380395C02"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			title: "&f铜回收I"
+			x: -4.7d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: ["7803ED0B372AF256"]
+			icon: "minecraft:coal"
+			id: "039C9BD39161CB62"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "49646319454F3815"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "73F1570CDB5049A0"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			title: "&f煤炭回收I"
+			x: -4.7d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: ["7803ED0B372AF256"]
+			icon: "minecraft:iron_ingot"
+			id: "1B2E89CAAEF197DE"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "088C7685EAE38356"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "775180452A2E085D"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "&f铁回收I"
+			x: -4.7d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: ["7803ED0B372AF256"]
+			icon: "minecraft:gold_ingot"
+			id: "11C3B18AC4C416EA"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "67A5618F7D585C92"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5B15259A453D20BC"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			title: "&f金回收I"
+			x: -4.7d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: ["7803ED0B372AF256"]
+			icon: "minecraft:diamond"
+			id: "66E85177FC6DCC2B"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "6721EE6AFB00A43E"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "0195FEF3CA752D14"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "&f钻石回收I"
+			x: -4.7d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: ["7803ED0B372AF256"]
+			icon: "minecraft:emerald"
+			id: "34F8F5ABE7AD8AE1"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "7FDA6C3EEF6E446A"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "126E9C4E022349BD"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "&f绿宝石回收I"
+			x: -4.7d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: ["7803ED0B372AF256"]
+			id: "4B802045704C0996"
+			ignore_reward_blocking: true
+			rewards: [{
+				count: 4
+				id: "085AFF0778506B7B"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "11598B89A0048E2C"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			title: "&f青金石回收I"
+			x: -4.7d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+			]
+			icon: "minecraft:copper_ingot"
+			id: "71E79E72D4DF0B0B"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "22FEFECEF517B00C"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "19A2D1F8759CF6C2"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			title: "&f铜回收II"
+			x: -3.7d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+			]
+			icon: "minecraft:iron_ingot"
+			id: "4CF5738CABB79FAE"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 16
+				id: "788FCDDAC7137F1F"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "4AEB0B049278C250"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "&f铁回收II"
+			x: -3.7d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+			]
+			icon: "minecraft:gold_ingot"
+			id: "5B29BC643456C304"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 24
+				id: "5EE3D88DA5694DDE"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "7C2DFD00252B5224"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			title: "&f金回收II"
+			x: -3.7d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+			]
+			icon: "minecraft:diamond"
+			id: "487E38C87784840B"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 48
+				id: "47F0FE1ACC704C17"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "751DB96DB506C028"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "&f钻石回收II"
+			x: -3.7d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+			]
+			icon: "minecraft:emerald"
+			id: "4ED3FC566203D6EB"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 48
+				id: "024BB86EA1702CAC"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "09D846DF58DC06BC"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "&f绿宝石回收II"
+			x: -3.7d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+			]
+			icon: "minecraft:coal"
+			id: "7B464A50A5747455"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "217322FE1162002B"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "3C1EAA0D57A822A9"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			title: "&f煤炭回收II"
+			x: -3.7d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+			]
+			id: "33A80E7F02ACF003"
+			ignore_reward_blocking: true
+			rewards: [{
+				count: 8
+				id: "5411355396A395C9"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "51D41E9C98103246"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			title: "&f青金石回收II"
+			x: -3.7d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			icon: "minecraft:copper_block"
+			id: "5C6AEB01D3A2AC05"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "42136F7C5A36E56B"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "40B906F109D401B6"
+				item: "minecraft:copper_block"
+				type: "item"
+			}]
+			title: "&a铜回收III"
+			x: -2.7d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			icon: "minecraft:iron_block"
+			id: "227D8D3E5CE24D1C"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "089523B29E65E9CC"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "72B44AF2164751EB"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			title: "&a铁回收III"
+			x: -2.7d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			icon: "minecraft:gold_block"
+			id: "5B1F1B8B28DA1EF2"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "062E6F3E30631CE3"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "051AEB7D23D214F2"
+				item: "minecraft:gold_block"
+				type: "item"
+			}]
+			title: "&a金回收III"
+			x: -2.7d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			icon: "minecraft:diamond_block"
+			id: "70EFBF7976DC3F22"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 48
+				id: "25EBB830A824BC8B"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "4EE35BE24EFDC08E"
+				item: "minecraft:diamond_block"
+				type: "item"
+			}]
+			title: "&a钻石回收III"
+			x: -2.7d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			icon: "minecraft:emerald_block"
+			id: "2FD0BF84CB0A6540"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 24
+				id: "563AD85403475582"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "7D471A375EAE441D"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			title: "&a绿宝石回收III"
+			x: -2.7d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			icon: "minecraft:coal_block"
+			id: "22C377D55F8001FA"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "11FDE706347C0497"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "6B16D6FBB791F42E"
+				item: "minecraft:coal_block"
+				type: "item"
+			}]
+			title: "&a煤炭回收III"
+			x: -2.7d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "4AA8517709F2DC7B"
+			ignore_reward_blocking: true
+			rewards: [{
+				count: 4
+				id: "4AE2740B0FCB1433"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5E2AA87EC833FA71"
+				item: "minecraft:lapis_block"
+				type: "item"
+			}]
+			title: "&a青金石回收III"
+			x: -2.7d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "1FF3073A59DC0161"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "6132F70D879FF54B"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "6C526DFE1D65892A"
+				item: "minecraft:bone"
+				type: "item"
+			}]
+			title: "&a杂货回收【1】"
+			x: 1.3000000000000005d
+			y: -2.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "343F3079C19835F7"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "31ED8A258592AA6D"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "6EA0CC23A994C523"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			title: "&a杂货回收【2】"
+			x: 1.3000000000000005d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "303A40215133CE9F"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "51AE43DFE6576492"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "2B4E92B8EE1F20F6"
+				item: "minecraft:quartz"
+				type: "item"
+			}]
+			title: "&a杂货回收【3】"
+			x: 1.3000000000000005d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "2F12FCD306115329"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "176E45426188C164"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "6982AE3BF7A05010"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			title: "&a杂货回收【4】"
+			x: 1.3000000000000005d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "40CBA42CCD2530AD"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "602B69481349B395"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "1E007F2E63647B59"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			title: "&a杂货回收【5】"
+			x: 1.3000000000000005d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "7D2EA9BD8505A0CB"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "3A96602D97088EAB"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "08B500D6B7E0AA31"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			title: "&a杂货回收【6】"
+			x: 1.3000000000000005d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "0EC66BBDA978B15A"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "5FEA627054638E27"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				count: 64L
+				id: "1815925285FAF989"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			title: "&a杂货回收【7】"
+			x: 1.3d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "4932FB8CA36B9AE2"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "44848EC2D1B718E3"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "6413D3F6C5F5F200"
+				item: "minecraft:raw_gold"
+				type: "item"
+			}]
+			title: "&a杂货回收【8】"
+			x: 1.3d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "6A7E9EB473751E74"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "1BAA9295017B9284"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "68394861E0FC1287"
+				item: "minecraft:raw_copper"
+				type: "item"
+			}]
+			title: "&a杂货回收【9】"
+			x: 1.3d
+			y: 5.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "4C0690647F091389"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "41823594E2150045"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "517CE919AD9C0079"
+				item: "create:zinc_ingot"
+				type: "item"
+			}]
+			title: "&a杂货回收【10】"
+			x: 3.500000000000001d
+			y: -2.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "56BBF7255F349891"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "6783795B324C34A3"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "6052A882EA3D690A"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			title: "&a杂货回收【11】"
+			x: 3.500000000000001d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "2577B22031C07840"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "322162C397A780EC"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "1155FB920195739A"
+				item: "minecraft:egg"
+				type: "item"
+			}]
+			title: "&a杂货回收【12】"
+			x: 3.500000000000001d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "11EDD03513268A3C"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "31B2066CF95E7708"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "663FE42C9D40CE23"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "&a杂货回收【13】"
+			x: 3.5d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "403ABF3D8E63FEF6"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 20
+				id: "5160D0534D97D14A"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "41AF04613E2BF1A5"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			title: "&a杂货回收【14】"
+			x: 3.5d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "1DC41141D777901A"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "45EB6B183C8AC08B"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "03508671B3BAE4EA"
+				item: "minecraft:brick"
+				type: "item"
+			}]
+			title: "&a杂货回收【15】"
+			x: 3.5d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "2CD4C6EAE744890C"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "6A4E6ACE9956D608"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "2E3EB60CEEF93FAA"
+				item: "zombie_extreme:ignot_bronze"
+				type: "item"
+			}]
+			title: "&a杂货回收【16】"
+			x: 3.5d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "28D47CA11B4B9F87"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "5C7DD5EF7BAB43F1"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "4F56F8D923AD8972"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			title: "&a杂货回收【17】"
+			x: 3.5d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "030325D0592EB577"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "009E65681B4F7B11"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "3852E3892EE16E54"
+				item: "zombie_extreme:ignotlead"
+				type: "item"
+			}]
+			title: "&a杂货回收【18】"
+			x: 3.5d
+			y: 5.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "58031EF16E2BD653"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "5888A94E48D5B621"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "3A9C7F5B7A41B326"
+				item: "minecraft:copper_block"
+				type: "item"
+			}]
+			title: "&e铜回收IV"
+			x: -1.6d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "486E2A4401521536"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 16
+				id: "5CFD95ABE746E982"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "673E9617F896DDFE"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			title: "&e铁回收IV"
+			x: -1.6d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "6E6D1FC29B7762F8"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 24
+				id: "439CC9EB06BFDF2B"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "285A548D47DDDBAC"
+				item: "minecraft:gold_block"
+				type: "item"
+			}]
+			title: "&e黄金回收IV"
+			x: -1.6d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "00260ECFC4A2EDDD"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 96
+				id: "70A0D4C33FF3DC8F"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "12C1CEA9D7EAC587"
+				item: "minecraft:diamond_block"
+				type: "item"
+			}]
+			title: "&e钻石回收IV"
+			x: -1.6d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "19C3524D3C173C3C"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 48
+				id: "6BCD125402BCD61C"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 32L
+				id: "4F985397D33BA87A"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			title: "&e绿宝石回收IV"
+			x: -1.6d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "77D4D480F638FBE7"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "487127E7F9481AE4"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "0FEB8EF475374E95"
+				item: "minecraft:coal_block"
+				type: "item"
+			}]
+			title: "&e煤炭回收IV"
+			x: -1.6d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "6CA50153D614404D"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "12AB4C05C8C164AC"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "18E532BDDDFD7E81"
+				item: "minecraft:lapis_block"
+				type: "item"
+			}]
+			title: "&e青金石回收IV"
+			x: -1.6d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "627FD60FFF1E306F"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "08C9528F844274D4"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "1A283977E7F63413"
+				item: "spore:mutated_fiber"
+				type: "item"
+			}]
+			title: "&e食材回收【1】"
+			x: 6.4d
+			y: -2.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "38DC1A9348AD91DD"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "5C9322B4CF399AE3"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5F301154F6FA5F58"
+				item: "spore:claw_fragment"
+				type: "item"
+			}]
+			title: "&e食材回收【2】"
+			x: 6.4d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "109702BB772F46E5"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "42831650183EA60B"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "34689E1D0B2F9D3F"
+				item: "spore:nerves"
+				type: "item"
+			}]
+			title: "&e食材回收【3】"
+			x: 6.4d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "0167CDB503CEFA96"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "6A11B189C72CD253"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "556A1B5FE85D26B4"
+				item: "spore:armor_fragment"
+				type: "item"
+			}]
+			title: "&e食材回收【4】"
+			x: 6.4d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "1478E2F372514178"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "602618EA4B0DE55F"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "49FE3B09DC7B2F8B"
+				item: "spore:sickle_fragment"
+				type: "item"
+			}]
+			title: "&e食材回收【5】"
+			x: 6.4d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "6EE3D1BB013981B9"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "1B2BE9FA5797166F"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "3272B191B2CBFBEA"
+				item: "spore:tendons"
+				type: "item"
+			}]
+			title: "&e食材回收【6】"
+			x: 6.4d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "63D9EED474D88408"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "56A8FBB9AAAA4DF9"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "00C1D187C71722EE"
+				item: "spore:alveolic_sack"
+				type: "item"
+			}]
+			title: "&e食材回收【7】"
+			x: 6.4d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "0738F0D513B7677B"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "4DB74BF2E2ED2335"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "7F051848FD9D7B4D"
+				item: "spore:wing_membrane"
+				type: "item"
+			}]
+			title: "&e食材回收【8】"
+			x: 6.4d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "485A22FEC3AF88A6"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "23D0AFEE0EC65E6F"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "11D4614DCAA963EE"
+				item: "spore:innards"
+				type: "item"
+			}]
+			title: "&e食材回收【9】"
+			x: 6.4d
+			y: 5.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "7D91DFF7783E7EC8"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "29C7A7B21D2A8950"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "25DAC88BC75AC65B"
+				item: "spore:altered_spleen"
+				type: "item"
+			}]
+			title: "&e食材回收【10】"
+			x: 7.4d
+			y: -2.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "6C7A007AFA6E6056"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "45BAE4CF1D00155B"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "1A142A812817B9B0"
+				item: "spore:fleshy_claw"
+				type: "item"
+			}]
+			title: "&e食材回收【11】"
+			x: 7.4d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "00B82E4B8686EB72"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "5DE10C45A3DEA3BF"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "510BD960B715CAF5"
+				item: "spore:hardened_bind"
+				type: "item"
+			}]
+			title: "&e食材回收【12】"
+			x: 7.4d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "1AA9BF14F6C26452"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "6A3C8531F0722056"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "1320732B9E306316"
+				item: "spore:spine_fragment"
+				type: "item"
+			}]
+			title: "&e食材回收【13】"
+			x: 7.4d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "6E18874066C0047B"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "0398483B84D5FC3F"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "4EEEA61F235CC3D3"
+				item: "spore:fleshy_bone"
+				type: "item"
+			}]
+			title: "&e食材回收【14】"
+			x: 7.4d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "7A65D044601089C6"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "2CC316A3A08F74A0"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "326A39996DFFDFC1"
+				item: "spore:claw"
+				type: "item"
+			}]
+			title: "&e食材回收【15】"
+			x: 7.4d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "5C895F4D5EC24A68"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 30
+				id: "2A501945FAFAE34D"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5805D3F3FCB3116A"
+				item: "spore:cerebrum"
+				type: "item"
+			}]
+			title: "&e食材回收【16】"
+			x: 7.4d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "7BB377F64CA5054A"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "048F1D05DB4063A7"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "26DEB5F08E468ADD"
+				item: "spore:armor_plate"
+				type: "item"
+			}]
+			title: "&e食材回收【17】"
+			x: 7.4d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "775D218798874633"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 20
+				id: "248B41E0F30FFBCD"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "08A895E0B576C8CE"
+				item: "spore:living_core"
+				type: "item"
+			}]
+			title: "&e食材回收【18】"
+			x: 7.4d
+			y: 5.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"627FD60FFF1E306F"
+				"38DC1A9348AD91DD"
+				"109702BB772F46E5"
+				"0167CDB503CEFA96"
+				"1478E2F372514178"
+				"6EE3D1BB013981B9"
+				"63D9EED474D88408"
+				"0738F0D513B7677B"
+				"485A22FEC3AF88A6"
+				"7D91DFF7783E7EC8"
+				"6C7A007AFA6E6056"
+				"00B82E4B8686EB72"
+				"1AA9BF14F6C26452"
+				"6E18874066C0047B"
+				"7A65D044601089C6"
+				"5C895F4D5EC24A68"
+				"7BB377F64CA5054A"
+				"775D218798874633"
+				"77D4D480F638FBE7"
+				"19C3524D3C173C3C"
+				"00260ECFC4A2EDDD"
+				"486E2A4401521536"
+				"58031EF16E2BD653"
+				"6CA50153D614404D"
+				"6E6D1FC29B7762F8"
+			]
+			icon: "apocalypsenow:trash"
+			id: "767B6AE278718ED4"
+			ignore_reward_blocking: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15DFEBB4A133ACE9"
+				table_id: 7322480117902472059L
+				team_reward: true
+				type: "choice"
+			}]
+			subtitle: "&f感谢你提供的这些物资，作为回报这些东西请你收下。后续我不会再收物资了，不过如果你有&c上好的食材&f请务必卖给我"
+			tasks: [{
+				id: "5D5BCF923B3DE799"
+				type: "checkmark"
+			}]
+			title: "&c回收商的谢礼"
+			x: 8.799999999999999d
+			y: 1.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "16DFAD5BD04A0799"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "760D144F56670234"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "71642A421DA49B81"
+				item: "spore:roasted_heart_kebab"
+				type: "item"
+			}]
+			title: "&e好吃的【1】"
+			x: 10.399999999999999d
+			y: -2.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "6B378D0277E4B96E"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "3A79BDB3EB7FEA8C"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "6A13E2367EC2285B"
+				item: "spore:roasted_tumor"
+				type: "item"
+			}]
+			title: "&e好吃的【2】"
+			x: 10.399999999999999d
+			y: -1.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "472DC9533A9073C6"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "02A579C9050BE361"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "7F9543C16850ACDB"
+				item: "spore:fiber_stew"
+				type: "item"
+			}]
+			title: "&e好吃的【3】"
+			x: 10.399999999999999d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "76632731DAF6C5D1"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "21592911EF6F509E"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "120219175A81BB5D"
+				item: "spore:fried_wing_membrane"
+				type: "item"
+			}]
+			title: "&e吃好的【4】"
+			x: 10.399999999999999d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "0BAAEAC38D7E4952"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "567A3D5046C0C32B"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "1C4DF65D43F8FC5B"
+				item: "spore:milky_sack"
+				type: "item"
+			}]
+			title: "&e的好吃【5】"
+			x: 10.399999999999999d
+			y: 1.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "64AB048DA3B0B8F5"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "28455A59F6379A5D"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "2E5FCF4294C1A8E3"
+				item: "spore:sausage"
+				type: "item"
+			}]
+			title: "&e吃的好【6】"
+			x: 10.399999999999999d
+			y: 2.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "290EA3107EE6341D"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "40379E63AB7CBF44"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "0B400D64BD4A1077"
+				item: "spore:brain_noodles"
+				type: "item"
+			}]
+			title: "&e的吃好【7】"
+			x: 10.399999999999999d
+			y: 3.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "413F3D6C37F9DC3A"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "446CEF8B2F9A8783"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "6A5BF27FFA88C214"
+				item: "spore:vigil_eye_soup"
+				type: "item"
+			}]
+			title: "&e吃好的【8】"
+			x: 10.399999999999999d
+			y: 4.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["767B6AE278718ED4"]
+			id: "0170856C289B1371"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "2FB03740745ADD04"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "4FFEB0FBFA3150AC"
+				item: "spore:fungal_burger"
+				type: "item"
+			}]
+			title: "&e好吃的【9】"
+			x: 10.399999999999999d
+			y: 5.9d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "558C03EB0BC67D95"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "7E4DD9F9F45946D9"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "5843A097E7DE1EF2"
+				item: "minecraft:copper_block"
+				type: "item"
+			}]
+			title: "&e铜回收（最终阶段）"
+			x: -0.5999999999999996d
+			y: -1.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "5E83E5522426C496"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "4B06200F0F4AC83D"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "40CCCE18D9B349F2"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			title: "&e铁回收（最终阶段）"
+			x: -0.5999999999999996d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "77AAA60D54DE5791"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "4B272CD84EFEA6FC"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "2AE6EB514B800085"
+				item: "minecraft:gold_block"
+				type: "item"
+			}]
+			title: "&e黄金回收（最终阶段）"
+			x: -0.5999999999999996d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "6DF47A967295B404"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "023C2B946C42A119"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "1AFAE6DB0AB3FB38"
+				item: "minecraft:diamond_block"
+				type: "item"
+			}]
+			title: "&e钻石回收（最终阶段）"
+			x: -0.5999999999999996d
+			y: 1.9d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "2A525EC2FFFE9534"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 12
+				id: "7D8227B7FF60FC24"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "5ED41B6F820C3224"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			title: "&e绿宝石回收（最终阶段）"
+			x: -0.5999999999999996d
+			y: 2.9d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "51469E78EEDFE7E4"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "40D32B71A9DD6D19"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "7807ED525499F691"
+				item: "minecraft:coal_block"
+				type: "item"
+			}]
+			title: "&e煤炭回收（最终阶段）"
+			x: -0.5999999999999996d
+			y: 3.9d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+			]
+			id: "1883A2510169D12E"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "53AD6572283758C1"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "20CB820702D79515"
+				item: "minecraft:lapis_block"
+				type: "item"
+			}]
+			title: "&e青金石回收（最终阶段）"
+			x: -0.5999999999999996d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "55AEB7A6528CE728"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "3CCF0A9606117A80"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "1D30F55847936FB2"
+				item: "minecraft:bone"
+				type: "item"
+			}]
+			title: "&a杂货回收【1】V2"
+			x: 2.2d
+			y: -2.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "0D2F98A0C21D653B"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "6B9680CD0DB6CF9E"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "166BE67EF52B5258"
+				item: "minecraft:bone_meal"
+				type: "item"
+			}]
+			title: "&a杂货回收【2】V2"
+			x: 2.2d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "1EC1B3DC2AF24D85"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "0FE7B2B563DF042F"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "6E1EA7DB1CC3861D"
+				item: "minecraft:quartz"
+				type: "item"
+			}]
+			title: "&a杂货回收【3】V2"
+			x: 2.2d
+			y: -0.10000000000000009d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "49905C83C72DCCEB"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "3DE68B56ADC505BE"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "39A31B7C8BFA58DB"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			title: "&a杂货回收【4】V2"
+			x: 2.2d
+			y: 0.8999999999999999d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "39CBC8EBFC9AA388"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "428FA42CE6FFC874"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "3727467212AB5E25"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			title: "&a杂货回收【5】V2"
+			x: 2.2d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "28225E5DE2B6A2DC"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "1F2A026FB4791C4D"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "476AB060EFC914D3"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			title: "&a杂货回收【6】V2"
+			x: 2.2d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "616AB451BECD0301"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "2BC1BD54C9A97300"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				count: 128L
+				id: "0FD128AF9D2C9212"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			title: "&a杂货回收【7】V2"
+			x: 2.2d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "61D2BEBB83D9A0C4"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "1A76FCDFCA0A232F"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "704786ACAA89CF75"
+				item: "minecraft:raw_gold"
+				type: "item"
+			}]
+			title: "&a杂货回收【8】V2"
+			x: 2.2d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "454C4E21B800B782"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				id: "4B8A454753B71874"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "09B61EF7A7F10543"
+				item: "minecraft:raw_copper"
+				type: "item"
+			}]
+			title: "&a杂货回收【9】V2"
+			x: 2.2d
+			y: 5.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "45B9A369998AA0E2"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "4C562EF2C38818E7"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "47AB56DC49F66EB1"
+				item: "create:zinc_ingot"
+				type: "item"
+			}]
+			title: "&a杂货回收【10】"
+			x: 4.4d
+			y: -2.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "7E4325872256FFBE"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "171B49F7AEA3E362"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "15C46EB29C0A1D02"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			title: "&a杂货回收【11】V2"
+			x: 4.4d
+			y: -1.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "2ED85F86A936BCED"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 15
+				id: "651519B5A220E957"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "459ABDE6A6FECC20"
+				item: "minecraft:egg"
+				type: "item"
+			}]
+			title: "&a杂货回收【12】V2"
+			x: 4.4d
+			y: -0.1d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "30745D7BF3B1EF3D"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "4579A63AE68B50A6"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "3C975CB990605EF5"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			title: "&a杂货回收【13】V2"
+			x: 4.4d
+			y: 0.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "0E2D812BFB0B758D"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 30
+				id: "4EC334EF91580123"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "1BBBE82377F77852"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			title: "&a杂货回收【14】V2"
+			x: 4.4d
+			y: 1.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "5AD5EFF7AA556CE4"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "63245F9F3240CA95"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "049C358212FBCF1E"
+				item: "minecraft:brick"
+				type: "item"
+			}]
+			title: "&a杂货回收【15】V2"
+			x: 4.4d
+			y: 2.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "6B54BC75554EF315"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 8
+				id: "469EB21F57F0E20A"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "424B5C9C763727D4"
+				item: "zombie_extreme:ignot_bronze"
+				type: "item"
+			}]
+			title: "&a杂货回收【16】V2"
+			x: 4.4d
+			y: 3.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "1BD13CEB8FC70FA2"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "3A2E5780C3AE3C1C"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "402FDF057B2A8566"
+				item: "minecraft:glowstone_dust"
+				type: "item"
+			}]
+			title: "&a杂货回收【17】V2"
+			x: 4.4d
+			y: 4.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"7803ED0B372AF256"
+				"17041EA558F2D510"
+			]
+			id: "3B7A4804E8CD01B8"
+			ignore_reward_blocking: true
+			rewards: [{
+				auto: "enabled"
+				count: 9
+				id: "65515EBB3CF352D3"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "15612A65550A6516"
+				item: "zombie_extreme:ignotlead"
+				type: "item"
+			}]
+			title: "&a杂货回收【18】V2"
+			x: 4.4d
+			y: 5.9d
+		}
+	]
+	title: "回收场"
+}

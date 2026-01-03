@@ -1,0 +1,675 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:quartz_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:gray_terracotta"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:blue_stained_glass"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:sea_lantern"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "m",
+        "block": "minecraft:chiseled_quartz_block"
+      },
+      {
+        "char": "ӧ",
+        "mob": "mryh:mryh_easymobs",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "592s",
+          "x": -206,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -117,
+          "z": 562,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "指",
+        "block": "minecraft:spruce_trapdoor[facing\u003deast,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:white_carpet"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:black_carpet"
+      },
+      {
+        "char": "ө",
+        "block": "minecraft:oak_log[axis\u003dy]"
+      },
+      {
+        "char": "Ѝ",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:oak_crate[open\u003dfalse]",
+        "tag": {
+          "x": -179,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -68,
+          "Items": [],
+          "z": 562,
+          "id": "refurbished_furniture:crate"
+        }
+      },
+      {
+        "char": "修",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dcorner_left]"
+      },
+      {
+        "char": "放",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dmiddle]"
+      },
+      {
+        "char": "务",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dright]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:gray_carpet"
+      },
+      {
+        "char": "球",
+        "block": "minecraft:spruce_trapdoor[facing\u003dsouth,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "院",
+        "block": "refurbished_furniture:white_sofa[facing\u003dwest,shape\u003dright]"
+      },
+      {
+        "char": "星",
+        "block": "refurbished_furniture:birch_table[east\u003dfalse,north\u003dfalse,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "连",
+        "block": "refurbished_furniture:white_sofa[facing\u003dwest,shape\u003dmiddle]"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:light_gray_carpet"
+      },
+      {
+        "char": "喔",
+        "block": "refurbished_furniture:white_sofa[facing\u003dwest,shape\u003dleft]"
+      },
+      {
+        "char": "级",
+        "block": "refurbished_furniture:birch_table[east\u003dtrue,north\u003dfalse,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "哈",
+        "block": "refurbished_furniture:birch_table[east\u003dtrue,north\u003dfalse,south\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "假",
+        "block": "minecraft:acacia_door[facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "说",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:oak_storage_cabinet[facing\u003dsouth,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "x": -182,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -69,
+          "Items": [],
+          "z": 580,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "h",
+        "block": "minecraft:white_stained_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "雄",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:light_freezer[facing\u003dsouth,open\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "MaxProcessTime": 0,
+          "ProcessTime": 0,
+          "Enabled": "0b",
+          "NodePos": "-53601189523555L",
+          "Energy": 0,
+          "x": -195,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -99,
+          "Items": [],
+          "z": 568,
+          "id": "refurbished_furniture:freezer",
+          "Powered": "0b"
+        }
+      },
+      {
+        "char": "万",
+        "block": "minecraft:quartz_stairs[facing\u003dsouth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "整",
+        "block": "refurbished_furniture:birch_kitchen_sink[facing\u003dsouth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": -193,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -69,
+          "z": 568,
+          "id": "refurbished_furniture:kitchen_sink"
+        }
+      },
+      {
+        "char": "乐",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003ddefault]"
+      },
+      {
+        "char": "Ө",
+        "block": "minecraft:oak_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "处",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:oak_storage_cabinet[facing\u003dsouth,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "x": -204,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -111,
+          "Items": [],
+          "z": 580,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "Ґ",
+        "block": "minecraft:white_stained_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "Ғ",
+        "block": "minecraft:light_gray_terracotta"
+      },
+      {
+        "char": "他",
+        "block": "minecraft:blue_carpet"
+      },
+      {
+        "char": "Ҏ",
+        "block": "minecraft:quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "钱",
+        "block": "refurbished_furniture:birch_basin[facing\u003dnorth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": -193,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -123,
+          "z": 571,
+          "id": "refurbished_furniture:basin"
+        }
+      },
+      {
+        "char": "第",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:oak_storage_cabinet[facing\u003dnorth,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "x": -206,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -87,
+          "Items": [],
+          "z": 572,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "於",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:oak_storage_cabinet[facing\u003dnorth,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "x": -204,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -69,
+          "Items": [],
+          "z": 586,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "ґ",
+        "block": "minecraft:white_stained_glass_pane[east\u003dfalse,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "孩",
+        "block": "refurbished_furniture:white_toilet[facing\u003dwest]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": -197,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -81,
+          "z": 572,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "非",
+        "block": "minecraft:light_blue_carpet"
+      },
+      {
+        "char": "门",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "本",
+        "block": "refurbished_furniture:white_sofa[facing\u003dsouth,shape\u003ddefault]"
+      },
+      {
+        "char": "底",
+        "loot": "mryh:loot_apartment",
+        "block": "minecraft:barrel[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "x": -197,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -69,
+          "Items": [],
+          "z": 573,
+          "id": "minecraft:barrel"
+        }
+      },
+      {
+        "char": "究",
+        "block": "apocalypsenow:trash_bin",
+        "tag": {
+          "x": -207,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -111,
+          "Items": [],
+          "z": 578,
+          "id": "apocalypsenow:trash_bin"
+        }
+      },
+      {
+        "char": "儿",
+        "block": "minecraft:birch_door[facing\u003dnorth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "那",
+        "block": "minecraft:spruce_trapdoor[facing\u003dnorth,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "六",
+        "block": "minecraft:spruce_trapdoor[facing\u003deast,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "看",
+        "block": "minecraft:oak_leaves[distance\u003d1,persistent\u003dtrue,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "约",
+        "block": "minecraft:acacia_door[facing\u003deast,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "性",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "棒",
+        "block": "refurbished_furniture:light_fridge[facing\u003dsouth,open\u003dfalse]",
+        "tag": {
+          "x": -195,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -68,
+          "Items": [],
+          "z": 568,
+          "id": "refurbished_furniture:fridge"
+        }
+      },
+      {
+        "char": "器",
+        "block": "minecraft:oak_trapdoor[facing\u003dnorth,half\u003dtop,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "特",
+        "block": "minecraft:potted_oak_sapling"
+      },
+      {
+        "char": "结",
+        "block": "refurbished_furniture:computer[facing\u003dsouth,powered\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "NodePos": "-49752898777168L",
+          "x": -181,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -80,
+          "z": 580,
+          "id": "refurbished_furniture:computer"
+        }
+      },
+      {
+        "char": "生",
+        "block": "minecraft:light_gray_stained_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ғ",
+        "block": "minecraft:light_gray_stained_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "问",
+        "block": "minecraft:light_gray_stained_glass_pane[east\u003dfalse,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "试",
+        "block": "minecraft:potted_birch_sapling"
+      },
+      {
+        "char": "网",
+        "block": "refurbished_furniture:computer[facing\u003dnorth,powered\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "NodePos": "-56349968535638L",
+          "x": -205,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -86,
+          "z": 582,
+          "id": "refurbished_furniture:computer"
+        }
+      },
+      {
+        "char": "曾",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "线",
+        "block": "minecraft:birch_door[facing\u003dnorth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "提",
+        "block": "minecraft:oak_leaves[distance\u003d2,persistent\u003dtrue,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "哪",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:birch_kitchen_storage_cabinet[facing\u003dsouth,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "x": -196,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -67,
+          "Items": [],
+          "z": 568,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "影",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:birch_kitchen_storage_cabinet[facing\u003dsouth,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "x": -189,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -109,
+          "Items": [],
+          "z": 568,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "报",
+        "block": "minecraft:polished_andesite_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "画",
+        "block": "minecraft:stone_brick_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "需",
+        "block": "minecraft:light_blue_wall_banner[facing\u003dsouth]",
+        "tag": {
+          "x": -193,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -91,
+          "z": 571,
+          "id": "minecraft:banner"
+        }
+      },
+      {
+        "char": "讲",
+        "block": "minecraft:stone_brick_wall[east\u003dnone,north\u003dnone,south\u003dtall,up\u003dtrue,waterlogged\u003dfalse,west\u003dnone]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "jbaccabacccccccc",
+      "baaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caanaaaanaaaanaa",
+      "aaaaaaaaaaaaaaaa",
+      "baaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaadddddd",
+      "caanaaaanadmmdmm",
+      "caaaaaaaaadmnmmn",
+      "caaaaaaaaadmmdmm",
+      "caaaaaaaaadddddm",
+      "caaaaaaaaaaaaaaa"
+    ],
+    [
+      "                ",
+      "jbaccabacccccccc",
+      "baaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caanaaaanaaaanaa",
+      "aaaaaaaaaaaaaaaa",
+      "baaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaadddddd",
+      "caanaaaanadmmdmm",
+      "caaaaaaaaadmnmmn",
+      "caaaaaaaaadmmdmm",
+      "caaaaaaaaadddddm",
+      "caaaaaaaaaaaaaaa"
+    ],
+    [
+      "                ",
+      "jbaccabacccccccc",
+      "bӧ指eefөfЍЍb修放务kө",
+      "a球院eefffЍ星b连kkkl",
+      "ce连e星fffffb喔k级哈哈",
+      "ck喔kklllll假eeeef",
+      "akkk说lllllbeeeef",
+      "bbbbbbblllb     ",
+      "a     hlllbЍ 雄万整",
+      "c  乐  hfffbbbbbb",
+      "c 说Ө处 Ґfffdddddd",
+      "c ҒҒҒ  fffd 他dҎ钱",
+      "c 第Ө於 ґfffd孩非门他非",
+      "c  本  hfffd底ӧd他他",
+      "c究    hlllddddd儿",
+      "ckkkk那bllleeeeee"
+    ],
+    [
+      "                ",
+      "jbaccabacccccccc",
+      "b六    看  Ѝb    看",
+      "a         b     ",
+      "c         b     ",
+      "c         约     ",
+      "a   说     b     ",
+      "bb性bbbb   b     ",
+      "a     h   bЍ 棒 器",
+      "c     h   bbbbbb",
+      "c 特结  Ґ   dddddd",
+      "c 生ғ问     d  d  ",
+      "c 试网  ґ   d  曾  ",
+      "c     h   d Ѝd  ",
+      "c     h   ddddd线",
+      "c    那b         "
+    ],
+    [
+      "                ",
+      "jbaccabacccccccc",
+      "b     提   b    提",
+      "a         b     ",
+      "c         b     ",
+      "c         b     ",
+      "a         b     ",
+      "bbbbbbb   b那    ",
+      "a     h   bӧ哪影报画",
+      "c     h   bbbbbb",
+      "c     h   dddddd",
+      "c     h   d  d 需",
+      "c     h   d  d  ",
+      "c     h   d  d  ",
+      "c     h   dddddd",
+      "c     b         "
+    ],
+    [
+      "                ",
+      "jbaccabacccccccc",
+      "b         b     ",
+      "a         b     ",
+      "c         b     ",
+      "c         b     ",
+      "a         b     ",
+      "bbbbbbb   b     ",
+      "a     h   b    讲",
+      "c     h   bbbbbb",
+      "c     h   dddddd",
+      "c     h   d  d  ",
+      "c     h   d  d  ",
+      "c     h   d  d  ",
+      "c     h   dddddd",
+      "c     b         "
+    ]
+  ]
+}

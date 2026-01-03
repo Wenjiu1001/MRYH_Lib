@@ -1,0 +1,338 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "B",
+        "block": "doomsday_decoration:pole[axis\u003dy,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "l",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "脑",
+        "block": "immersiveengineering:steel_slope[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 1,
+          "x": -64,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "z": -525,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "鹅",
+        "block": "immersiveengineering:coke"
+      },
+      {
+        "char": "尾",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "apocalypsenow:walker_23"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "483s",
+          "x": -108,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -50,
+          "z": -502,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "e",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "j",
+        "block": "immersiveengineering:sheetmetal_iron"
+      },
+      {
+        "char": "象",
+        "block": "doomsday_decoration:waterpipe_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "u",
+        "block": "doomsday_decoration:waterpipe_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "松",
+        "block": "immersiveengineering:steel_slope[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": -80,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -50,
+          "z": -510,
+          "totalLength": 1,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "熊",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "G",
+        "block": "doomsday_decoration:pole[axis\u003dx,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "替",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "路",
+        "block": "immersiveengineering:steel_slope[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": -68,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -30,
+          "z": -493,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "1b"
+        }
+      },
+      {
+        "char": "虚",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "F",
+        "block": "doomsday_decoration:pole[axis\u003dz,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "瑞",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "f",
+        "block": "immersiveengineering:slab_steel_scaffolding_grate_top[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "策",
+        "block": "immersiveengineering:slab_steel_scaffolding_grate_top[type\u003ddouble,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "免",
+        "block": "immersiveengineering:steel_slope[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": -26,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -43,
+          "z": -514,
+          "totalLength": 3,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "1b"
+        }
+      },
+      {
+        "char": "O",
+        "block": "doomsday_decoration:ladder_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "N",
+        "block": "doomsday_decoration:ladder_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "货",
+        "loot": "mryh:chest_loot_fire_factory",
+        "block": "refurbished_furniture:oak_crate[open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -4,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -54,
+          "Items": [],
+          "z": -515,
+          "id": "refurbished_furniture:crate"
+        }
+      },
+      {
+        "char": "纲",
+        "block": "minecraft:iron_block"
+      },
+      {
+        "char": "p",
+        "block": "apocalypsenow:ventblock"
+      },
+      {
+        "char": "M",
+        "block": "doomsday_decoration:ladder_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "J",
+        "block": "doomsday_decoration:ladder_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "孰",
+        "block": "doomsday_decoration:cornerwaterpipe_4[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "戚",
+        "block": "doomsday_decoration:cornerwaterpipe_3[facing\u003dnorth,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaBaBaaaa",
+      "aaaaaaaaaalaaaa脑",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaa     aaaaaa",
+      "aaaaaaaaa aBaaaa",
+      "aa鹅aaaaaa aaaaaa",
+      "a尾eeeeeee aaaaaa",
+      "aaeaeaaaeaaaaaaj",
+      "aae象euuueuaaaaj鹅",
+      "aaeaeaaaeaaaaaaj",
+      "a e象euuueuaaaaaa",
+      "aaeaeaaaeaaBaaaa",
+      "lae象euuueuaaaaaa",
+      "松aeaeaaaeaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaBaBaaaa",
+      "aaaaaaaaaalaaaa脑",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaa熊GGGG",
+      "aaaaaaaaaaaaaaaa",
+      "aaeeeeeee aaaaaa",
+      "aaeaeaaaeaaaaajj",
+      "aae象euuueuaaaaja",
+      "aaeaeaaaeaaaaajj",
+      "a e象euuueuaaaaaa",
+      "aaeaeaaaeaaBaaaa",
+      "lae象euuueuaaaaaa",
+      "aaeaeaaaeaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "GGGGGGGGG替a熊GGGG",
+      "aaaaaaaaaalaa脑脑路",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaa虚aaaa",
+      "aaaaaaaaaaaFaaaa",
+      "aaeeeeeee aFaaaj",
+      "aaeaeaaaeaaFaajj",
+      "aae象euuueuaFajja",
+      "aaeaeaaaeaaFaajj",
+      "a e象euuueuaFaaaj",
+      "aaeaeaaaeaa瑞aaaa",
+      "lae象euuueuaaaaaa",
+      "松aeaeaaaeaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "fffffffff策f策ffff",
+      "ffffffffffl脑脑路路a",
+      "ffffffffffaaaaaa",
+      "ffffffffffffffff",
+      "fffffffffff策ffff",
+      "fffffffffffffaaa",
+      "ffeeeeeee affajj",
+      "ffeaeaaaeaaffjja",
+      "ffe象euuueuaffjaa",
+      "ffeaeaaaeaaffjja",
+      "f e象euuueuaffajj",
+      "ffeaeaaaeaa策faaa",
+      "lfe象euuueuafffff",
+      "免feaeaaaeaafffff"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaOaaaaaa",
+      "NNNNNNNNNBNNNNNN",
+      "aaaaaaaa货al路路NNN",
+      "aaaaaaa货纲aaaaaaa",
+      "aaaaBaaaBappNNNN",
+      "aaaaaaaaaa尾paOOO",
+      "aaaaaaaaaOOpMaaa",
+      "aaeeeeeee aJMajj",
+      "aae孰戚eaaeaaJMjaa",
+      "aae象aeuueuaJMjaa",
+      "aae孰戚eaaeaaJMjaa",
+      "  e象aeuueuaJMajj",
+      "OOe孰戚eaaeaaJMaaa",
+      "lae象aeuueuaJaNNN",
+      "免ae孰戚eaaeaaJaa尾鹅"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaBaaaaaa",
+      "aaaaaaaaaal路路aaa",
+      "aaaaaaaa货aaaaaaa",
+      "aaaa熊GGG替pppaaaa",
+      "aaaaaaaaaaapaaaa",
+      "aaaaaaaaaaapaaaa",
+      "aaeeeeeee apaajj",
+      "aaeuueaaeaapajaa",
+      "aae象aeuueuaaajaa",
+      "aaeuueaaeaaaajaa",
+      "aae象aeuueuaaaajj",
+      "aaeuueaaeaaaaaaa",
+      "lae象aeuueuaaaaaa",
+      "松aeuueaaeaaaaaa鹅"
+    ]
+  ]
+}

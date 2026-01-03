@@ -1,0 +1,229 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "能",
+        "mob": "mryh:mryh_easymobs",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "682s",
+          "x": -531,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -69,
+          "z": 587,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "执",
+        "block": "minecraft:oak_leaves[distance\u003d4,persistent\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "次",
+        "block": "minecraft:oak_leaves[distance\u003d3,persistent\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "果",
+        "block": "minecraft:oak_leaves[distance\u003d2,persistent\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "明",
+        "block": "minecraft:oak_leaves[distance\u003d1,persistent\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "费",
+        "block": "minecraft:oak_log[axis\u003dy]"
+      },
+      {
+        "char": "排",
+        "block": "minecraft:jungle_log[axis\u003dy]"
+      },
+      {
+        "char": "长",
+        "block": "minecraft:stone_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "Ӑ",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dtrue,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "务",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dfalse,north\u003dfalse,south\u003dtrue,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "忘",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dtrue,west\u003dfalse]"
+      },
+      {
+        "char": "Ӎ",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "o",
+        "block": "minecraft:stone_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "义",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dtrue,north\u003dtrue,south\u003dtrue,up\u003dtrue,west\u003dfalse]"
+      },
+      {
+        "char": "卖",
+        "block": "minecraft:jungle_leaves[distance\u003d3,persistent\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "权",
+        "block": "minecraft:jungle_leaves[distance\u003d2,persistent\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "击",
+        "block": "minecraft:jungle_leaves[distance\u003d1,persistent\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "哦",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dtrue,west\u003dtrue]"
+      },
+      {
+        "char": "犯",
+        "block": "minecraft:jungle_leaves[distance\u003d4,persistent\u003dfalse,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "能               ",
+      "                ",
+      "                ",
+      "         执次果次   ",
+      "         次果明果次  ",
+      "         果明费明果  ",
+      "         次果明果次  ",
+      "          次果次  排",
+      "                ",
+      "   长            ",
+      "   长            ",
+      "   n            ",
+      "tttttӐ     务ttt忘",
+      "      ӍtttӐ     ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "          果明    ",
+      "   长      明费明   ",
+      "   长       明    ",
+      "   o           排",
+      "   o            ",
+      "                ",
+      "                ",
+      "   n            ",
+      "tttttӐ     Ӎt忘义 ",
+      "      ӍtttӐ     ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "   长            ",
+      "   长            ",
+      "   o            ",
+      "   o       果    ",
+      "          果明果 卖权",
+      "           果 卖权击",
+      "             权击排",
+      "             卖权击",
+      "              卖权",
+      "                ",
+      "   n            ",
+      "tttttӐ     哦义   ",
+      "      ӍtttӐ     ",
+      "                ",
+      "                "
+    ],
+    [
+      "   o            ",
+      "   长            ",
+      "   长            ",
+      "                ",
+      "                ",
+      "             犯卖权",
+      "             卖权击",
+      "             权击排",
+      "             卖权击",
+      "              卖权",
+      "                ",
+      "   n            ",
+      "tttttӐ          ",
+      "      Ӎtt忘义     ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

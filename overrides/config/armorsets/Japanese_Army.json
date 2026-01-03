@@ -1,0 +1,82 @@
+{
+    "armorSetName": "Japanese_Army",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:japanese_army_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:japanese_army_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:japanese_army_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:japanese_army_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 10,
+            "modifierUUID": "f82ab287-6c82-4a0a-8639-ee609df3ba8e",
+            "description": "tooltips.mryh.armor.Japanese_Army.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Japanese_Army.2",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.movement_speed",
+            "value": 0.03,
+            "modifierUUID": "baf716bc-8432-4c14-bf83-ad3aa57737a4",
+            "description": "tooltips.mryh.armor.Japanese_Army.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": 4,
+            "modifierUUID": "57fedabf-c199-4608-9854-254ae6f24f57",
+            "description": "tooltips.mryh.armor.Japanese_Army.4",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:haste",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Japanese_Army.5",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Japanese_Army",
+        "tooltips.mryh.armor.Japanese_Army_1",
+        "tooltips.mryh.armor.Japanese_Army_2"
+    ]
+}

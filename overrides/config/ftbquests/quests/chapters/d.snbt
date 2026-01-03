@@ -1,0 +1,449 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "d"
+	group: "429D7DFD6FF1CE78"
+	icon: "sereneseasons:calendar"
+	id: "35662A8470075777"
+	images: [
+		{
+			height: 3.0d
+			image: "ftbquests:textures/tp/bbttbt.png"
+			order: 2
+			rotation: 0.0d
+			width: 15.0d
+			x: 6.9d
+			y: -3.1d
+		}
+		{
+			height: 30.0d
+			image: "ftbquests:textures/tp/001.png"
+			order: 1
+			rotation: 0.0d
+			width: 35.0d
+			x: 6.4d
+			y: 0.7d
+		}
+		{
+			height: 3.0d
+			image: "immersiveengineering:item/shader_bag"
+			rotation: 0.0d
+			width: 3.0d
+			x: 6.6d
+			y: 2.4d
+		}
+		{
+			height: 1.0d
+			image: "touhou_little_maid:item/spawn_box"
+			rotation: 0.0d
+			width: 0.024390243902439025d
+			x: 21.4d
+			y: 5.3d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: "refurbished_furniture:cherry_mail_box"
+			icon_scale: 1.2d
+			id: "6000BAEF480C4326"
+			shape: "square"
+			size: 3.0d
+			tasks: [{
+				id: "4558D3B58E30DF8B"
+				title: "0.54"
+				type: "checkmark"
+			}]
+			title: "0.55（新版本说明）"
+			x: 7.050000000000001d
+			y: 8.4d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			description: [
+				"初始套装、能力进行了改变"
+				""
+				"&5在使用职业道具后，无法再获得其他职业能力&f"
+				""
+				"以下是能力分别"
+				""
+				"&c消防员：消防斧作为主手近战加成50%"
+				""
+				"&9警察：手持警棍攻击实体造成击退并赋予缓慢效果"
+				""
+				"&6退伍军人：枪械造成伤害提升20%"
+				""
+				"&b实验员：枪械对亡灵类型的生物造成伤害时追加源伤害的50%"
+				""
+				"&f医生：手持手术刀攻击实体时，造成6点流血伤害，持续十秒，无视护甲"
+				""
+				"&a厨师：手持煎锅时，食用食物获得再生效果"
+			]
+			icon: {
+				Count: 1
+				id: "apocalypsenow:rusty_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6EDC6FAE51563E80"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "47A9A9506F1C939B"
+				type: "checkmark"
+			}]
+			title: "&c职业调整"
+			x: 12.75d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			description: [
+				"相较于0.54.2版本，修复了一些小bug"
+				"类似于扩容弹夹、新增本体枪械适配、末日余晖战术套组针对不同等级应用"
+			]
+			icon: "tacz:gun_smith_table"
+			id: "7D3CDCDEE6958B42"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "1AE11E890BF64A5A"
+				title: "永恒枪械版本升级1.1.4"
+				type: "checkmark"
+			}]
+			title: "&b永恒枪械版本升级1.1.6"
+			x: 1.2000000000000002d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			description: [
+				"何为失落城市&2第二阶段&f？"
+				"第二阶段是指当前版本失落城市添加了&e更多建筑与战利品&f"
+				"除开原本第一阶段的常见居民楼和办公室新增了以下建筑"
+				"&a普通建筑：&f"
+				""
+				"摩天大楼、图书馆、更多居民楼、更多办公楼"
+				""
+				"&e职能建筑：&f"
+				""
+				"警察局、医院、商超、研究所、军事基地、监狱、火电厂"
+				""
+				"&d野外建筑：&f"
+				""
+				"营地、信号塔、深海钻井平台"
+				""
+				"&b基础设施：&f"
+				""
+				"翻新道路、翻新公园、翻新地铁系统"
+			]
+			icon: "minecraft:red_bed"
+			id: "5679BD9B90FC7A02"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "743CD3860FEA9D64"
+				type: "checkmark"
+			}]
+			title: "&d失落城市魔改（第二阶段）"
+			x: 11.100000000000001d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			description: [
+				"当前版本战利品是根据以下因素进行生成"
+				""
+				"&a建筑类型（常规、普通建筑、职能建筑）"
+				""
+				"&9幸运（无幸运、幸运二、幸运六）"
+				""
+				"&bMC原版难度（和平、简单、普通、困难）"
+				""
+				"&d末日余晖难度（求生、末世、绝境、湮灭）"
+				""
+				"&e不同的因素带来的是不同收益&f"
+				""
+				"影响战利品池子+影响基础概率"
+			]
+			icon: "ftbquests:loot_crate_opener"
+			id: "25859F3C7845990C"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "0D633C38BC20CFCA"
+				type: "checkmark"
+			}]
+			title: "&e战利品调整（分化战利品）"
+			x: 7.800000000000001d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			description: [
+				"&6动态难度（调节单个玩家）：求生、末世、绝境、湮灭&f"
+				""
+				" &a   求生&f"
+				"        怪物属性"
+				"            生命值x0.5，攻击x1.0，护甲x1.0，速度x0.8"
+				"        玩家受伤程度"
+				"            x0.8"
+				""
+				" &d   末世&f"
+				"        怪物属性"
+				"            生命值x1.0，攻击x1.0，护甲x1.0，速度x1.0"
+				"        玩家受伤程度"
+				"            x1.0"
+				""
+				" &e   绝境&f"
+				"        怪物属性"
+				"            生命值x1.5，攻击x1.2，护甲x1.2，速度x1.1"
+				"        玩家受伤程度"
+				"            x1.5"
+				""
+				" &c   湮灭&f"
+				"        怪物属性"
+				"            生命值x2.0，攻击x1.5，护甲x1.5，速度x1.2"
+				"        玩家受伤程度"
+				"            x2"
+				""
+				""
+				"&6原版规则难度（调节全部玩家）：简单、普通、困难&f"
+				" "
+				" &a  简单&f"
+				"        怪物属性"
+				"            生命值x0.5，攻击x1.0，护甲x1.0，速度x0.8"
+				"        玩家受伤程度"
+				"            x0.8"
+				""
+				" &d   普通&f"
+				"        怪物属性"
+				"            生命值x1.0，攻击x1.0，护甲x1.0，速度x1.0"
+				"        玩家受伤程度"
+				"            x1.0"
+				""
+				" &e   困难&f"
+				"        怪物属性"
+				"            生命值x2.0，攻击x1.5，护甲x1.5，速度x1.2"
+				"        玩家受伤程度"
+				"            x1.5"
+			]
+			icon: "minecraft:lectern"
+			id: "7F2B2A4D31EB97CF"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "7E0ADE657F0D6CB5"
+				type: "checkmark"
+			}]
+			title: "&2新增难度机制"
+			x: 4.500000000000001d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			description: [
+				"&lFTB 内容目前还很少，下版本将会添加更多内容。"
+				"目前重置了任务排版，更新了商店系统，逐步解锁商店内容，某些页面没有什么内容在之后的更新会添加"
+			]
+			icon: "ftbquests:book"
+			id: "03E00FEAFCB6B140"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "0E2DF867EB423857"
+				type: "checkmark"
+			}]
+			title: "&3FTB任务翻新"
+			x: 2.8500000000000005d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			description: ["我懒，就不写了(我写不完！看群公告)"]
+			icon: "nameless_trinkets:reverse_card"
+			id: "337CBD1533332790"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "2293E85BEFA74CF8"
+				type: "checkmark"
+			}]
+			title: "&4其他问题优化"
+			x: 9.45d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			description: [
+				"&d辐射系统更新：辐射新增内容&f"
+				""
+				"①低于60血每秒减少2.5点血，高于60血每秒减少2%最大生命值的血量"
+				"②荒地辐射范围内，会受到虚弱、饥饿、失明、反胃、缓慢的效果"
+				"③请装备全套带有抗辐射能力（物品提示）的装备或者准备足够的抗辐射药进入荒地"
+				""
+				"&c新的小尸潮机制：&f"
+				""
+				"在探索城市建筑中，当你所在区块的同一楼层时，刷怪笼会强制刷新一波尸潮并自毁（需要获取烈焰人的请注意），产生的尸潮会高亮"
+				""
+				"&6刷怪机制新增：&f"
+				""
+				"①高于y=200时，会大量刷新孢子飞行怪物"
+				"②光照低于7才会刷新怪物"
+				"③在不同原版难度下，会依次(简单)在白天获得虚弱、缓慢buff；（普通）在白天获得缓慢buff；（困难）在黑夜获得力量、速度buff"
+				"④前五天只有深夜才会刷新怪物"
+				""
+				"&b新增两款枪械附魔：&f"
+				""
+				"&e湮灭射击战术（狙击枪）、"
+				"&c爆裂射击战术（狙击枪/机枪）、"
+				"&a幻影射击战术"
+				""
+				"&a心晶力晶来源获取更改"
+				"医院"
+			]
+			icon: "create:goggles"
+			id: "3C994B05760A6723"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "22837C5E3C38CA80"
+				type: "checkmark"
+			}]
+			title: "&5新的机制"
+			x: 6.150000000000001d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6000BAEF480C4326"]
+			icon: {
+				Count: 1
+				id: "apocalypsenow:rou_respirator_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "510C4C7C22277E0A"
+			shape: "diamond"
+			size: 2.0d
+			subtitle: "也是超级阉割版（阉割的阉割）"
+			tasks: [{
+				id: "5B894E50130EA9C4"
+				type: "checkmark"
+			}]
+			title: "0.55.1版本更新"
+			x: 7.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["510C4C7C22277E0A"]
+			description: [
+				"何为失落城市&2第二阶段第二节&f？"
+				"第二阶段是指当前版本失落城市，在0.55.0版本的基础上，添加了&e更多建筑&f，并且&b划分了更多城市与道路风格&f，除此之外，还适配了一部分&d自然与城市相结合的世界&f。"
+				""
+				"&a城市风格划分：&f"
+				""
+				"常规城市、别墅区域、小镇、工业城市（后续更新）"
+				""
+				"&e更多特殊建筑：&f"
+				""
+				"银行、商超、各个风格城市的小型警局等"
+			]
+			icon: "minecraft:red_bed"
+			id: "52407D73C9AA395A"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "571E692B71B3F912"
+				type: "checkmark"
+			}]
+			title: "&d失落城市魔改（第二阶段第二进度）"
+			x: 1.8000000000000003d
+			y: 1.6500000000000001d
+		}
+		{
+			dependencies: ["510C4C7C22277E0A"]
+			description: [
+				""
+				"&a①&f对&d祛魔编辑台&f进行了调整，&e幸运6在图书馆可获取&f"
+				"&a②&f对&d高级装备和三大部门套装&f战利品进行了限制，更加&c难以在一个地方获得成品套装&f"
+				"&a③&f新增城市含有&b特殊战利品容器&f，其&e随机抽取特殊建筑的战利品池&f（位置随机），普通居民楼房提高可探索需求"
+			]
+			icon: "ftbquests:loot_crate_opener"
+			id: "538BB0F0B1CF2C32"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "072EDEB2C5A25F0E"
+				type: "checkmark"
+			}]
+			title: "&e战利品调整"
+			x: 1.8d
+			y: 3.4d
+		}
+		{
+			dependencies: ["510C4C7C22277E0A"]
+			description: [
+				"&e移除服务器系统时间影响，&a新增玩家个人时间影响&f"
+				"刷怪保留阶段信息，未来将更改为建筑类型刷怪（半修改）"
+				"&d怪物属性与末日余晖难度等级时间影响因素优化与上限设置"
+			]
+			icon: "minecraft:lectern"
+			id: "6E33FE6D6E4176F9"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "146C57FDE9B4B97F"
+				type: "checkmark"
+			}]
+			title: "&2难度机制调整（未来调整方向）"
+			x: 1.8d
+			y: 5.1d
+		}
+		{
+			dependencies: ["510C4C7C22277E0A"]
+			description: [
+				"原版自然时间调整，增加沙漏mod，&a白天25分钟，&c夜晚15分钟"
+				"&f当前版本末日装饰的其中一个&d板条箱存在吞物品的bug，谨慎使用！"
+				"更多其他内容"
+				"&e新手小屋使用时注意！"
+				"小屋会&b以你站立的位置面朝东南方&f进行生成，当心清空你的仓库！！"
+			]
+			icon: "nameless_trinkets:reverse_card"
+			id: "579BA577623BE230"
+			shape: "square"
+			size: 1.5d
+			subtitle: "同样是懒得一~~~的不想写太多"
+			tasks: [{
+				id: "05F93BC9F56F5253"
+				type: "checkmark"
+			}]
+			title: "&4 0.55.1其他问题优化"
+			x: 1.8000000000000003d
+			y: 6.9d
+		}
+		{
+			dependencies: ["510C4C7C22277E0A"]
+			description: [
+				""
+				"&a技能树全面重做"
+				"&d职业能力深化和更新（当前版本保持原样，下版本更新）"
+				"当前版本：&c吸血与百分比生命值伤害暂且无效，原因未知，点技能慎重！"
+			]
+			icon: "create:goggles"
+			id: "6B5A914185865388"
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "6BDC82DAE200F3B1"
+				type: "checkmark"
+			}]
+			title: "&5新技能树与新职业能力"
+			x: 1.8000000000000003d
+			y: -0.15000000000000002d
+		}
+	]
+	title: "&d0.55版本更新（可忽略）"
+}

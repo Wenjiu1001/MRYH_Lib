@@ -1,0 +1,666 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "19E9755FBD19714C"
+	group: "17E387F90B228EC1"
+	id: "19E9755FBD19714C"
+	images: [
+		{
+			dependency: "2BCF701EAAFD2686"
+			height: 1.0d
+			image: "artifacts:item/villager_hat"
+			rotation: 0.0d
+			width: 1.0d
+			x: -11.2d
+			y: 0.0d
+		}
+		{
+			dependency: "2BCF701EAAFD2686"
+			height: 1.0d
+			image: "farmersdelight:item/honey_glazed_ham"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.8d
+			y: -0.1d
+		}
+		{
+			dependency: "2BCF701EAAFD2686"
+			height: 1.0d
+			image: "apocalypsenow:item/apocalypsegasmask"
+			rotation: 0.0d
+			width: 1.0d
+			x: -8.9d
+			y: 3.6d
+		}
+		{
+			dependency: "2E3D4DD998279B04"
+			height: 1.0d
+			image: "supplementaries:item/lunch_basket_open"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.7d
+			y: -1.9d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			dependencies: ["2BCF701EAAFD2686"]
+			icon: "minecraft:enchanted_golden_apple"
+			id: "2D272778F26CF6CB"
+			rewards: [{
+				id: "0A203BEE3F39E674"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.3d
+			tasks: [{
+				consume_items: true
+				count: 18L
+				id: "4D01FF5B47D88D55"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "送福利"
+			x: -5.720000000000001d
+			y: 4.420000000000001d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			icon: "minecraft:bread"
+			id: "2005C2EB7B68B29B"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "56136A1EE7CE6C71"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "3B94DD3B51EA9165"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "村民大甩卖"
+			x: -12.6d
+			y: 1.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			icon: "minecraft:carrot"
+			id: "3C1DD81ACBB98615"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "5B294E4CA8318A46"
+				item: "minecraft:carrot"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "6D6D42651C1268ED"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "村民大甩卖"
+			x: -11.6d
+			y: 1.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			icon: "minecraft:potato"
+			id: "5EEE090659C0AF54"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "148C7A298F80AD16"
+				item: "minecraft:potato"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "12128DCA4F894FFE"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "村民大甩卖"
+			x: -10.6d
+			y: 1.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			description: ["原汁原味"]
+			icon: "minecraft:apple"
+			id: "0B150B8E879C82DF"
+			rewards: [{
+				auto: "enabled"
+				count: 7
+				id: "5091E73C78AFA980"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "4864FF5EA730A512"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "村民大甩卖"
+			x: -9.6d
+			y: 1.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"1B5389956DCA0634"
+				"2B02105EF7863886"
+			]
+			description: ["谁不喜欢派呢？"]
+			icon: "farmersdelight:apple_pie"
+			id: "20FC2F534C1A91F3"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "6ED052550F6B8C04"
+				item: "farmersdelight:apple_pie"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "5AE530F8CF19FFEC"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "农夫大餐"
+			x: -2.3d
+			y: 1.9000000000000004d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			description: ["我最喜欢蛋糕了！"]
+			icon: "farmersdelight:cake_slice"
+			id: "75ACA1A968D01761"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "4C7336B3B8F54A8C"
+				item: "farmersdelight:cake_slice"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "59D05214334BF05D"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "农夫大餐"
+			x: -2.3d
+			y: 0.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			description: ["为什么不能补充水分呢？"]
+			icon: "farmersdelight:melon_popsicle"
+			id: "38069A3F5FFB7C8C"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "374CF19179062757"
+				item: "farmersdelight:melon_popsicle"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "6165FC4B5389D020"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "农夫大餐"
+			x: -1.2999999999999998d
+			y: 0.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			description: ["这个也不加水分？"]
+			icon: "farmersdelight:fruit_salad"
+			id: "2C78CB5B9416B023"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "23380F3E26618946"
+				item: "farmersdelight:fruit_salad"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "0273FA430B652EA8"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "农夫大餐"
+			x: -0.2999999999999998d
+			y: 0.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			description: ["夜宵~"]
+			icon: "farmersdelight:barbecue_stick"
+			id: "08B4A03467259D12"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "19BFB7D3DD383DDA"
+				item: "farmersdelight:barbecue_stick"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "3E84661C937AA917"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "农夫大餐"
+			x: 0.7000000000000002d
+			y: 0.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2BCF701EAAFD2686"]
+			icon: "apocalypsenow:mre"
+			id: "328D3322BFF758E0"
+			rewards: [{
+				auto: "enabled"
+				count: 64
+				id: "3DB107B20A6245FD"
+				item: "apocalypsenow:mre"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "64798A532AAF5380"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "最强单兵口粮"
+			x: -8.0d
+			y: 3.6d
+		}
+		{
+			can_repeat: false
+			dependencies: ["65E6800D8AA4BF3B"]
+			icon: "minecraft:bread"
+			id: "2BCF701EAAFD2686"
+			shape: "hexagon"
+			size: 2.1d
+			subtitle: "&f你好幸存者我是食物商露西，我这售卖&a新鲜的农作物&f和&a末日里难见的美食&f"
+			tasks: [{
+				id: "01BAD3487E45768D"
+				type: "checkmark"
+			}]
+			title: "&b食物商"
+			x: -5.7d
+			y: 1.6500000000000001d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"2B02105EF7863886"
+				"1B5389956DCA0634"
+			]
+			description: ["原汁原味"]
+			icon: "farmersdelight:cabbage"
+			id: "234A4A88B12E7292"
+			rewards: [{
+				auto: "enabled"
+				count: 7
+				id: "37402A30C4C31C63"
+				item: "farmersdelight:cabbage"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "7A65561EF2B19641"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "村民大甩卖"
+			x: -12.6d
+			y: 2.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"2B02105EF7863886"
+				"1B5389956DCA0634"
+			]
+			description: ["原汁原味"]
+			icon: "farmersdelight:tomato"
+			id: "32F8B92AE6D74E64"
+			rewards: [{
+				auto: "enabled"
+				count: 7
+				id: "79D7269A45602E4F"
+				item: "farmersdelight:tomato"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "1482AFD162FEFEF3"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "村民大甩卖"
+			x: -11.6d
+			y: 2.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"2B02105EF7863886"
+				"1B5389956DCA0634"
+			]
+			description: ["原汁原味"]
+			icon: "farmersdelight:onion"
+			id: "4B1B706705D0343C"
+			rewards: [{
+				auto: "enabled"
+				count: 7
+				id: "07220F0DB9D7621C"
+				item: "farmersdelight:onion"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "1AADCB40A8BBDC06"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "村民大甩卖"
+			x: -10.6d
+			y: 2.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"1B5389956DCA0634"
+				"2B02105EF7863886"
+			]
+			description: ["原汁原味"]
+			icon: "farmersdelight:rice_panicle"
+			id: "03219D9CCC7A38BC"
+			rewards: [{
+				auto: "enabled"
+				count: 7
+				id: "135291D66A67762F"
+				item: "farmersdelight:rice_panicle"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 10L
+				id: "206AF46F0F5A3589"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "村民大甩卖"
+			x: -9.6d
+			y: 2.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"1B5389956DCA0634"
+				"2B02105EF7863886"
+			]
+			description: ["我最喜欢蛋糕了！"]
+			icon: "farmersdelight:egg_sandwich"
+			id: "21D98A4B28E6A6FF"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "67B1EF025462910E"
+				item: "farmersdelight:egg_sandwich"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "4C395C1127E959DE"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "农夫大餐"
+			x: -1.2999999999999998d
+			y: 1.9000000000000004d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"1B5389956DCA0634"
+				"2B02105EF7863886"
+			]
+			description: ["我最喜欢蛋糕了！"]
+			icon: "farmersdelight:hamburger"
+			id: "057D4488A3CB2A0F"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "3741CB6D7589A8FA"
+				item: "farmersdelight:hamburger"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "5DCB2A555C9431D5"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "农夫大餐"
+			x: -0.2999999999999998d
+			y: 1.9000000000000004d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"1B5389956DCA0634"
+				"2B02105EF7863886"
+			]
+			description: ["我最喜欢蛋糕了！"]
+			icon: "farmersdelight:pumpkin_soup"
+			id: "71BBA3E43A0573A0"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "69BD5B43D9CB8803"
+				item: "farmersdelight:pumpkin_soup"
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "2939317E8B4B1110"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "农夫大餐"
+			x: 0.7000000000000002d
+			y: 1.9000000000000004d
+		}
+		{
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"1B5389956DCA0634"
+				"2E3D4DD998279B04"
+			]
+			id: "5D1F3869AD3123E4"
+			rewards: [{
+				auto: "enabled"
+				count: 90
+				id: "767C11C4AE906F26"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 150L
+				id: "24111C3107135F25"
+				item: "farmersdelight:rice_roll_medley_block"
+				type: "item"
+			}]
+			title: "&f美食速递①"
+			x: -7.7d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"1B5389956DCA0634"
+				"2E3D4DD998279B04"
+			]
+			id: "1D454B40903A5D32"
+			rewards: [{
+				auto: "enabled"
+				count: 150
+				id: "04B512D1F11060ED"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 150L
+				id: "2FD237E1BC9D966E"
+				item: "farmersdelight:shepherds_pie_block"
+				type: "item"
+			}]
+			title: "&f美食速递②"
+			x: -6.7d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"1B5389956DCA0634"
+				"2E3D4DD998279B04"
+			]
+			id: "4F79E73A019AD2E1"
+			rewards: [{
+				auto: "enabled"
+				count: 80
+				id: "3BE477BE7DAA4C79"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 100L
+				id: "58E56496D4111EC5"
+				item: "farmersdelight:honey_glazed_ham_block"
+				type: "item"
+			}]
+			title: "&f美食速递③"
+			x: -5.7d
+			y: -0.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"1B5389956DCA0634"
+				"2E3D4DD998279B04"
+			]
+			id: "7E5BAFBCE6ED2871"
+			rewards: [{
+				auto: "enabled"
+				count: 45
+				id: "2F0E343A04667DF2"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 200L
+				id: "418E0A07B77959A0"
+				item: "farmersdelight:stuffed_pumpkin_block"
+				type: "item"
+			}]
+			title: "&f美食速递④"
+			x: -4.7d
+			y: -0.8d
+		}
+		{
+			dependencies: [
+				"2BCF701EAAFD2686"
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"1B5389956DCA0634"
+				"2E3D4DD998279B04"
+			]
+			id: "45A4AA6F95477C80"
+			rewards: [{
+				auto: "enabled"
+				count: 90
+				id: "2AFB33503E77A65A"
+				item: "apocalypsenow:highvaluemoneyblock"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 100L
+				id: "43134345B2D78144"
+				item: "farmersdelight:roast_chicken_block"
+				type: "item"
+			}]
+			title: "&f美食速递⑤"
+			x: -3.7d
+			y: -0.8d
+		}
+	]
+	title: "粮商"
+}

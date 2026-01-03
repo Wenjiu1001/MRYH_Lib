@@ -1,0 +1,431 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:grass_block[snowy\u003dfalse]"
+      },
+      {
+        "char": "真",
+        "block": "minecraft:netherrack"
+      },
+      {
+        "char": "ϥ",
+        "block": "saros_road_blocks_mod:asphalt[facing\u003dsouth,texture_variant\u003ddefault,variant\u003ddefault]"
+      },
+      {
+        "char": "句",
+        "block": "saros_road_blocks_mod:asphalt[facing\u003deast,texture_variant\u003ddefault,variant\u003ddefault]"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "吗",
+        "block": "minecraft:birch_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ҳ",
+        "block": "doomsday_decoration:blood[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Η",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "187s",
+          "x": 71,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "z": 106,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "ӟ",
+        "block": "refurbished_furniture:white_toilet[facing\u003dwest]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 71,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -41,
+          "z": 114,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "的",
+        "block": "refurbished_furniture:white_toilet[facing\u003deast]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 77,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -35,
+          "z": 115,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "族",
+        "block": "doomsday_decoration:remains_666[facing\u003dnorth]"
+      },
+      {
+        "char": "养",
+        "loot": "mryh:chest_loot_mall",
+        "block": "apocalypsenow:trashcann[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 64,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 117,
+          "id": "apocalypsenow:trashcann"
+        }
+      },
+      {
+        "char": "展",
+        "block": "doomsday_decoration:trashbag_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Џ",
+        "block": "immersiveengineering:fluid_pipe[waterlogged\u003dfalse]",
+        "tag": {
+          "sideConfig": [
+            "I",
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "x": 68,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -29,
+          "z": 117,
+          "id": "immersiveengineering:fluidpipe",
+          "connections": "1b"
+        }
+      },
+      {
+        "char": "意",
+        "block": "minecraft:fire[age\u003d15,east\u003dfalse,north\u003dfalse,south\u003dfalse,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "助",
+        "block": "doomsday_decoration:policecar_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "身",
+        "block": "doomsday_decoration:wastepaper_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "乱",
+        "block": "doomsday_decoration:policecar_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "尔",
+        "block": "doomsday_decoration:whitevan_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "唉",
+        "block": "doomsday_decoration:whitevan_2[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 76,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 120,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "哥",
+        "block": "doomsday_decoration:wastepaper_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "弟",
+        "block": "doomsday_decoration:wastepaper_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "题",
+        "block": "minecraft:birch_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ӽ",
+        "block": "minecraft:white_wall_banner[facing\u003deast]",
+        "tag": {
+          "x": 68,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -39,
+          "z": 112,
+          "id": "minecraft:banner",
+          "Patterns": []
+        }
+      },
+      {
+        "char": "Ӂ",
+        "block": "minecraft:white_wall_banner[facing\u003dwest]",
+        "tag": {
+          "x": 53,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -39,
+          "z": 84,
+          "id": "minecraft:banner",
+          "Patterns": []
+        }
+      },
+      {
+        "char": "消",
+        "loot": "mryh:chest_loot_mall",
+        "block": "refurbished_furniture:acacia_kitchen_storage_cabinet[facing\u003deast,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 76,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": 112,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "g",
+        "block": "minecraft:quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ө",
+        "loot": "mryh:chest_loot_mall",
+        "block": "refurbished_furniture:birch_kitchen_storage_cabinet[facing\u003dsouth,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 73,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -45,
+          "Items": [],
+          "z": 115,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "ӳ",
+        "loot": "mryh:chest_loot_mall",
+        "block": "refurbished_furniture:birch_kitchen_storage_cabinet[facing\u003dsouth,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 73,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": 115,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "e",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "Ϧ",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ӌ",
+        "block": "minecraft:lantern[hanging\u003dtrue,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bbbbbbbbbbbbbbbi",
+      "bbbbbbbbbbbbbbbi",
+      "bbbbbbbbbbbbbbbi",
+      "bbbbbbbbbbbbbbbi",
+      "bbbbbbbbbbbbbbbi",
+      "bbbbb真bbbbbbbbbi",
+      "bbbbbbbbbbbbbbbi",
+      "bbb真bbbbbbbbbbbi",
+      "bb真bbbbbbbbbbbbi",
+      "bbbbb真bbbbbbbbbi",
+      "bbbbbbbbbbbbbbbi",
+      "bbbbbbbbbbbbbbbi",
+      "ϥϥϥϥϥϥϥϥϥϥϥϥϥϥ句i",
+      "ϥϥϥϥϥϥϥϥϥϥϥϥϥϥϥi",
+      "iiiiiiiiiiiiiiii",
+      "iiiiiiiiiiiiiiii"
+    ],
+    [
+      "aaaaaaaaaaaaabba",
+      "吗bbbҳabbb吗b吗bbba",
+      "aaΗbaabӟaabaaΗba",
+      "aa的ba族baaabaa的ba",
+      "bbbbbbaaabbbbbba",
+      "养展aaЏ意a助aaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaa意a身aaaaaaaaaa",
+      "aa意aaa乱aa尔aa唉aaa",
+      "aaaaa意aaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaa哥aaaaa",
+      "弟aaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaabba",
+      "题bbbaabbb题b题bbba",
+      "aaabaabaaabaaaba",
+      "aaabaabaaabaaaba",
+      "bbbbbbaaabbbbbba",
+      "aaaaЏaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaabӽӁbaaaaa消bba",
+      "gbbbaabbbgbgbbba",
+      "aaabaabaaabaaaba",
+      "өaabaabaaӳbөaaba",
+      "bebbbbbbebbbebba",
+      "aaaaЏaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaabaabaaaaaabba",
+      "aaabaabaaaaaaaba",
+      "aaabaabaaaaaaaba",
+      "aaabaabaaaaaaaba",
+      "bbbbbbbbbbbbbbba",
+      "aaaaЏaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaabaabaaaaaabba",
+      "aaabaabaaaaaaaba",
+      "aaabϦϦbaaaaaaaba",
+      "aaabaabaaaӋaaaba",
+      "bbbbbbbbbbbbbbba",
+      "aaaaЏaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

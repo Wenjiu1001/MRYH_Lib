@@ -1,0 +1,448 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "Γ",
+        "block": "minecraft:grass_block[snowy\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "Ѷ",
+        "block": "minecraft:dirt"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:dark_oak_planks"
+      },
+      {
+        "char": "j",
+        "block": "create:vertical_framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:light_gray_terracotta"
+      },
+      {
+        "char": "ў",
+        "block": "create:framed_glass_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": -152,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "z": -350,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "Ѫ",
+        "block": "create:framed_glass_door[facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": -153,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "z": -350,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "ѷ",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "apocalypsenow:porpsi_vending_machine[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -158,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -349,
+          "id": "apocalypsenow:porpsi_vending_machine"
+        }
+      },
+      {
+        "char": "М",
+        "block": "doomsday_decoration:pottedplant[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϑ",
+        "loot": "mryh:chest_loot_skyscraper",
+        "block": "zombie_extreme:trash_bucket[facing\u003deast]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -157,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 6,
+          "Items": [],
+          "z": -340,
+          "id": "zombie_extreme:trash_bucket"
+        }
+      },
+      {
+        "char": "љ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003deast,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Α",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ї",
+        "loot": "mryh:chest_loot_money",
+        "block": "refurbished_furniture:light_gray_kitchen_drawer[facing\u003dwest,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -150,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -345,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "Ҁ",
+        "block": "doomsday_decoration:office_chair[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ѭ",
+        "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing\u003dwest,shape\u003ddefault]"
+      },
+      {
+        "char": "ѭ",
+        "block": "doomsday_decoration:waterdispenser[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ή",
+        "block": "immersiveengineering:sheetmetal_iron"
+      },
+      {
+        "char": "Ѡ",
+        "block": "doomsday_decoration:office_chair[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ό",
+        "block": "doomsday_decoration:office_chair[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϒ",
+        "block": "doomsday_decoration:airconditioning[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Θ",
+        "block": "doomsday_decoration:fire_extinguisher[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ѳ",
+        "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing\u003dsouth,shape\u003dinside_corner_right]"
+      },
+      {
+        "char": "҉",
+        "block": "refurbished_furniture:light_gray_kitchen_cabinetry[facing\u003dsouth,shape\u003ddefault]"
+      },
+      {
+        "char": "Ѧ",
+        "loot": "mryh:chest_loot_money",
+        "block": "refurbished_furniture:light_gray_kitchen_drawer[facing\u003dsouth,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -147,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -344,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "i",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "҄",
+        "block": "doomsday_decoration:pottedplant[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ѡ",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dleft]"
+      },
+      {
+        "char": "ј",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dmiddle]"
+      },
+      {
+        "char": "Ѱ",
+        "block": "refurbished_furniture:white_sofa[facing\u003dnorth,shape\u003dright]"
+      },
+      {
+        "char": "ѿ",
+        "block": "doomsday_decoration:fire_extinguisher[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Κ",
+        "block": "doomsday_decoration:office_chair[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ν",
+        "block": "doomsday_decoration:pottedplant[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ѻ",
+        "block": "refurbished_furniture:white_sofa[facing\u003dsouth,shape\u003dright]"
+      },
+      {
+        "char": "҅",
+        "block": "refurbished_furniture:white_sofa[facing\u003dsouth,shape\u003dmiddle]"
+      },
+      {
+        "char": "҃",
+        "block": "refurbished_furniture:white_sofa[facing\u003dsouth,shape\u003dleft]"
+      },
+      {
+        "char": "ќ",
+        "block": "doomsday_decoration:parkbenches[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:smooth_quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "џ",
+        "block": "create:framed_glass_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "Ѣ",
+        "block": "create:framed_glass_door[facing\u003dsouth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "Β",
+        "block": "doomsday_decoration:rightescalator[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ѹ",
+        "block": "doomsday_decoration:aircondition_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ѽ",
+        "block": "doomsday_decoration:laboratoryreport[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ћ",
+        "block": "zombie_extreme:computer_monitor[facing\u003deast]"
+      },
+      {
+        "char": "ѧ",
+        "block": "doomsday_decoration:host[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ξ",
+        "block": "doomsday_decoration:firehydrant_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ί",
+        "block": "zombie_extreme:computer_monitor[facing\u003dnorth]"
+      },
+      {
+        "char": "Ύ",
+        "block": "doomsday_decoration:host[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "њ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dwest,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "ο",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003deast,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ρ",
+        "block": "doomsday_decoration:roundlamps[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "λ",
+        "block": "doomsday_decoration:roundlamps[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ѵ",
+        "block": "doomsday_decoration:roundlamps[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ώ",
+        "block": "create:vertical_framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "π",
+        "block": "doomsday_decoration:escalator[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Δ",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "Ε",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dtrue]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbѶ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓbbbbbbbbbbbbbbΓ",
+      "ΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓΓ"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "accjjkўѪўѪkjjcca",
+      "acѷaaaaaaaaaaМca",
+      "acϑaљΑaaaaїaaaca",
+      "abbbbbaaaҀѬaaѭba",
+      "abaaaΉaaaaїѠaabb",
+      "abaaaΉaaaaїaΌabϒ",
+      "abbbbbΘaaaѲ҉ѦѦba",
+      "ai҄ѡјѰѿaaaaaΚaia",
+      "aiaaaaaaaaaaaaia",
+      "aiaaaaaaaaaaaaia",
+      "acνѺ҅҃νaaνaќќaca",
+      "acddddddddddddca",
+      "accchbabhhhhccca",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "accjjkџѢџѢkjjcca",
+      "acaaaaaaaaaaaaca",
+      "acaљΑΒaaaaaaaѸca",
+      "abbbbbaaaaѽaaaba",
+      "abaaaΉaaaaћaaabb",
+      "abaaaΉaaaaѧaaaba",
+      "abbbbbξaaaaaΊΎba",
+      "aiaaaaaaaaaaaaia",
+      "aiaaaaaaaaaaaaia",
+      "aiaaaaaaaaaaaaia",
+      "acaaaaaaaaaaaaca",
+      "acddddddddddddca",
+      "accchbabhhhhccca",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "accjjkddddkjjcca",
+      "acbњaaaaaaaaaaca",
+      "acbΑΒaaaaaaaaaca",
+      "abbbbbaaaaaaaaba",
+      "abaaaeaaaaaaaabb",
+      "abaaaeaaaaaaaaba",
+      "abbbbbaaaaaaaaba",
+      "aiaaaaaaaaaaaaia",
+      "aiaaaaaaaaaaaaia",
+      "aiaaaaaaaaaaaaia",
+      "acaaaaaaaaaaaaca",
+      "acddddddddddddca",
+      "accchbabhhhhccca",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "accjjkddddkjjcca",
+      "acaοњρaaaaaaaaca",
+      "acaΒaaaaaaaaaaca",
+      "abbbbbaaaaaλaaba",
+      "abaaabaaaaaaaabb",
+      "abaaabaaaaaaaaba",
+      "abbbbbaaaaaaaaba",
+      "aiaaaaaaaaaaaaia",
+      "aiaaρaaaaaaѴaaia",
+      "aiaaaaaaaaaaaaia",
+      "acaaaaaaaaaaaaca",
+      "acddddddddddddca",
+      "accchbabhhhhccca",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "accjjkddddkΏΏcca",
+      "acaποbbbbbbbbbca",
+      "acaaaљbbbbbbbbca",
+      "abbbbbbbbbbbbbba",
+      "abaaabbbbbbbbbbb",
+      "abaaabbbbbbbbbba",
+      "abbbbbbbbbbbbbba",
+      "aΔbbbbbbbbbbbbΕa",
+      "aΔbbbbbbbbbbbbΕa",
+      "aΔbbbbbbbbbbbbΕa",
+      "acbbbbbbbbbbbbca",
+      "acddddddddddddca",
+      "accchbabhhhhccca",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

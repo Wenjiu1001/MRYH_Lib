@@ -1,0 +1,69 @@
+{
+    "armorSetName": "police",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "zombie_extreme:police_suit_helmet",
+        "mixAndMatch": [
+            "apocalypsenow:police_helmet"
+        ]
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:police_chestplate",
+        "mixAndMatch": [
+            "zombie_extreme:police_suit_chestplate"
+        ]
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:police_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:police_boots",
+        "mixAndMatch": []
+    },
+    "mainHand": {
+        "itemKey": "apocalypsenow:night_stick",
+        "mixAndMatch": [
+            "zombie_extreme:police_baton",
+            "apocalypsenow:electric_baton"
+        ]
+    },
+    "partialBonusRequiredAmount": 4,
+    "partialSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:speed",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.police.1",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "attribute",
+            "name": "puffish_attributes:player.melee_damage",
+            "value": 0.1,
+            "modifierUUID": "26619de0-2c1c-4ce6-bbce-9e0774801f9a",
+            "description": "tooltips.mryh.armor.police.3",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.police.2",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.police"
+    ]
+}

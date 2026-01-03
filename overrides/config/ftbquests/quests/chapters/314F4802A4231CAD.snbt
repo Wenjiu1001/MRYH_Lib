@@ -1,0 +1,953 @@
+{
+	autofocus_id: "65E6800D8AA4BF3B"
+	consume_items: true
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	default_repeatable_quest: true
+	filename: "314F4802A4231CAD"
+	group: "17E387F90B228EC1"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_visible: true
+	icon: "apocalypsenow:money_block"
+	id: "314F4802A4231CAD"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			description: ["幸存者搭建的商店，是末日最大的商店之一"]
+			icon: "apocalypsenow:market_shelves"
+			id: "65E6800D8AA4BF3B"
+			rewards: [{
+				id: "73E07B9BACE8E615"
+				type: "xp"
+				xp: 100
+			}]
+			size: 3.0d
+			subtitle: "该章节为引导章节，更多内容查看目录下"
+			tasks: [{
+				id: "50FD924C42C61A00"
+				type: "checkmark"
+			}]
+			title: "&d幸存者的商店"
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			can_repeat: false
+			dependencies: ["65E6800D8AA4BF3B"]
+			icon: "zombiekit:injector"
+			id: "2124654DC53A7F13"
+			size: 1.5d
+			subtitle: "&f嘿伙计我是工程师布莱恩，我这里卖一些建筑原材料。最近我们几个店铺老板准备筹备材料升级一下商店，升级完后会上架一些&a新商品&f"
+			tasks: [{
+				id: "6A94811AFF4C8FF1"
+				type: "checkmark"
+			}]
+			title: "&b工程商"
+			x: 0.45000000000000007d
+			y: -6.9d
+		}
+		{
+			can_repeat: false
+			dependencies: ["2124654DC53A7F13"]
+			icon: "saros_road_blocks_mod:hammer"
+			id: "2B02105EF7863886"
+			rewards: [
+				{
+					count: 16
+					id: "136DE6102239DBA6"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "43827368679B93D0"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+			]
+			subtitle: "&f升级商店解锁更多店铺内容"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "18C1ECB62D480210"
+					item: "minecraft:chest"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "7077801047686486"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "26EA60F086C6907A"
+					item: "minecraft:copper_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "3D8B558216AC78AE"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4715C218E8C020B6"
+					item: "mryh:low_permession"
+					type: "item"
+				}
+			]
+			title: "&f商店升级I"
+			x: 2.7d
+			y: -6.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2124654DC53A7F13"
+				"2B02105EF7863886"
+			]
+			icon: "saros_road_blocks_mod:hammer"
+			id: "17041EA558F2D510"
+			rewards: [
+				{
+					count: 16
+					id: "4F62E7CDE279D08F"
+					item: "apocalypsenow:money_block"
+					team_reward: true
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B3BEBA1A4084752"
+					table_id: 8131785177084550756L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "08C51DCB11684BA6"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "629FF516189A2AFA"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+			]
+			subtitle: "&f升级商店解锁更多店铺内容"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "514BCCC63AF4A253"
+					item: {
+						Count: 1
+						id: "sophisticatedstorage:copper_chest"
+						tag: {
+							woodType: "oak"
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "3BD5C71EF3A81FC4"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "0D126F75138FDF95"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "4E8C3494C55E43ED"
+					item: "apocalypsenow:large_shelves"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0D65DD5E6BC282AE"
+					item: "mryh:medium_permession"
+					type: "item"
+				}
+			]
+			title: "&f商店升级II"
+			x: 3.8d
+			y: -6.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2124654DC53A7F13"
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+			]
+			icon: "saros_road_blocks_mod:hammer"
+			id: "348ABD328C2A266C"
+			rewards: [
+				{
+					count: 16
+					id: "7005EB9CBE688640"
+					item: "apocalypsenow:money_block"
+					team_reward: true
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0E6870A3EBD7BB94"
+					table_id: 8131785177084550756L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F1F76D17B93F4EF"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B4F054A92D6A274"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+			]
+			subtitle: "&f升级商店解锁更多店铺内容"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "059E956B54B7FBCF"
+					item: {
+						Count: 1
+						id: "sophisticatedstorage:iron_chest"
+						tag: {
+							woodType: "oak"
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "25C2BAA32523AB2D"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "2AD0A841B6EB914F"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "677927A180E67EF5"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "7A861BE94157902C"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "34A128CD34B8A06F"
+					item: "mryh:high_permession"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "4F040620927340E8"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			title: "&f商店升级III"
+			x: 4.9d
+			y: -6.9d
+		}
+		{
+			can_repeat: false
+			dependencies: ["2B02105EF7863886"]
+			icon: "apocalypsenow:bricktoys"
+			id: "0065DF81D5F82D8C"
+			rewards: [{
+				count: 10
+				id: "52FF9B22C2BFDE5A"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&f嘿朋友，我还需要一些&a木材&f和&a告示牌&f来额外扩充我的商店，如果你有时间的话请帮我收集一下材料，感激不尽。扩充完后我会出售一些&a限量稀有物品"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "32067DA1195B5573"
+					item: "minecraft:oak_hanging_sign"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "023F973CE0C307AF"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "4F7C1DDF9421F9F9"
+					item: "apocalypsenow:nailbox"
+					type: "item"
+				}
+			]
+			title: "&f杂物商的请求①"
+			x: -1.5d
+			y: -6.3d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"17041EA558F2D510"
+				"0065DF81D5F82D8C"
+			]
+			icon: "apocalypsenow:bricktoys"
+			id: "40363C55F1856093"
+			rewards: [
+				{
+					count: 10
+					id: "30B81CD275374707"
+					item: "apocalypsenow:money_block"
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "45F0CE00393EFB2C"
+					table_id: 7441099875988813067L
+					team_reward: true
+					title: "&d杂物商的谢礼"
+					type: "random"
+				}
+			]
+			subtitle: "&f感谢你上次的帮助！这次店里突然窜进来了只野生的耄耋弄坏了些东西，如果你有时间的话还请你帮我收集下材料，打整完后我会报答你些&a好东西&f,以及会上架些&a限量物品&f."
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "5CEA227E0852DB38"
+					item: "apocalypsenow:large_shelves"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "6B196A81161BA946"
+					item: "zombie_extreme:computer_monitor"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4CEABBFA61E6DB1C"
+					item: "zombiekit:vacuum_packaging_machine"
+					type: "item"
+				}
+			]
+			title: "&f杂物商的请求②"
+			x: -1.5d
+			y: -7.3d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2124654DC53A7F13"]
+			icon: "minecraft:cobblestone"
+			id: "2469305D3114D216"
+			rewards: [{
+				count: 64
+				id: "16720321E4AD096C"
+				item: "minecraft:cobblestone"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "0F3D8EED57B13557"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&f圆石购买"
+			x: 2.8d
+			y: -8.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2124654DC53A7F13"]
+			icon: "minecraft:mossy_cobblestone"
+			id: "51AB2A67C4082DAC"
+			rewards: [{
+				count: 64
+				id: "5846FA80405B36F1"
+				item: "minecraft:mossy_cobblestone"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "5EDA66F7DDAF082B"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&f苔石购买"
+			x: 1.7999999999999998d
+			y: -8.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2124654DC53A7F13"]
+			icon: "minecraft:smooth_stone"
+			id: "0C3FBB90D5C402E1"
+			rewards: [{
+				count: 64
+				id: "5F151F6A319CCC39"
+				item: "minecraft:smooth_stone"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				count: 32L
+				id: "4C26ACA78F9AC8D0"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&f平滑石头购买"
+			x: 0.7999999999999998d
+			y: -8.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2124654DC53A7F13"]
+			icon: "minecraft:cobbled_deepslate"
+			id: "11B743755C808EA4"
+			rewards: [{
+				count: 64
+				id: "7B5D31D6D3D9A601"
+				item: "minecraft:cobbled_deepslate"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "39B62F51F62557C2"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&f深板岩圆石购买"
+			x: -0.20000000000000018d
+			y: -8.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2124654DC53A7F13"]
+			icon: "minecraft:dirt"
+			id: "515C6138010CC9B2"
+			rewards: [{
+				count: 64
+				id: "52F4726FD3E2C3DA"
+				item: "minecraft:dirt"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "0F4D041413097A9E"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&f泥巴购买"
+			x: -1.2000000000000002d
+			y: -8.9d
+		}
+		{
+			can_repeat: true
+			dependencies: ["2124654DC53A7F13"]
+			icon: "minecraft:bricks"
+			id: "4A4BB330559711B4"
+			rewards: [{
+				count: 64
+				id: "5BD3865E2C732B11"
+				item: "minecraft:bricks"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				count: 128L
+				id: "7EE10F02DD2698FC"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&f砖块购买"
+			x: -2.2d
+			y: -8.9d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"3D7FC4F41B660DD6"
+			]
+			icon: "immersiveengineering:drillhead_steel"
+			id: "322E151A4C8418DA"
+			rewards: [{
+				count: 20
+				id: "4B29AEC94C685E0A"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&f嘿铁子，如果你想要&a更珍稀的矿石&f可以考虑帮我找些设备，这样我能去&d更深的矿脉&f进行采集"
+			tasks: [
+				{
+					consume_items: true
+					id: "47451C0DF816AAA5"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "03952EF97A692CA5"
+					item: "apocalypsenow:breathingfiltermodule"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "7A96C09BEE447AC0"
+					item: "minecraft:lantern"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "756AA59EFA5FBF2E"
+					item: "sophisticatedbackpacks:diamond_backpack"
+					type: "item"
+				}
+			]
+			title: "&f矿石商的请求①"
+			x: -2.5d
+			y: -6.3d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"3D7FC4F41B660DD6"
+				"322E151A4C8418DA"
+			]
+			icon: "immersiveengineering:drillhead_steel"
+			id: "106B9602B10E1A10"
+			rewards: [
+				{
+					count: 20
+					id: "0D268C5BFD2449E5"
+					item: "apocalypsenow:money_block"
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "58CD6B8EC147EA6D"
+					table_id: 8182661729095487964L
+					team_reward: true
+					title: "&d矿石商的谢礼"
+					type: "random"
+				}
+			]
+			subtitle: "&f嘿铁子，越往下矿坑里面就越危险。如果你想要&a更稀有的矿石&f请帮我找一些能防身的家伙，这样我能去&d更深的矿脉&f里面采集"
+			tasks: [
+				{
+					consume_items: true
+					count: 10L
+					id: "5292ABEF600425DD"
+					item: {
+						Count: 1
+						id: "endrem:magical_eye"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7F89A947D86DA5E1"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "apocalypsenow:red_football_armor_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "3BCD4A5D8941D74A"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: {
+								Items: [ ]
+								Size: 21
+							}
+						}
+						id: "immersiveengineering:revolver"
+					}
+					type: "item"
+				}
+			]
+			title: "&f矿石商的请求②"
+			x: -2.5d
+			y: -7.3d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"2BCF701EAAFD2686"
+			]
+			icon: "minecraft:bread"
+			id: "1B5389956DCA0634"
+			rewards: [{
+				count: 10
+				id: "5BAB86B1F73505BB"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&f你好幸存者，最近几天农田遭受虫灾比较严重，你能帮我找一些驱虫的物品吗？打理完农田后我会出售&a更多新鲜作物&f和&a美食"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "085510B86541EDA3"
+					item: "apocalypsenow:cigarettes"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "471F96FE488FA95D"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:water"
+							Purity: 3
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "092E7A55EAAAFE9D"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+			]
+			title: "&f食物商的请求①"
+			x: -3.5d
+			y: -6.3d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"17041EA558F2D510"
+				"2BCF701EAAFD2686"
+				"1B5389956DCA0634"
+			]
+			icon: "minecraft:bread"
+			id: "2E3D4DD998279B04"
+			rewards: [
+				{
+					count: 10
+					id: "6E8A18A3C8F8E946"
+					item: "apocalypsenow:money_block"
+					team_reward: true
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B65B56FD4A955F0"
+					table_id: 8263113887817522279L
+					team_reward: true
+					type: "random"
+				}
+			]
+			subtitle: "&f感谢你上次的帮助幸存者！这次来找你是因为我们的厨师最近身体不适没办法做菜，我听闻你的厨艺精湛想找你来帮帮忙。忙完这几天我会报答你一份&a谢礼&f,以及之后你有自己&a烹饪的美食&f也可以来我们这进行&d售卖"
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "52ECEABD3A0FF139"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "272D671EE11C7DC0"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4062D0F555453ED8"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "59A9104B396FD5EF"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "5504046834095FB7"
+					item: {
+						Count: 1
+						id: "farmersdelight:iron_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "513E7BEA1A203B4B"
+					item: {
+						Count: 1
+						id: "refurbished_furniture:spatula"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&f食物商的请求②"
+			x: -3.5d
+			y: -7.3d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"65644B7C669873A3"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 7
+					GunFireMode: "SEMI"
+					GunId: "tacz:deagle_golden"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "5EB6B3A2A49A71D4"
+			rewards: [{
+				count: 30
+				id: "037F8F56B2E96559"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&f老朋友，我有个事儿需要你的帮助。最近幸存者营地周围来了一些夺掠者，目前不清楚有多少人，但我们需要&a更多防具&f保护自己，你能帮我收集一下这些东西吗？后续如果你有&a多余的防具&f可以来我这里&d进行售卖"
+			tasks: [
+				{
+					consume_items: true
+					id: "4C79846BF770B6DC"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "zombie_extreme:police_suit_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "74A61F52477E2362"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "zombie_extreme:police_suit_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 5L
+					id: "62AE6ABC59697C32"
+					item: "apocalypsenow:cloth"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 5L
+					id: "10150F15535A6BF0"
+					item: "apocalypsenow:textilethread"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 5L
+					id: "17A051AA9DA45DB0"
+					item: "apocalypsenow:scrapmetal"
+					type: "item"
+				}
+			]
+			title: "&f武器商的请求①"
+			x: -4.5d
+			y: -6.3d
+		}
+		{
+			can_repeat: false
+			dependencies: [
+				"2B02105EF7863886"
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+				"5EB6B3A2A49A71D4"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 7
+					GunFireMode: "SEMI"
+					GunId: "tacz:deagle_golden"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "07E5D0ED4EBDC50C"
+			rewards: [
+				{
+					count: 40
+					id: "7AD081588F4FD28C"
+					item: "apocalypsenow:money_block"
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "30595F3E196791D9"
+					table_id: 1519062449361409651L
+					team_reward: true
+					title: "&d武器商的谢礼"
+					type: "random"
+				}
+			]
+			subtitle: "&f嘿老朋友好久不见，感谢你上次的帮助我们已经把周围的夺掠者都赶走了。但是最近我感受到附近的尸群异常躁动，可能过不了多久会有尸潮来袭，你能帮我搜集些物资吗？作为回报我会送你&d一份礼物。&f等度过这道难关后我会开始&d收购更多防具"
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "402C5A0AC9A695DF"
+					item: "zombiekit:molotov_cocktail"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "33C3E99081F6B192"
+					item: "zombie_extreme:barbed_fence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "7E8F26E402A51E6E"
+					item: "zombie_extreme:metal_fence"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "401B971C733FAEC2"
+					item: "zombie_extreme:personnel_mine"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "1C160AE845201710"
+					item: {
+						Count: 1
+						id: "zombiekit:fuel_canister"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&f武器商的请求②"
+			x: -4.5d
+			y: -7.3d
+		}
+	]
+	title: "&a幸存者商店"
+}

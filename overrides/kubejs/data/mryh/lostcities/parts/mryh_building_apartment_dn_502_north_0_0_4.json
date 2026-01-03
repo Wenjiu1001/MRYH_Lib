@@ -1,0 +1,225 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "Ͽ",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "Β",
+        "block": "zombie_extreme:wooden_barricades[facing\u003dsouth]"
+      },
+      {
+        "char": "G",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "H",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "undead_revamp2:thesmoker"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "403s",
+          "x": 370,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -52,
+          "z": 77,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "o",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ι",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "W",
+        "block": "minecraft:spruce_trapdoor[facing\u003deast,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ί",
+        "block": "zombie_extreme:wooden_barricades[facing\u003dnorth]"
+      },
+      {
+        "char": "j",
+        "block": "doomsday_decoration:waterpipe_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:quartz_bricks"
+      },
+      {
+        "char": "Ф",
+        "block": "zombie_extreme:birdsnest[facing\u003dwest]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 376,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -35,
+          "Items": [],
+          "z": 67,
+          "id": "zombie_extreme:birdsnest"
+        }
+      },
+      {
+        "char": "ϻ",
+        "block": "minecraft:quartz_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:quartz_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaabbbbϿϿbba",
+      "aaaaaaaabbΒΒΒΒba",
+      "aaaaaaaabbaGGaba",
+      "aaaaaaaaabHaaabb",
+      "aaaaaaaaabbbbbba",
+      "aaaaaaabbbaaaabb",
+      "abbbbbbbbbaaaaba",
+      "abaaaaaabaaGaabb",
+      "abaaaaaabaaoaaba",
+      "abaaΙaaabaaoaabb",
+      "abaaΙaaabaaoaaba",
+      "abWaaaaabaaaaaba",
+      "abWaaΊΊabaaaaaba",
+      "abbbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaja"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaadddddddda",
+      "aaaaaaaaadccccda",
+      "aaaaaaaaФdccccda",
+      "aaaaaaaaadccccdϻ",
+      "aaaaaaaaadccccda",
+      "aaaaaaaaadccccdϻ",
+      "adddddddddccccda",
+      "adccccccccccccdϻ",
+      "adccccccccccccda",
+      "adccccccccccccdb",
+      "adccccccccccccda",
+      "adccccccccccccda",
+      "adccccccccccccda",
+      "hddddddddddddddb",
+      "hhaaaaaaaaaaaaja"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaab",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaab",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaab",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaab",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaab",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaaa",
+      "adaaaaaaaaaaaaab",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "addddddddddddddd",
+      "adddddddddddddda",
+      "adddddddddddddda",
+      "adddddddddddddda",
+      "addddddddddddddd",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

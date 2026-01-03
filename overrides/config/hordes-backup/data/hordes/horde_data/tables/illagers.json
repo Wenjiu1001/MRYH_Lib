@@ -1,0 +1,84 @@
+[
+	{
+		"entity": "minecraft:pillager",
+		"weight": 0,
+		"first_day": 0,
+		"last_day": 0
+	},
+	{
+		"entity": "minecraft:vindicator",
+		"weight": 0,
+		"first_day": 0,
+		"last_day": 0
+	},
+	{
+		"entity": "minecraft:witch",
+		"weight": 0,
+		"first_day": 20,
+		"last_day": 0
+	},
+	{
+		"entity": "minecraft:ravager",
+		"weight": 0,
+		"first_day": 30,
+		"last_day": 40
+	},
+	{
+		"entity": "minecraft:evoker",
+		"weight": 0,
+		"first_day": 40,
+		"last_day": 40
+	},
+	{
+		"entity": "minecraft:illusioner",
+		"weight": 5,
+		"first_day": 50,
+		"last_day": 0
+	},
+	{
+		"entity": "minecraft:ravager",
+		"weight": 0,
+		"first_day": 50,
+		"last_day": 0,
+		"nbt": "{Passengers:[{id:evoker}]}"
+	},
+	{
+		"entity": "minecraft:ravager",
+		"weight": 0,
+		"first_day": 50,
+		"last_day": 0,
+		"nbt": "{Passengers:[{id:pillager}]}"
+	},	
+                {
+		"entity": "minecraft:zombie",
+		"weight": 50,
+		"first_day": 0,
+		"last_day": 0,
+		"min_spawns": 10,
+		"max_spawns": 20
+	},
+	{
+		"entity": ["zombie_extreme:infected","zombie_extreme:goon","zombie_extreme:crawler","zombie_extreme:explosive_infected"]
+		"weight": 30,
+		"first_day": 0,
+		"last_day": 0,
+		"min_spawns": 5,
+		"max_spawns": 10
+	},
+	{
+		"entity": ["zombie_extreme:clicker","zombie_extreme:inflated","zombie_extreme:revived","zombie_extreme:night_hunter"]
+		"weight": 15,
+		"first_day": 0,
+		"last_day": 0,
+		"min_spawns": 3,
+		"max_spawns": 5
+	},
+	{
+		"entity": ["zombie_extreme:rat_king","zombie_extreme:demolisher","zombie_extreme:zero_patient","zombie_extreme:infected_juggernaut"]
+		"weight": 5,
+		"first_day": 0,
+		"last_day": 0,
+		"min_spawns": 1,
+		"max_spawns": 2
+	}
+]

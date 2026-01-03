@@ -1,0 +1,203 @@
+{
+  "style": "mryh:general_style",
+  "inherit": "citystyle_config",
+  "streetblocks": {
+    "border": "y",
+    "wall": "w",
+    "street": "S",
+    "streetbase": "b",
+    "streetvariant": "B",
+    "parts": {
+      "all": [
+        "mryh:mryh_base_street_all"
+      ],
+      "t": [
+        "mryh:mryh_base_street_t"
+      ],
+      "straight": [
+        "mryh:mryh_base_street_straight"
+      ],
+      "bend": [
+        "mryh:mryh_base_street_bend"
+      ],
+      "end": [
+        "mryh:mryh_base_street_end"
+      ],
+      "none": [
+        "mryh:mryh_base_street_none"
+      ],
+      "full": [
+        "mryh:mryh_base_street_full"
+      ]
+    }
+  },
+  "parkblocks": {
+    "elevation": "x"
+  },
+  "corridorblocks": {
+    "roof": " ",
+    "glass": " "
+  },
+  "railblocks": {
+    "railmain": " "
+  },
+  "sphereblocks": {
+    "glass": "Z",
+    "border": "9",
+    "inner": "b"
+  },
+  "selectors": {
+    "buildings": [
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_1_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_201_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_202_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_203_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_301_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_302_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_303_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_303_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_apartment_dn_502_0_0"
+      }
+    ],
+    "multibuildings": [
+      {
+        "factor": 200,
+        "value": "mryh:mryh_building_research_institute_break"
+      },
+      {
+        "factor": 100,
+        "value": "mryh:mryh_building_prison_safe"
+      },
+      {
+        "factor": 100,
+        "value": "mryh:mryh_building_prison"
+      },
+      {
+        "factor": 200,
+        "value": "mryh:mryh_building_fire_factory_break"
+      },
+      {
+        "factor": 200,
+        "value": "mryh:mryh_building_fire_factory"
+      }
+    ],
+    "bridges": [
+      {
+        "factor": 0.5,
+        "value": "bridge_open"
+      },
+      {
+        "factor": 0.5,
+        "value": "bridge_covered"
+      }
+    ],
+    "fronts": [
+      {
+        "factor": 0.01,
+        "value": "mryh:t"
+      }
+    ],
+    "stairs": [
+      {
+        "factor": 0.01,
+        "value": "mryh:stair"
+      }
+    ],
+    "fountains": [
+      {
+        "factor": 1,
+        "value": "mryh:park_5_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_8_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_11_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_12_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_14_0_0_0"
+      }
+    ],
+    "parks": [
+      {
+        "factor": 1,
+        "value": "mryh:park_1_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_2_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_3_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_4_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_6_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_7_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_9_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_10_0_0_0"
+      },
+      {
+        "factor": 1,
+        "value": "mryh:park_13_0_0_0"
+      }
+    ],
+    "raildungeons": [
+      {
+        "factor": 1.0,
+        "value": "rail_dungeon1"
+      },
+      {
+        "factor": 1.0,
+        "value": "rail_dungeon2"
+      }
+    ]
+  }
+}

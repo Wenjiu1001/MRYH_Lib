@@ -1,0 +1,75 @@
+{
+  "armorSetName": "Survivor_1",
+  "performanceMode": true,
+  "head": {
+    "itemKey": "apocalypsenow:snowghillie_helmet",
+    "mixAndMatch": [
+      "apocalypsenow:biohazard_helmet",
+      "apocalypsenow:rusty_helmet",
+      "apocalypsenow:swat_helmet",
+      "apocalypsenow:soldier_helmet",
+      "apocalypsenow:divingsuit_helmet"
+    ]
+  },
+  "chest": {
+    "itemKey": "apocalypsenow:snowghillie_chestplate",
+    "mixAndMatch": [
+      "apocalypsenow:biohazard_chestplate",
+      "apocalypsenow:rusty_chestplate",
+      "apocalypsenow:swat_chestplate",
+      "apocalypsenow:soldier_chestplate",
+      "apocalypsenow:divingsuit_chestplate"
+    ]
+  },
+  "legs": {
+    "itemKey": "apocalypsenow:snowghillie_leggings",
+    "mixAndMatch": [
+      "apocalypsenow:biohazard_leggings",
+      "apocalypsenow:rusty_leggings",
+      "apocalypsenow:swat_leggings",
+      "apocalypsenow:soldier_leggings",
+      "apocalypsenow:divingsuit_leggings"
+    ]
+  },
+  "boots": {
+    "itemKey": "apocalypsenow:snowghillie_boots",
+    "mixAndMatch": [
+      "apocalypsenow:biohazard_boots",
+      "apocalypsenow:rusty_boots",
+      "apocalypsenow:swat_boots",
+      "apocalypsenow:soldier_boots",
+      "apocalypsenow:divingsuit_boots"
+    ]
+  },
+  "partialBonusRequiredAmount": 2,
+  "partialSetBonuses": [
+    {
+      "type": "attribute",
+      "name": "minecraft:generic.max_health",
+      "value": 4.0,
+      "modifierUUID": "7ae4fee4-6c69-48f8-beaf-95636aefda8e",
+      "description": "tooltips.mryh.armor.Survivor_1.1",
+      "attributeOperation": 0,
+      "interactionType": "self",
+      "hideBonusDescription": false,
+      "onlyImmuneToNewEffects": false
+    }
+  ],
+  "fullSetBonuses": [
+    {
+      "type": "attribute",
+      "name": "minecraft:generic.max_health",
+      "value": 4.0,
+      "modifierUUID": "2a0ed809-70e0-4f94-88a0-d05c9f73974a",
+      "description": "tooltips.mryh.armor.Survivor_1.1",
+      "attributeOperation": 0,
+      "interactionType": "self",
+      "hideBonusDescription": false,
+      "onlyImmuneToNewEffects": false
+    }
+  ],
+  "hideGeneratedTooltip": false,
+  "customTooltips": [
+    "tooltips.mryh.armor.Survivor"
+]
+}

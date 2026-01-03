@@ -1,0 +1,99 @@
+type = menu
+
+customization-meta {
+  identifier = net.minecraft.client.gui.screens.worldselection.SelectWorldScreen
+  randomgroup = 1
+  renderorder = foreground
+  randommode = false
+  randomonlyfirsttime = false
+}
+
+customization {
+  keepaspectratio = false
+  action = backgroundoptions
+}
+
+customization {
+  orientation = bottom-right
+  basecolor = #ffff00
+  shadow = true
+  rotation = 0.0
+  scale = 0.75
+  refresh = false
+  bouncing = true
+  vanilla-like = false
+  x = -70
+  actionid = 16e3940d-1521-4e6d-ab43-67d3b1a01bf01732109909586
+  action = addsplash
+  y = -19
+  text = B站：温酒故长安_
+}
+
+customization {
+  orientation = top-left
+  basecolor = #ffff00
+  shadow = true
+  rotation = 0.0
+  scale = 0.8
+  refresh = false
+  bouncing = false
+  vanilla-like = false
+  x = 34
+  actionid = b74bc71b-0ca9-4139-831a-7e37768f26c31732110050043
+  action = addsplash
+  y = 13
+  text = 温馨提示：请勿二次分发
+}
+
+customization {
+  orientation = top-left
+  basecolor = #ffff00
+  shadow = true
+  rotation = 0.0
+  scale = 0.8
+  refresh = false
+  bouncing = false
+  vanilla-like = false
+  x = 37
+  actionid = 67d53867-3117-4179-aa4c-810280b0fed71732110168971
+  action = addsplash
+  y = 27
+  text = 此为测试版本，不代表最终品质
+}
+
+customization {
+  identifier = %id=346948%
+  action = setbuttonlabel
+  value = 选定数据链接
+}
+
+customization {
+  identifier = %id=504948%
+  action = setbuttonlabel
+  value = 构建新数据坞
+}
+
+customization {
+  identifier = %id=582972%
+  action = setbuttonlabel
+  value = 断开数据
+}
+
+customization {
+  identifier = %id=346972%
+  action = setbuttonlabel
+  value = 修改数据坞
+}
+
+customization {
+  identifier = %id=424972%
+  action = setbuttonlabel
+  value = 格式化数据
+}
+
+customization {
+  identifier = %id=504972%
+  action = setbuttonlabel
+  value = 重构数据坞
+}
+

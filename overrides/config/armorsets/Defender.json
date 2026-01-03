@@ -1,0 +1,73 @@
+{
+    "armorSetName": "Defender",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "zombiekit:standard_tactical_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "zombiekit:standard_tactical_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "zombiekit:standard_tactical_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "zombiekit:standard_tactical_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 8,
+            "modifierUUID": "0fbc30fd-a141-4336-bfaa-49a0111695eb",
+            "description": "tooltips.mryh.armor.Defender.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": 8,
+            "modifierUUID": "d229e52a-6bd0-43f1-9210-9ada1ac31242",
+            "description": "tooltips.mryh.armor.Defender.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": 4,
+            "modifierUUID": "3562005a-8ced-4ca7-a2eb-129e2b950a12",
+            "description": "tooltips.mryh.armor.Defender.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Defender.4",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Defender",
+        "tooltips.mryh.armor.Defender_1",
+        "tooltips.mryh.armor.Defender_2"
+    ]
+}

@@ -1,0 +1,28 @@
+
+#Skills: Firearms Settings
+[Skill]
+	#Multiplier for dispersion
+	#Range: 0.0 ~ 5.0
+	dispersionMultiplier = 0.25
+	#Multiplier for damage bonus decided by skill level
+	#Range: 0.0 ~ 100.0
+	damageMultiplier = 1.0
+	#Multiplier for xp gain after damaging an entity with a firearm
+	#Range: 0.0 ~ 1000.0
+	damageXpMultiplier = 0.1
+	#Multiplier for xp gain after killing an entity with a firearm
+	#Range: 0.0 ~ 1000.0
+	killXpMultiplier = 1000.0
+
+[Compat]
+	#Enable compat for MrCrayfish's Gun Mod and its dependents
+	cgm = true
+	#Enable compat for Immersive Engineering
+	ie = true
+	#Enable compat for Timeless and Classics: Zero
+	tacz = true
+	#Enable compat for Scorched Guns 2
+	scguns = true
+	#Enable compat for Just Enough Guns
+	jeg = true
+

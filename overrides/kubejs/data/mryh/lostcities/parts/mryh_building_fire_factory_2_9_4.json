@@ -1,0 +1,200 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "p",
+        "block": "apocalypsenow:ventblock"
+      },
+      {
+        "char": "j",
+        "block": "immersiveengineering:sheetmetal_iron"
+      },
+      {
+        "char": "实",
+        "block": "doomsday_decoration:nomap_trap_door_2[facing\u003dwest,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "泼",
+        "block": "immersiveengineering:transformer_hv[facing\u003dwest,mirrored\u003dfalse,multiblockslave\u003dfalse,waterlogged\u003dfalse]",
+        "tag": {
+          "dummy": 0,
+          "x": -110,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -36,
+          "z": -263,
+          "id": "immersiveengineering:transformerhv"
+        }
+      },
+      {
+        "char": "搜",
+        "block": "immersiveengineering:current_transformer[facing\u003dnorth,multiblockslave\u003dfalse,waterlogged\u003dfalse]",
+        "tag": {
+          "x": -109,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -36,
+          "z": -257,
+          "id": "immersiveengineering:energymeter_master"
+        }
+      },
+      {
+        "char": "垃",
+        "block": "immersiveengineering:transformer_hv[facing\u003dwest,mirrored\u003dfalse,multiblockslave\u003dtrue,waterlogged\u003dfalse]",
+        "tag": {
+          "dummy": 1,
+          "x": -115,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -35,
+          "z": -268,
+          "id": "immersiveengineering:transformerhv"
+        }
+      },
+      {
+        "char": "邓",
+        "block": "immersiveengineering:current_transformer[facing\u003dnorth,multiblockslave\u003dtrue,waterlogged\u003dfalse]",
+        "tag": {
+          "x": -30,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -50,
+          "z": -236,
+          "id": "immersiveengineering:energymeter_dummy"
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaapjjjj",
+      "aaaaaaaaaaapjjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaapjjjj",
+      "aaaaaaaaaaapjjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj",
+      "aaaaaaaaaaaajjjj"
+    ],
+    [
+      "aaaaaaaaaaaa实实实实",
+      "aaaaaaaaaaaa实实实实",
+      "aaaaaaaaaaaa实aaa",
+      "aaaaaaaaaaaa实泼aa",
+      "aaaaaaaaaaaa实a搜a",
+      "aaaaaaaaaaaa实实实实",
+      "aaaaaaaaaaaa实实实实",
+      "aaaaaaaaaaaa实aaa",
+      "aaaaaaaaaaaa实泼aa",
+      "aaaaaaaaaaaa实a搜a",
+      "aaaaaaaaaaaa实实实实",
+      "aaaaaaaaaaaa实实实实",
+      "aaaaaaaaaaaa实aaa",
+      "aaaaaaaaaaaa实泼aa",
+      "aaaaaaaaaaaa实a搜a",
+      "aaaaaaaaaaaa实实实实"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa垃aa",
+      "aaaaaaaaaaaaaa邓a",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa垃aa",
+      "aaaaaaaaaaaaaa邓a",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa垃aa",
+      "aaaaaaaaaaaaaa邓a",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa垃aa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa垃aa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaa垃aa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

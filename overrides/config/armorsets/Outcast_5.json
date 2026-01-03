@@ -1,0 +1,59 @@
+{
+  "armorSetName": "Outcast_5",
+  "performanceMode": true,
+  "head": {
+    "itemKey": "zombie_extreme:military_suit_helmet",
+    "mixAndMatch": [
+      "zombie_extreme:combat_armor_helmet"
+    ]
+  },
+  "chest": {
+    "itemKey": "zombie_extreme:military_suit_chestplate",
+    "mixAndMatch": [
+      "zombie_extreme:combat_armor_chestplate"
+    ]
+  },
+  "legs": {
+    "itemKey": "zombie_extreme:military_suit_leggings",
+    "mixAndMatch": [
+      "zombie_extreme:combat_armor_leggings"
+    ]
+  },
+  "boots": {
+    "itemKey": "zombie_extreme:military_suit_boots",
+    "mixAndMatch": [
+      "zombie_extreme:combat_armor_boots"
+    ]
+  },
+  "partialBonusRequiredAmount": 2,
+  "partialSetBonuses": [
+    {
+      "type": "attribute",
+      "name": "minecraft:generic.attack_knockback",
+      "value": 0.5,
+      "modifierUUID": "dbd6cac2-823a-4bd3-862c-ed9c3c7110bf",
+      "description": "tooltips.mryh.armor.Outcast_5.1",
+      "attributeOperation": 0,
+      "interactionType": "self",
+      "hideBonusDescription": false,
+      "onlyImmuneToNewEffects": false
+    }
+  ],
+  "fullSetBonuses": [
+    {
+      "type": "attribute",
+      "name": "minecraft:generic.attack_knockback",
+      "value": 0.5,
+      "modifierUUID": "2baf9b04-f5c0-441a-abb9-2396d31cc7a1",
+      "description": "tooltips.mryh.armor.Outcast_5.1",
+      "attributeOperation": 0,
+      "interactionType": "self",
+      "hideBonusDescription": false,
+      "onlyImmuneToNewEffects": false
+    }
+  ],
+  "hideGeneratedTooltip": false,
+  "customTooltips": [
+    "tooltips.mryh.armor.Outcast"
+  ]
+}

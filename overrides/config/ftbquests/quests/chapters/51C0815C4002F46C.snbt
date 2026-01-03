@@ -1,0 +1,322 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "51C0815C4002F46C"
+	group: "3E291F6D711037EB"
+	icon: "mryh:novice_cabin_spawn_item"
+	id: "51C0815C4002F46C"
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "337693EFD100C45D"
+			tasks: [{
+				id: "4CBB76CCC6612795"
+				type: "checkmark"
+			}]
+			title: "避难所"
+			x: 0.9d
+			y: 0.7000000000000001d
+		}
+		{
+			dependencies: ["337693EFD100C45D"]
+			description: ["建设美好家园"]
+			id: "77A8235608AEE750"
+			tasks: [{
+				id: "2135FCAEC8E42E0E"
+				title: "安全区建设"
+				type: "checkmark"
+			}]
+			x: 3.4d
+			y: 0.7000000000000001d
+		}
+		{
+			dependencies: ["0A88D261C8BEFE43"]
+			hide_dependency_lines: true
+			id: "7F055F75029B03FB"
+			subtitle: "&d车万女仆的教程书"
+			tasks: [{
+				id: "6E40D2E6071C3A8D"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "touhou_little_maid:memorizable_gensokyo"
+					}
+				}
+				type: "item"
+			}]
+			x: 8.2d
+			y: -0.9d
+		}
+		{
+			dependencies: ["229932F6073AAC77"]
+			hide_dependency_lines: true
+			id: "514D0955F182EF50"
+			subtitle: "加热"
+			tasks: [{
+				id: "6F5E3D812211E4B5"
+				item: "cold_sweat:boiler"
+				type: "item"
+			}]
+			x: 9.3d
+			y: 1.3000000000000003d
+		}
+		{
+			dependencies: ["77A8235608AEE750"]
+			description: [
+				"车万女仆（Touhou Little Maid）受曾经 Minecraft 日本论坛的 女仆（Little Maid Mob） 模组的思路启发，并结合东方 Project 人物元素的二次创作模组。"
+				""
+				"模组添加了功能全面的女仆，卖萌的同时还能帮助玩家完成各种辅助工作。同时围绕女仆也添加了大量其他趣味性内容，诸如雕像、手办、坐垫等内容。"
+				"{@pagebreak}"
+				"玩家需要击杀夜晚生成的妖精女仆来获取得到 P点，制作博丽的御币，通过游戏内的指导手册来修建多方块祭坛，最后通过祭坛举行仪式来召唤女仆。女仆在召唤过后能够使用手持&a附魔金苹果&r右键才能驯服，而后就可右键为女仆进行各种皮肤、功能设定了。"
+				""
+				"女仆可以非常简单的切换各种皮肤模型，可以加装各种背包、饰品、护甲、旗指物等，还能帮助你进行一些简单的种田、剪羊毛、喂食、繁殖动物等工作。"
+			]
+			icon: {
+				Count: 1
+				id: "touhou_little_maid:entity_placeholder"
+				tag: {
+					RecipeId: "touhou_little_maid:altar/spawn_box"
+				}
+			}
+			id: "0A88D261C8BEFE43"
+			rewards: [{
+				id: "12723F8B724CB65C"
+				item: "touhou_little_maid:smart_slab_init"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "0D42BF04C2839A32"
+				title: "让女仆来帮忙！"
+				type: "checkmark"
+			}]
+			x: 5.9d
+			y: -0.9d
+		}
+		{
+			dependencies: ["0A88D261C8BEFE43"]
+			hide_dependency_lines: true
+			id: "1156794146246BBE"
+			subtitle: "女仆意外死亡的复活 "
+			tasks: [{
+				id: "0DC80E31C026A237"
+				item: "touhou_little_maid:shrine"
+				type: "item"
+			}]
+			x: 7.1000000000000005d
+			y: -0.9d
+		}
+		{
+			dependencies: ["229932F6073AAC77"]
+			hide_dependency_lines: true
+			id: "3C714C91AA7F36B5"
+			subtitle: "冰镇，以雪球、粘土、雪块、冰、浮冰和水作为能源"
+			tasks: [{
+				id: "2E25C89C3CD6E05C"
+				item: "cold_sweat:icebox"
+				type: "item"
+			}]
+			x: 7.1000000000000005d
+			y: 1.3000000000000003d
+		}
+		{
+			dependencies: ["229932F6073AAC77"]
+			hide_dependency_lines: true
+			id: "462B79A23EE7A04E"
+			subtitle: "封闭环境提供保暖(冰与火)，家的感觉……"
+			tasks: [{
+				id: "6D6A7F57DD1E20BA"
+				item: "cold_sweat:hearth"
+				type: "item"
+			}]
+			x: 8.2d
+			y: 1.3000000000000003d
+		}
+		{
+			dependencies: ["0A88D261C8BEFE43"]
+			description: ["魂符可以用来储存以及放出小女仆（可无限次反复使用），每个魂符仅在空时可以储存一个已经驯服的女仆（仅限于使用物品者自己的女仆）。"]
+			hide_dependency_lines: true
+			id: "11F0F988A0B55AF3"
+			tasks: [{
+				id: "32E1637C36A00DDE"
+				item: "touhou_little_maid:smart_slab_empty"
+				type: "item"
+			}]
+			x: 9.3d
+			y: -0.9d
+		}
+		{
+			dependencies: ["77A8235608AEE750"]
+			id: "76CDA8EB085EEF3F"
+			rewards: [{
+				id: "35674EBA9F3325E5"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E5BD3DD8504AA35"
+				item: {
+					Count: 1
+					id: "securitycraft:universal_block_reinforcer_lvl1"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "安全工艺"
+			x: 5.9d
+			y: 2.4d
+		}
+		{
+			dependencies: ["76CDA8EB085EEF3F"]
+			hide_dependency_lines: true
+			id: "40D2896D537DEAC1"
+			rewards: [{
+				id: "1BBC5D888CE53280"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "01C09F4C943AE683"
+				item: "securitycraft:electrified_iron_fence"
+				type: "item"
+			}]
+			x: 9.3d
+			y: 2.4d
+		}
+		{
+			dependencies: ["76CDA8EB085EEF3F"]
+			hide_dependency_lines: true
+			id: "0664C71D954DA353"
+			rewards: [{
+				id: "56A04726E1D555B8"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7CF332B22E3B5540"
+				item: "securitycraft:sentry"
+				type: "item"
+			}]
+			x: 10.4d
+			y: 2.4d
+		}
+		{
+			dependencies: ["76CDA8EB085EEF3F"]
+			hide_dependency_lines: true
+			id: "2FC6C4512A2AA6F6"
+			rewards: [{
+				id: "49800A1B120E1723"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "55A536C803375CC9"
+				item: {
+					Count: 1
+					id: "securitycraft:universal_block_reinforcer_lvl2"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 7.1000000000000005d
+			y: 2.4d
+		}
+		{
+			dependencies: ["76CDA8EB085EEF3F"]
+			hide_dependency_lines: true
+			id: "375724225F7B76BD"
+			rewards: [{
+				id: "6B9AFCB6703134C5"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7312BA178DC59746"
+				item: "securitycraft:universal_block_reinforcer_lvl3"
+				type: "item"
+			}]
+			x: 8.2d
+			y: 2.4d
+		}
+		{
+			dependencies: ["77A8235608AEE750"]
+			id: "229932F6073AAC77"
+			tasks: [{
+				id: "00F14A4FF05E04EA"
+				item: "cold_sweat:thermometer"
+				type: "item"
+			}]
+			title: "冷汗"
+			x: 5.9d
+			y: 1.3000000000000003d
+		}
+		{
+			dependencies: ["77A8235608AEE750"]
+			description: ["手持近战武器shift+右键村民可以将村民变为警卫村民"]
+			id: "70D229548A12888F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A223B0375939DEC"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "28621C27956E095F"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "警卫村民"
+			x: 5.9d
+			y: 0.20000000000000007d
+		}
+		{
+			dependencies: ["70D229548A12888F"]
+			description: ["警卫村民已经可以使用TACZ枪械了！"]
+			hide_dependency_lines: true
+			id: "1EE20F56D1F931A4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15300C1AA2C14A96"
+				table_id: 2817020068662278935L
+				type: "random"
+			}]
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "tacz:modern_kinetic_gun"
+					tag: {
+						GunCurrentAmmoCount: 30
+						GunFireMode: "AUTO"
+						GunId: "emxarms:emx_umx57"
+						HasBulletInBarrel: 1b
+					}
+				}
+				id: "2044A111841EC2BD"
+				item: {
+					Count: 1
+					id: "cgm:pistol"
+					tag: {
+						AmmoCount: 16
+					}
+				}
+				type: "item"
+			}]
+			title: "持枪村民"
+			x: 7.1000000000000005d
+			y: 0.20000000000000007d
+		}
+	]
+	title: "固若金汤"
+}

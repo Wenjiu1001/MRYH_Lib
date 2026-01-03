@@ -1,0 +1,247 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "虚",
+        "block": "immersiveengineering:steel_slope[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": 548,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 61,
+          "z": -68,
+          "totalLength": 1,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "1b"
+        }
+      },
+      {
+        "char": "c",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "閒",
+        "block": "doomsday_decoration:base[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "immersiveengineering:sheetmetal_iron"
+      },
+      {
+        "char": "耳",
+        "block": "immersiveengineering:steel_slope[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": 548,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -1,
+          "z": -83,
+          "totalLength": 1,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "1b"
+        }
+      },
+      {
+        "char": "逝",
+        "block": "minecraft:lime_terracotta"
+      },
+      {
+        "char": "彦",
+        "block": "immersiveengineering:sheetmetal_colored_light_gray"
+      },
+      {
+        "char": "盃",
+        "block": "doomsday_decoration:ironplate_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "悟",
+        "block": "doomsday_decoration:ironplate_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "涵",
+        "block": "doomsday_decoration:ironplate_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "谋",
+        "block": "doomsday_decoration:ironplate_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "咪",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "贡",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "apocalypsenow:walker_8"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "149s",
+          "x": 523,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 1,
+          "z": -49,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "毅",
+        "loot": "mryh:chest_loot_oil_rig_2",
+        "block": "doomsday_decoration:safe[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 542,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 64,
+          "Items": [],
+          "z": -71,
+          "id": "doomsday_addon:container"
+        }
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaa虚虚aaaaaaaaaa",
+      "aaaaccaaaaaaaaaa",
+      "aaaaccaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaa閒ada閒aa",
+      "aaaaaaaaa閒aaa閒aa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaccaaaaaaaaaa",
+      "aaaaccaaaaaaaaaa",
+      "aaaa耳耳aaaaaaaaaa"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aa逝逝逝逝逝逝逝逝逝逝逝逝逝逝",
+      "aa逝accaaaaaaaaaa",
+      "aa逝accaaaaaaaaaa",
+      "aa逝a耳耳aaaaaaaaaa",
+      "aa逝aaaaaaaaaaaaa",
+      "aa逝aaaaaa閒彦彦a閒aa",
+      "aa逝aaaaaa閒a彦a閒aa",
+      "aa逝aaaaaaaaaaaaa",
+      "aa逝aaaaaaaaaaaaa",
+      "aa逝a虚虚aaaaaaaaaa",
+      "aa逝accaaaaaaaaaa",
+      "aa逝accaaaaaaaaaa",
+      "aa逝逝逝逝逝逝逝逝逝逝逝逝逝逝"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aa逝逝逝逝逝逝逝逝逝逝逝逝逝逝",
+      "aa逝a虚虚aaaaaaaaaa",
+      "aa逝acccccccccccc",
+      "aa逝acccccccccccc",
+      "aa逝accaaaaaaaaaa",
+      "aa逝accaadd彦彦ddaa",
+      "aa逝accaadd彦彦ddaa",
+      "aa逝accaaaaaaaaaa",
+      "aa逝accaaaaaaaaaa",
+      "aa逝acccccccccccc",
+      "aa逝acccccccccccc",
+      "aa逝a耳耳aaaaaaaaaa",
+      "aa逝逝逝逝逝逝逝逝逝逝逝逝逝逝"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aa逝逝逝逝逝逝逝逝逝逝逝逝逝逝",
+      "aa逝盃盃盃盃盃盃盃盃盃盃盃盃盃",
+      "aa逝悟cccccccccccc",
+      "aa逝悟cccccccccccc",
+      "aa逝悟cc盃涵彦彦悟涵彦彦悟涵",
+      "aa逝谋cc悟涵逝逝逝逝逝逝悟涵",
+      "aa逝谋cc悟涵咪咪咪咪咪咪悟涵",
+      "aa逝谋cc悟涵逝逝逝逝逝逝悟涵",
+      "aa逝谋cc悟涵彦彦悟涵彦彦悟涵",
+      "aa逝谋cccccccccccc",
+      "aa逝谋cccccccccccc",
+      "aa逝悟谋谋谋谋谋谋谋谋谋谋谋谋",
+      "aa逝逝逝逝逝逝逝逝逝逝逝逝逝逝"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aa逝逝逝逝逝逝逝逝逝逝逝逝逝逝",
+      "aa逝a耳耳aaaaaaaaaa",
+      "aa逝aaaaaaaaaaaaa",
+      "aa逝aaaaaaaaaaaaa",
+      "aa逝accaa彦彦aa彦彦aa",
+      "aa逝aa贡aa逝逝逝逝逝逝aa",
+      "aa逝aaaaa逝逝逝逝逝逝毅a",
+      "aa逝aaaaa逝逝逝逝逝逝aa",
+      "aa逝accaa彦彦aa彦彦aa",
+      "aa逝aaaaaaaaaaaaa",
+      "aa逝aaaaaaaaaaaaa",
+      "aa逝a虚虚aaaaaaaaaa",
+      "aa逝逝逝逝逝逝逝逝逝逝逝逝逝逝"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaa虚虚aaaaaaaaaa",
+      "aaaaccaaaaaaaaaa",
+      "aaaa耳耳aaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaccaaaaaaaaaa",
+      "aaaaaaaa咪咪aa咪咪aa",
+      "aaaaaaaa咪咪aa咪咪aa",
+      "aaaaaaaa咪咪aa咪咪aa",
+      "aaaaccaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaa虚虚aaaaaaaaaa",
+      "aaaaccaaaaaaaaaa",
+      "aaaa耳耳aaaaaaaaaa"
+    ]
+  ]
+}

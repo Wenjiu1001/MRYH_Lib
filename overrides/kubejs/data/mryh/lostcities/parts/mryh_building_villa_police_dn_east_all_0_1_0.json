@@ -1,0 +1,923 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:grass_block[snowy\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:blue_concrete"
+      },
+      {
+        "char": "ϰ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003deast,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ͼ",
+        "block": "create:framed_glass_door[facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": 75,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "z": -510,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "·",
+        "block": "doomsday_decoration:wastepaper_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϲ",
+        "block": "doomsday_decoration:fire_extinguisher[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": ";",
+        "block": "create:framed_glass_door[facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": 75,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "z": -509,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "σ",
+        "block": "doomsday_decoration:fire_extinguisher[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "υ",
+        "block": "doomsday_decoration:parkbenches[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϯ",
+        "block": "refurbished_furniture:white_kitchen_cabinetry[facing\u003dwest,shape\u003dinside_corner_right]"
+      },
+      {
+        "char": "Ψ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "refurbished_furniture:white_kitchen_drawer[facing\u003dnorth,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 73,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -508,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "ϫ",
+        "block": "minecraft:birch_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ϒ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "refurbished_furniture:white_kitchen_drawer[facing\u003dwest,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 72,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -507,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "Ϊ",
+        "block": "doomsday_decoration:office_chair[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "J",
+        "block": "refurbished_furniture:white_basin[facing\u003dwest]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 66,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "z": -506,
+          "id": "refurbished_furniture:basin"
+        }
+      },
+      {
+        "char": "Ϸ",
+        "block": "refurbished_furniture:white_kitchen_cabinetry[facing\u003dsouth,shape\u003dinside_corner_right]"
+      },
+      {
+        "char": "ϣ",
+        "block": "doomsday_decoration:waterdispenser[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ψ",
+        "block": "refurbished_furniture:white_toilet[facing\u003dsouth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 67,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "z": -505,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "ώ",
+        "block": "doomsday_decoration:airconditioning[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "΅",
+        "block": "minecraft:dark_oak_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ω",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "doomsday_decoration:carton[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 66,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -503,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ϲ",
+        "block": "doomsday_decoration:shelf[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϴ",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ϻ",
+        "block": "doomsday_decoration:policecar_2[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 71,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -501,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ϓ",
+        "block": "doomsday_decoration:policecar_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϣ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "doomsday_decoration:toolbox[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 67,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -500,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ϝ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "doomsday_decoration:shelf_4[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 66,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": -499,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "π",
+        "block": "doomsday_decoration:leftescalator[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "͵",
+        "block": "create:framed_glass_door[facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "8",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϳ",
+        "block": "create:framed_glass_door[facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "ύ",
+        "block": "minecraft:birch_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Ͼ",
+        "block": "zombie_extreme:computer_monitor[facing\u003deast]"
+      },
+      {
+        "char": "Ϙ",
+        "block": "doomsday_decoration:host[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϭ",
+        "block": "doomsday_decoration:aircondition_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ͻ",
+        "block": "minecraft:dark_oak_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ϖ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "doomsday_decoration:carton_3[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 66,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -58,
+          "Items": [],
+          "z": -503,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "ϟ",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ϕ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "doomsday_decoration:carton_3[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 67,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -58,
+          "Items": [],
+          "z": -499,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "y",
+        "block": "create:framed_glass_trapdoor[facing\u003dwest,half\u003dtop,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "r",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ͱ",
+        "block": "doomsday_decoration:roundlamps[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Δ",
+        "block": "doomsday_decoration:roundlamps[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ί",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "refurbished_furniture:white_kitchen_storage_cabinet[facing\u003dwest,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 72,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "Items": [],
+          "z": -501,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "4",
+        "block": "doomsday_decoration:roundlamps_3[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ώ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "refurbished_furniture:white_kitchen_storage_cabinet[facing\u003dwest,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 72,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -49,
+          "Items": [],
+          "z": -500,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "ϼ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "doomsday_decoration:carton_2[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 67,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": -503,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "o",
+        "block": "doomsday_decoration:shutter_5[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϡ",
+        "loot": "mryh:chest_loot_public_high_loot",
+        "block": "refurbished_furniture:dark_oak_crate[open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 66,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": -499,
+          "id": "refurbished_furniture:crate"
+        }
+      },
+      {
+        "char": "ϱ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "doomsday_decoration:carton_3[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 67,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": -499,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "t",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dwest,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Θ",
+        "block": "doomsday_decoration:leftescalator[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "p",
+        "block": "doomsday_decoration:guardrail[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "e",
+        "block": "create:blue_seat[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϫ",
+        "block": "doomsday_decoration:cornerguardrail[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϩ",
+        "block": "doomsday_decoration:guardrail[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003deast,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Μ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "zombie_extreme:trash_bucket[facing\u003dsouth]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 66,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "Items": [],
+          "z": -506,
+          "id": "zombie_extreme:trash_bucket"
+        }
+      },
+      {
+        "char": "Z",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "refurbished_furniture:spruce_storage_cabinet[facing\u003dnorth,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 69,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": -506,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "Ρ",
+        "block": "apocalypsenow:reinforced_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Α",
+        "block": "minecraft:spruce_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ί",
+        "block": "minecraft:spruce_door[facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "μ",
+        "loot": "mryh:chest_loot_public_weapon",
+        "block": "doomsday_decoration:weapon_rack[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 73,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "Items": [],
+          "z": -505,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "z",
+        "block": "minecraft:orange_carpet"
+      },
+      {
+        "char": "ϋ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "apocalypsenow:magazine_boxes[facing\u003deast]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 72,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": -504,
+          "id": "apocalypsenow:magazine_boxes"
+        }
+      },
+      {
+        "char": "φ",
+        "block": "zombie_extreme:black_ops_cargo[facing\u003deast]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 73,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": -504,
+          "id": "zombie_extreme:black_ops_cargo"
+        }
+      },
+      {
+        "char": "η",
+        "block": "minecraft:light_gray_bed[facing\u003dsouth,occupied\u003dfalse,part\u003dfoot]",
+        "tag": {
+          "x": 70,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "z": -503,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "ι",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "apocalypsenow:magazine_boxes[facing\u003dnorth]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 72,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "Items": [],
+          "z": -503,
+          "id": "apocalypsenow:magazine_boxes"
+        }
+      },
+      {
+        "char": "ΰ",
+        "loot": "mryh:chest_loot_public_weapon",
+        "block": "doomsday_decoration:weapon_rack[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 73,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": -503,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "γ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dsouth,left\u003dfalse,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 69,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": -502,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "Ω",
+        "block": "minecraft:light_gray_bed[facing\u003dsouth,occupied\u003dfalse,part\u003dhead]",
+        "tag": {
+          "x": 70,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "z": -502,
+          "id": "minecraft:bed"
+        }
+      },
+      {
+        "char": "Ξ",
+        "block": "minecraft:birch_door[facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "ά",
+        "block": "refurbished_furniture:white_bath[facing\u003dnorth,type\u003dhead]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 74,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "z": -501,
+          "id": "refurbished_furniture:bath"
+        }
+      },
+      {
+        "char": "ξ",
+        "loot": "mryh:chest_loot_police_station",
+        "block": "apocalypsenow:washing_machine[facing\u003deast]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 72,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "Items": [],
+          "z": -500,
+          "id": "apocalypsenow:washing_machine"
+        }
+      },
+      {
+        "char": "Γ",
+        "block": "refurbished_furniture:white_bath[facing\u003dnorth,type\u003dbottom]",
+        "tag": {
+          "x": 74,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -55,
+          "z": -500,
+          "id": "refurbished_furniture:bath"
+        }
+      },
+      {
+        "char": "έ",
+        "block": "minecraft:birch_door[facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "6",
+        "block": "refurbished_furniture:white_toilet[facing\u003deast]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 74,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "z": -499,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "m",
+        "block": "doomsday_decoration:guardrail[facing\u003dsouth,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fbbbbbbbbbbbbbbf",
+      "fffffffffffffbbf"
+    ],
+    [
+      "acaϰkaaaaaaͼaa·a",
+      "acϹaaaaaaaa;aaaa",
+      "acσaaaaaaυaͼaaaa",
+      " caaaaaaaaa;aaaa",
+      "acaaaaaaϯΨΨcaaaa",
+      "accϫcaaaϒΪacaaca",
+      "acJacaaaϷaϣcaaaa",
+      "acaψcaaaaaacώ·aa",
+      "accccc΅ccccccaaa",
+      "acωϲcaaaaaaaaaaa",
+      "acaaϴaaaaaaaaaaa",
+      "acaacaaϻaaϓaaaaa",
+      "acaϢcaaaaaaaaaaa",
+      "acϝacaaaaaaaaaa·",
+      "accccccccccccaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "abbkπaaaaaa͵aaaa",
+      "ab8aaaaaaaaͿaaaa",
+      "abaaaaaaaaa͵aaaa",
+      " baaaaaaaaaͿaaaa",
+      "abaaaaaaaaabaaaa",
+      "abbύbaaaϾaabaaba",
+      "abaabaaaϘaabaaaa",
+      "abaabaaaaaϬbaaaa",
+      "abbbbbͻbbbbbbaaa",
+      "abϖabaaaaaaaaaaa",
+      "abaaϟaaaaaaaaaaa",
+      "abaabaaaaaaaaaaa",
+      "abaabaaaaaaaaaaa",
+      "abaϕbaaaaaaaaaaa",
+      "abbbbbbbbbbbbaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "abaπaaaaaaayaaaa",
+      "abraaaͰaaaayaaaa",
+      "ab8aaaaaaaayaaaa",
+      " baaaaaaaaayaaaa",
+      "abaaaaaaaaabaaaa",
+      "abbbbaaaaΔabaaba",
+      "abΊ4baaaaaabaaaa",
+      "abΏabaaaaaabaaaa",
+      "abbbbbbbbbbbbaaa",
+      "abaϼbaaaaaaaoaaa",
+      "abaabaaaaaaaoaaa",
+      "abaabaaaaaaaoaaa",
+      "abaabaaaaaaaoaaa",
+      "abϠϱbaaaaaaaoaaa",
+      "abbbbbbbbbbbbaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "abaaabbbbbbbbbta",
+      "abΘbbbbbbbbbbbta",
+      "abrbbbbbbbbbbbta",
+      " bbbbbbbbbbbbbta",
+      "abbbbbbbbbbbbbta",
+      "abbbbbbbbbbb88ba",
+      "abbbbbbbbbbbaaaa",
+      "abbbbbbbbbbbaaaa",
+      "abbbbbbbbbbbbaaa",
+      "abbbbbbbbbbbbaaa",
+      "abbbbbbbbbbbbaaa",
+      "abbbbbbbbbbbbaaa",
+      "abbbbbbbbbbbbaaa",
+      "abbbbbbbbbbbbaaa",
+      "abbbbbbbbbbbbaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "adaaapaaaaadaaea",
+      "adaϪϨaaaaaadaaea",
+      "adΘpaaaaaaadaaea",
+      " daaaaaaaaadaaea",
+      "adaaajtaaaadaaea",
+      "add΅ddddaaadeeea",
+      "adΜaaZZdddΡdaaaa",
+      "adaaaΑίdaμadaaaa",
+      "adaaazzdϋφadeaaa",
+      "adaaazηdιΰadeaaa",
+      "adaaaγΩdddddeaaa",
+      "addΞddddJaάdeaaa",
+      "apaaaaadξaΓdeaaa",
+      "apaaaaaέaa6deaaa",
+      "admmmmmdddddeaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

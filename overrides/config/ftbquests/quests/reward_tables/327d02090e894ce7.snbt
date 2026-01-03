@@ -1,0 +1,21 @@
+{
+	icon: "minecraft:respawn_anchor"
+	id: "327D02090E894CE7"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{
+			command: "/gamerule keepInventory false"
+			elevate_perms: true
+			title: "老手（死亡掉落）"
+			type: "command"
+		}
+		{
+			command: "/gamerule keepInventory true"
+			elevate_perms: true
+			title: "新手（死亡不掉落）"
+			type: "command"
+		}
+	]
+	title: "模式选择"
+}

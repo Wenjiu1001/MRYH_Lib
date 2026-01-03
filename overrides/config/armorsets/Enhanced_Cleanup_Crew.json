@@ -1,0 +1,104 @@
+{
+    "armorSetName": "Enhanced_Cleanup_Crew",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "zombiekit:bomb_helmet",
+        "mixAndMatch": [
+        ]
+    },
+    "chest": {
+        "itemKey": "zombiekit:bomb_chestplate",
+        "mixAndMatch": [
+        ]
+    },
+    "legs": {
+        "itemKey": "zombiekit:bomb_leggings",
+        "mixAndMatch": [
+        ]
+    },
+    "boots": {
+        "itemKey": "zombiekit:bomb_boots",
+        "mixAndMatch": [
+        ]
+    },
+    "partialBonusRequiredAmount": 3,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": 10,
+            "modifierUUID": "6290b972-1e5b-4243-8b6a-43f9e1764693",
+            "description": "tooltips.mryh.armor.Enhanced_Cleanup_Crew.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.movement_speed",
+            "value": 0.04,
+            "modifierUUID": "fb7d2492-7976-431a-a675-e3344b583a79",
+            "description": "tooltips.mryh.armor.Enhanced_Cleanup_Crew.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 2.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Enhanced_Cleanup_Crew.3",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "puffish_attributes:player.melee_damage",
+            "value": 0.2,
+            "modifierUUID": "5eaad5a2-ecdf-44ea-8e87-d69c6bb203ac",
+            "description": "tooltips.mryh.armor.Enhanced_Cleanup_Crew.4",
+            "attributeOperation": 1,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:absorption",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Enhanced_Cleanup_Crew.5",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:speed",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Enhanced_Cleanup_Crew.6",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:strength",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Enhanced_Cleanup_Crew.7",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Enhanced_Cleanup_Crew",
+        "tooltips.mryh.armor.Enhanced_Cleanup_Crew_1",
+        "tooltips.mryh.armor.Enhanced_Cleanup_Crew_2"
+    ]
+}

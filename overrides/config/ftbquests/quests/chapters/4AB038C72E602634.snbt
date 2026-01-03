@@ -1,0 +1,1392 @@
+{
+	autofocus_id: "6A44802FD00D77BF"
+	default_hide_dependency_lines: true
+	default_quest_shape: ""
+	filename: "4AB038C72E602634"
+	group: "47E693593563EFF4"
+	hide_quest_until_deps_visible: true
+	id: "4AB038C72E602634"
+	images: [
+		{
+			height: 2.0d
+			image: "bc:textures/ammo/uv/tanta_s.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -1.3d
+			y: -6.5d
+		}
+		{
+			height: 2.0d
+			image: "bc:textures/ammo/uv/tanta_s.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -1.3d
+			y: -0.3d
+		}
+		{
+			height: 2.0d
+			image: "bc:textures/ammo/uv/tanta_s.png"
+			rotation: 0.0d
+			width: 2.0d
+			x: -1.3d
+			y: 6.2d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/moonflower.png width:150 height:80 align:center}"
+				"速度非常快，需要尽量躲避"
+				"掉落的花瓣块可以放置用来吸引月光花"
+			]
+			id: "498B041E50BD21B0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1512DD7B2311187B"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:the_moonflower"
+				id: "3FFA2A38598FA4AF"
+				type: "kill"
+				value: 50L
+			}]
+			x: -7.300000000000001d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/gliter.png width:150 height:80 align:center}"
+				"同月光花，洞穴适应型"
+			]
+			id: "7D5823C104D6116F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2E60CD6E4989D8B1"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thegliter"
+				id: "715598ABE57B6AE0"
+				type: "kill"
+				value: 50L
+			}]
+			x: -5.300000000000001d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/rod.png width:150 height:80 align:center}"
+				"向目标猛扑过去，用它那巨大的避雷针猛击猎物。"
+				"它们在雷雨天气中会瞬间死亡。"
+			]
+			id: "1E10D054CDC9CED5"
+			rewards: [{
+				id: "31DF8B2CBF8D944A"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:therod"
+				id: "4D7DCD728D28B750"
+				type: "kill"
+				value: 30L
+			}]
+			x: -3.3000000000000007d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/somnolence.png width:150 height:80 align:center}"
+				"有几率使目标陷入梦游状态（黑暗效果）"
+			]
+			id: "7E25A0D0EDB62CD3"
+			rewards: [{
+				id: "0710C940F5AEA81B"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thesomnolence"
+				id: "48430C663BC93418"
+				type: "kill"
+				value: 30L
+			}]
+			x: -1.3000000000000007d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/swarmer.png width:150 height:80 align:center}"
+				"蜂箱能造成范围伤害，只是如果直接命中的话，你会受到额外伤害"
+				"向目标投掷一个蜂箱，使目标被蜜蜂锁定"
+			]
+			id: "380AF11F22167206"
+			rewards: [{
+				id: "33C143AEE47DDB72"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:theswarmer"
+				id: "7128D46CF4923325"
+				type: "kill"
+				value: 30L
+			}]
+			x: 0.6999999999999993d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/pregnant.png width:150 height:150 align:center}"
+				"她身边总是会生成 4 个僵尸"
+				"&d拥有控制诸如蜘蛛、僵尸、骷髅等怪物心智的能力，让它们去攻击宿主的目标"
+				"&f当发现远处有敌人时，怀孕的怪物会产下幼体去追击目标"
+				"如果目标距离太近，怀孕的怪物则不会召唤任何幼体"
+				"她死亡时会将身体猛撞地面，造成范围伤害"
+				"她还会通过呕吐来使目标眩晕，不过大多数时候她会不小心把呕吐物吐在自己的手下身上"
+				"&a如果你点燃她，她会受到更多的物理伤害"
+			]
+			id: "60B063C8BE0FA8AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "211023E048632885"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thepregnant"
+				id: "63872E2D3C48C522"
+				type: "kill"
+				value: 30L
+			}]
+			x: 2.6999999999999993d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/bidy.png width:150 height:80 align:center}"
+				"它们会钻进地下，只有在&6接近目标时才会现身&f"
+				"如果有屋顶的话，它们有时可能会从屋顶冒出来，而不是从地面冒出来"
+				"它们一接触就会爆炸"
+				"死亡后它会开始膨胀，然后爆炸"
+				"它们在钻出地面或在地下移动时会发出声响"
+			]
+			id: "25987E650D423B69"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6BCAE578A23389D7"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thebidy"
+				id: "2D8689A0F8D2194E"
+				type: "kill"
+				value: 50L
+			}]
+			x: 4.699999999999999d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/skeeper.png width:150 height:80 align:center}"
+				"投掷一个飞虫巢，会生成大量嗜睡飞虫"
+			]
+			id: "35CF7CE8781D39D9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73C0D7A177650406"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:theskeeper"
+				id: "72A31C5095AE6891"
+				type: "kill"
+				value: 30L
+			}]
+			x: 6.699999999999999d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/smoker.png width:150 height:80 align:center}"
+				"呼出的粉色烟雾会遮蔽你的视线并削弱你的力量"
+				"如果亡灵吸入了这些烟雾，它们会获得良好的效果"
+				"烟雾可以用盾牌挡住"
+				"将其点燃会立刻致死"
+			]
+			id: "486E39AEA922C168"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C554E661E3898E5"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thesmoker"
+				id: "1206B2111C91CD12"
+				type: "kill"
+				value: 30L
+			}]
+			x: -9.3d
+			y: -4.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/infected.png width:80 height:120 align:center}"
+				"平平无奇感染者，谁都能踹两脚"
+			]
+			id: "60D4AFABBCAFCDC5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A3C0ABC4F72B500"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:infected"
+				id: "2ABE0527A795B005"
+				type: "kill"
+				value: 100L
+			}]
+			x: -9.3d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3E5C9454B461C594"]
+			id: "678AC65CBA733683"
+			subtitle: "&f这份名单上的怪物没有太大威胁，基本上注意点不要马虎大意被包围一般不会有什么危险"
+			tasks: [{
+				id: "42401DE36D1F277A"
+				type: "checkmark"
+			}]
+			title: "&a普通悬赏"
+			x: -1.3d
+			y: -6.5d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/parasite.png width:120 height:80 align:center}"
+				"小规模群体移动（比一群小僵尸好点儿）"
+			]
+			id: "6C2663E53B3C99EE"
+			rewards: [{
+				id: "02792A215F94A998"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:parasite"
+				id: "28A7E0B8882952DC"
+				type: "kill"
+				value: 100L
+			}]
+			x: -7.300000000000001d
+			y: -3.0d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/runner.png width:120 height:100 align:center}"
+				"跑起来"
+			]
+			id: "3A7A9BFA576FDE9E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DA655BF39D9085A"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:runner"
+				id: "698D80039EC13AB6"
+				type: "kill"
+				value: 100L
+			}]
+			x: -5.300000000000001d
+			y: -3.0d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/devestated.png width:130 height:80 align:center}"
+				"（被毁灭者）"
+			]
+			id: "42EFB53FEA3D0344"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F2404CB49489836"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:devestated"
+				id: "6B25E4C09FF52465"
+				type: "kill"
+				value: 100L
+			}]
+			x: -3.3000000000000007d
+			y: -3.0d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/crawler.png width:150 height:80 align:center}"
+				"阴暗的爬行"
+			]
+			id: "45081EB6BD0EA6B9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "763B021C65927FFE"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:crawler"
+				id: "0EC4CFD6487AB82B"
+				type: "kill"
+				value: 100L
+			}]
+			x: -1.3000000000000007d
+			y: -3.0d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/infected_police.png width:120 height:120 align:center}"
+			]
+			id: "42C27446E3D21A47"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37427F62F70CAD01"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:infected_police"
+				id: "35B5176EEE18A194"
+				type: "kill"
+				value: 50L
+			}]
+			x: 0.6999999999999993d
+			y: -3.0d
+		}
+		{
+			dependencies: ["678AC65CBA733683"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob1/infected_hazmat.png width:150 height:130 align:center}"
+			]
+			id: "156C480E752E3B21"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19B098B33621AEC7"
+				table_id: 325945938852102405L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:infected_hazmat"
+				id: "1CE9C9884B44CC71"
+				type: "kill"
+				value: 50L
+			}]
+			x: 2.6999999999999993d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3E5C9454B461C594"]
+			id: "6A44802FD00D77BF"
+			subtitle: "&f这份名单里的怪物有些&c棘手&f,不过只要掌握这些怪物的&a特性&f后应对起来能容易很多"
+			tasks: [{
+				id: "79B36BCEF0BCCAC6"
+				type: "checkmark"
+			}]
+			title: "&e中级悬赏"
+			x: -1.3d
+			y: -0.3d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/spectre.png width:150 height:80 align:center}"
+				"无法有效攻击"
+				"在被攻击一段时间后，他们会朝你冲过来"
+				"被攻击后会产生烟雾效果"
+			]
+			id: "37BE96FA5E57BFF3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CEF406A1D426EEE"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thespectre"
+				id: "72BBA742D80FF521"
+				type: "kill"
+				value: 50L
+			}]
+			x: -9.3d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/sucker.png width:150 height:80 align:center}"
+				"如果近身将无法被击退"
+			]
+			id: "701F660B56E9D97F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59E56AFCDDAB732C"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:sucker"
+				id: "2AF70C1A4F8170DF"
+				type: "kill"
+				value: 50L
+			}]
+			x: -7.300000000000001d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/immortal.png width:150 height:80 align:center}"
+				"总是深埋地下"
+				"死亡后有 80% 的几率在附近区域重生"
+				"可通过将其点燃或让铁傀儡将其杀死来阻止"
+				"一看到玩家就逃跑，被追赶会反击"
+				"被它攻击会出现饥饿效果"
+			]
+			id: "5ABCCA28B2FF8680"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A7C113D80C90ED4"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:theimmortal"
+				id: "7D74284CFB21DD17"
+				type: "kill"
+				value: 50L
+			}]
+			x: -5.300000000000001d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/beartamer.png width:150 height:80 align:center}"
+				"他有两种攻击，一次是猛击，一次是刺击，这两种攻击都很容易躲避"
+				"当怪物的生命值低于 45% 时就会触发：怪物会获得更高的速度，并且更频繁地使用穿刺攻击"
+			]
+			id: "5452B07FB0423C8C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BC5B53AE78B6583"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thebeartamer"
+				id: "49EDCFE30A80DA5A"
+				type: "kill"
+				value: 50L
+			}]
+			x: -3.3000000000000007d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/wolf.png width:150 height:80 align:center}"
+				"会召唤出风刃攻击玩家"
+			]
+			id: "32D47ED613ED8FF2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49A983F23826FFD3"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thewolf"
+				id: "257C056D12ED3469"
+				type: "kill"
+				value: 50L
+			}]
+			x: -1.3000000000000007d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/ordure.png width:150 height:80 align:center}"
+				"发现目标时，爆炸性火焰会发出噼里啪啦的声响"
+				"死亡时它会掉落并爆炸"
+				"怕水"
+			]
+			id: "66D4A1419E269337"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74A53CE82E4A4259"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:theordure"
+				id: "14BD7D71A3211B90"
+				type: "kill"
+				value: 50L
+			}]
+			x: 0.6999999999999993d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/clogger.png width:150 height:80 align:center}"
+				"隐匿于地下，伺机伏击目标"
+				"死亡后会留下一具尸体，吸引半径 20 格内的所有僵尸前来摧毁尸体，尸体被摧毁后会发生爆炸"
+			]
+			id: "59CDEFCDA7976871"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1E4B7EF5EE1B348A"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:clogger"
+				id: "69AD1F42569978C9"
+				type: "kill"
+				value: 50L
+			}]
+			x: 2.6999999999999993d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/bomber.png width:150 height:80 align:center}"
+				"爆炸后，会将黏糊糊的东西溅到受害者的脸上"
+			]
+			id: "7263C76B42B0DD9A"
+			rewards: [{
+				id: "5E45A2AD5C64EB4E"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:bomber"
+				id: "1D9AC163A2A10E76"
+				type: "kill"
+				value: 50L
+			}]
+			x: 4.699999999999999d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/military.png width:150 height:150 align:center}"
+			]
+			id: "39EC779E4B734025"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2FCBDDA6D8C8A7F3"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:military"
+				id: "1B26BC2A2B44FAAA"
+				type: "kill"
+				value: 50L
+			}]
+			x: 6.699999999999999d
+			y: 1.9500000000000002d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/inflated.png width:150 height:150 align:center}"
+			]
+			id: "7FC0F4EEB9065AC0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E1DC1BC02E132E4"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:inflated"
+				id: "6F6E9FA5C6462440"
+				type: "kill"
+				value: 50L
+			}]
+			x: -9.3d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/divided.png width:150 height:150 align:center}"
+			]
+			id: "5AD6E9E0181BDC64"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1ECB42843D671E21"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:divided"
+				id: "147278450E5F0D40"
+				type: "kill"
+				value: 50L
+			}]
+			x: -7.300000000000001d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/infected_military.png width:150 height:150 align:center}"
+			]
+			id: "43CAFA7113F315D7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "014E069FE786FAB8"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:infected_military"
+				id: "55ED7E51CB338C5F"
+				type: "kill"
+				value: 50L
+			}]
+			x: -5.300000000000001d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/clicker.png width:150 height:120 align:center}"
+			]
+			id: "119FF79C5606E72A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06D8CD4C4DA6F9BA"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "choice"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:clicker"
+				id: "43C535708AEE367D"
+				type: "kill"
+				value: 50L
+			}]
+			x: -3.3000000000000007d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/revived.png width:150 height:130 align:center}"
+			]
+			id: "40E102D8357BDD3B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CAA31D0BEB4E8DB"
+				table_id: 8016258041218651021L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:boomer"
+				id: "7B9303DA0C6E87D9"
+				type: "kill"
+				value: 50L
+			}]
+			x: -1.3000000000000007d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/mutant_zombie.png width:150 height:120 align:center}"
+				"会复活好几次，但是如果是以燃烧的状态死亡则不会复活"
+			]
+			id: "0B6B5E6883DB80CE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6C4294842BC135F8"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F704FB56BD8BE50"
+					table_id: 8016258041218651021L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				id: "78A3F4B2333DA0EC"
+				type: "kill"
+				value: 50L
+			}]
+			x: 0.6999999999999993d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/mutant_skeleton.png width:150 height:140 align:center}"
+			]
+			id: "3361036D1570AA2B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "428C1A5D2A6CEC55"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5FE5FDDA5F30A87A"
+					table_id: 8016258041218651021L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "mutantmonsters:mutant_skeleton"
+				id: "602EC0CA2BB1CC05"
+				type: "kill"
+				value: 50L
+			}]
+			x: 2.6999999999999993d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/mutant_enderman.png width:150 height:120 align:center}"
+				"总想搬点什么？"
+			]
+			id: "08BE0FA49408FDE6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E9057A6559A180A"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "219A4B3429021A0A"
+					table_id: 8016258041218651021L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "mutantsbuff:invul"
+				id: "7724CA009C4506E6"
+				type: "kill"
+				value: 50L
+			}]
+			x: 4.699999999999999d
+			y: 3.45d
+		}
+		{
+			dependencies: ["6A44802FD00D77BF"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob2/mutant_creeper.png width:150 height:120 align:center}"
+			]
+			id: "1AF5373B24930279"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "296CB026148FA8CE"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25A8647686F89454"
+					table_id: 8016258041218651021L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "mutantmonsters:mutant_creeper"
+				id: "7B1AB0EFB6B7FE67"
+				type: "kill"
+				value: 50L
+			}]
+			x: 6.699999999999999d
+			y: 3.45d
+		}
+		{
+			dependencies: ["3E5C9454B461C594"]
+			id: "3F222150ECA105EE"
+			subtitle: "&f这份名单里的怪物都是些&c重量级&f,我不建议你一个人去对付这些怪物"
+			tasks: [{
+				id: "439EDAF8ECD54A43"
+				type: "checkmark"
+			}]
+			title: "&d高级悬赏"
+			x: -1.3d
+			y: 6.2d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/horrors.png width:150 height:80 align:center}"
+				"它们发现目标时会生成诱饵"
+				"玩家被击中可能会导致失明"
+			]
+			id: "6BF612599F3945FE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3CB68733FD8EE9BE"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1A6C9C69A65A4D1D"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:thehorrors"
+				id: "5685072E5ACEDA16"
+				type: "kill"
+				value: 20L
+			}]
+			x: -9.3d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/heavy.png width:150 height:80 align:center}"
+				"强制玩家锁定屏幕一秒钟 生成 10 个火焰爆裂 将其周围的实体（非玩家）击飞"
+				"咆哮时不会受到伤害"
+				"可以砍断他的胳膊来削弱他的格挡和反击"
+			]
+			id: "15650C5590095EDF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13CE6EA2ED4F10E1"
+				table_id: 6942210942894182802L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "undead_revamp2:theheavy"
+				id: "2E3B7C6E0A05D3C6"
+				type: "kill"
+				value: 20L
+			}]
+			x: -7.300000000000001d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/assasin_black_ops.png width:150 height:130 align:center}"
+			]
+			id: "76836EADBF3F2BFB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42D74DBDD40A4E14"
+				table_id: 6942210942894182802L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:assasin_black_ops"
+				id: "69514DADD8D5F00E"
+				type: "kill"
+				value: 20L
+			}]
+			x: -5.300000000000001d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/chainsaw.png width:150 height:140 align:center}"
+			]
+			id: "7EF2C6F7E55CE41A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "753871AAB189D67F"
+				table_id: 6942210942894182802L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:chainsaw"
+				id: "74BED2EF5064EEA0"
+				type: "kill"
+				value: 20L
+			}]
+			x: -3.3000000000000007d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/infected_juggernaut.png width:150 height:140 align:center}"
+			]
+			id: "30EFCA1E46E1AEE3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70DC0F5E108D7566"
+				table_id: 6942210942894182802L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:infected_juggernaut"
+				id: "56B76785B630DE4C"
+				type: "kill"
+				value: 20L
+			}]
+			x: -1.3000000000000007d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/faceless.png width:150 height:150 align:center}"
+			]
+			id: "4C2F7CBE8531A164"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7EC21F8DD8340DE5"
+				table_id: 6942210942894182802L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:faceless"
+				id: "5ABFAA866C5FDD9E"
+				type: "kill"
+				value: 20L
+			}]
+			x: 0.6999999999999993d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/ram.png width:150 height:150 align:center}"
+			]
+			id: "2117252BA924BF44"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A95C05595D7BB00"
+				table_id: 6942210942894182802L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:ram"
+				id: "0435F4AB6309D6C9"
+				type: "kill"
+				value: 20L
+			}]
+			x: 2.6999999999999993d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/fetus.png width:150 height:140 align:center}"
+			]
+			id: "5AEF89F60B5B57CB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7D275DD648940778"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0AB851EBE2FAF8B8"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:fetus"
+				id: "11AC2BABE097D26F"
+				type: "kill"
+				value: 20L
+			}]
+			x: 4.699999999999999d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/night_hunter.png width:150 height:140 align:center}"
+			]
+			id: "05DD3994D144C204"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "43E61EB20F639F92"
+				table_id: 6942210942894182802L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:night_hunter"
+				id: "28646CC4D3A75D2E"
+				type: "kill"
+				value: 20L
+			}]
+			x: 6.699999999999999d
+			y: 8.55d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/goon.png width:150 height:140 align:center}"
+			]
+			id: "2B6547C9AA446EB0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00E5AC7737730869"
+				table_id: 6942210942894182802L
+				team_reward: true
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:goon"
+				id: "6826CA22FE2B3A7C"
+				type: "kill"
+				value: 20L
+			}]
+			x: -9.3d
+			y: 10.05d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/rat_king.png width:150 height:140 align:center}"
+			]
+			id: "30E2C50983871634"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "22FE556F774D6330"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CBD805D344D7C12"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7A924410FE21A712"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:rat_king"
+				id: "6C3FA434FDAE5FA6"
+				type: "kill"
+				value: 20L
+			}]
+			x: -7.300000000000001d
+			y: 10.05d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/demolisher.png width:150 height:140 align:center}"
+			]
+			id: "145BD1CCD81956CD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0F5AAC8D521AD73A"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1745991C399FE771"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:demolisher"
+				id: "0BB5E53591CAEAD8"
+				type: "kill"
+				value: 20L
+			}]
+			x: -5.300000000000001d
+			y: 10.05d
+		}
+		{
+			dependencies: ["3F222150ECA105EE"]
+			description: [
+				""
+				"{image:ftbquests:textures/mob3/zero_patient.png width:150 height:130 align:center}"
+			]
+			id: "17D9C63C9DD959F2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "33D91F5EE4BAA5DB"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "02D4090737765AF6"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35F1FED659416F1E"
+					table_id: 6942210942894182802L
+					team_reward: true
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "zombie_extreme:zero_patient"
+				id: "2123C3CB62A53319"
+				type: "kill"
+				value: 20L
+			}]
+			x: -3.3000000000000007d
+			y: 10.05d
+		}
+	]
+	title: "&a主世界悬赏"
+}

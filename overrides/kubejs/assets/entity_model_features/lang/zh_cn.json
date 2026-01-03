@@ -1,0 +1,5 @@
+{
+  "entity_model_features.config.optifine_floor": "地板盒子UV值",
+  "entity_model_features.config.optifine_floor.tooltip": "OptiFine将所有自定义盒子UV值中的UV值向下取整到最接近的整数。\n此设置将使EMF做同样的事情。\n如果EMF发现没有向下取整UV值的模型，它也会记录日志。",
+  "entity_model_features.config.optifine_syntax.tooltip": "如果启用此设置，将强制执行OptiFine的CEM（Custom Entity Model，自定义实体模型）语法限制，例如：\n动画中的骨骼ID不能以_或数字开头。\n数字不能以'.'开头，如'.9'。\n名为'render'的骨骼不能在动画中被引用。\n启用此设置时，如果有任何动画违反这些规则，它将记录错误并使这些动画无效。"
+}

@@ -1,0 +1,36 @@
+{
+	icon: "supplementaries:present_black"
+	id: "4DA0312BA11B5151"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{ item: "mryh:ultimate_permession" }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					RepairCost: 1
+					StoredEnchantments: [{
+						id: "mryh:tactical_enhancement"
+						lvl: 5s
+					}]
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					RepairCost: 1
+					StoredEnchantments: [{
+						id: "mryh:slowing_bullets"
+						lvl: 5s
+					}]
+				}
+			}
+		}
+	]
+	title: "究极悬赏奖励"
+}

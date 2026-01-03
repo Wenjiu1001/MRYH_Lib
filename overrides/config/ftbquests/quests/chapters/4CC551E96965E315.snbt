@@ -1,0 +1,557 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "4CC551E96965E315"
+	group: "3E291F6D711037EB"
+	icon: "apocalypsenow:medicine_boxes"
+	id: "4CC551E96965E315"
+	images: [
+		{
+			height: 4.0d
+			image: "apocalypsenow:textures/mob_effect/blood.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: -0.5d
+			y: -1.9d
+		}
+		{
+			height: 6.0d
+			image: "sona:textures/screens/g2.png"
+			rotation: 0.0d
+			width: 6.0d
+			x: -8.5d
+			y: -1.9d
+		}
+		{
+			height: 3.2d
+			image: "mryh:textures/mob_effect/noradiation.png"
+			rotation: 0.0d
+			width: 3.2d
+			x: 6.5d
+			y: -1.9000000000000004d
+		}
+		{
+			height: 6.0d
+			image: "cold_sweat:block/boiler_front_lit"
+			rotation: 0.0d
+			width: 6.0d
+			x: -6.1d
+			y: 4.599999999999999d
+		}
+		{
+			height: 6.0d
+			image: "thirst:item/terracotta_water_bowl"
+			rotation: 0.0d
+			width: 6.0d
+			x: 4.300000000000001d
+			y: 5.099999999999999d
+		}
+		{
+			height: 3.0d
+			image: "minecraft:textures/mob_effect/water_breathing.png"
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.000000000000002d
+			y: 4.199999999999998d
+		}
+		{
+			height: 3.2d
+			image: "apocalypsenow:textures/mob_effect/posinfectioneffect.png"
+			rotation: 0.0d
+			width: 3.2d
+			x: -8.4d
+			y: -5.6d
+		}
+		{
+			height: 3.2d
+			image: "apocalypsenow:textures/mob_effect/posbrokenleg.png"
+			rotation: 0.0d
+			width: 3.2d
+			x: 6.5d
+			y: -5.9d
+		}
+		{
+			height: 3.2d
+			image: "scalinghealth:textures/mob_effect/bandaged.png"
+			rotation: 0.0d
+			width: 3.2d
+			x: -0.6d
+			y: -6.0d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["19E864B01F768DF5"]
+			description: ["只要是绷带就拥有相同效果"]
+			hide_dependency_lines: true
+			icon: "zombiekit:bandage"
+			id: "593EA7C653789C83"
+			rewards: [{
+				auto: "enabled"
+				id: "4A35AEC3FB633356"
+				item: "zombiekit:bandage"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 15L
+				id: "564789EDE3485FEA"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "治疗流血（唢呐）"
+			x: 1.6d
+			y: -2.4d
+		}
+		{
+			dependencies: ["19E864B01F768DF5"]
+			hide_dependency_lines: true
+			icon: "zombiekit:bandage"
+			id: "5A1EA678E77F2DD9"
+			rewards: [{
+				auto: "enabled"
+				count: 20
+				id: "5D6BACE08038DC17"
+				item: "zombiekit:bandage"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 300L
+				id: "27C1426025E7A720"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "治疗流血（唢呐）"
+			x: 1.6d
+			y: -1.1999999999999997d
+		}
+		{
+			dependencies: ["19E864B01F768DF5"]
+			description: [""]
+			hide_dependency_lines: true
+			icon: "mryh:deinfection"
+			id: "484F62386933213F"
+			rewards: [{
+				auto: "enabled"
+				id: "7D5B48CBF8EA10AF"
+				item: "mryh:deinfection"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "07FD571569D3C300"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "治疗感染（唢呐）"
+			x: -6.199999999999999d
+			y: -1.9d
+		}
+		{
+			dependencies: ["19E864B01F768DF5"]
+			description: [""]
+			hide_dependency_lines: true
+			icon: "minecraft:golden_apple"
+			id: "73CF4A1D12FBF137"
+			rewards: [{
+				auto: "enabled"
+				id: "3182A3A95AE8D21B"
+				item: "minecraft:golden_apple"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "3D91BF84A0007B7F"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "治疗感染（唢呐）"
+			x: -4.0d
+			y: -1.9d
+		}
+		{
+			dependencies: ["19E864B01F768DF5"]
+			description: [
+				""
+				"金苹果、附魔金苹果、特效药、解除感染药剂都可行"
+			]
+			hide_dependency_lines: true
+			icon: "zombiekit:miracle"
+			id: "521AD6E0FF8C8E9C"
+			rewards: [{
+				auto: "enabled"
+				id: "4AC2ACA1DB2AD82E"
+				item: "zombiekit:miracle"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "50BB7377CFBF78A5"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "治疗感染（唢呐）"
+			x: -5.1d
+			y: -1.9d
+		}
+		{
+			dependencies: ["19E864B01F768DF5"]
+			hide_dependency_lines: true
+			icon: "zombie_extreme:pill_against_radiation"
+			id: "45E46296D6E7174A"
+			rewards: [{
+				id: "05B87490302AA5E9"
+				item: "zombie_extreme:pill_against_radiation"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 35L
+				id: "7D63C6B742934CF4"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "消辐宁药丸"
+			x: 8.8d
+			y: -1.3000000000000003d
+		}
+		{
+			dependencies: ["19E864B01F768DF5"]
+			hide_dependency_lines: true
+			icon: "mryh:deradiationsickness"
+			id: "58B58DED1952C72F"
+			rewards: [{
+				auto: "enabled"
+				id: "7FE6CD4727505236"
+				item: "mryh:deradiationsickness"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 40L
+				id: "44E066F83623117C"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "消辐宁注射器"
+			x: 8.8d
+			y: -2.6d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3F3AA9F1779E40DA"]
+			disable_toast: true
+			icon: "nameless_trinkets:fate_emerald"
+			id: "249EFD230C1E8990"
+			rewards: [{
+				id: "5058E837A8D3898B"
+				item: "minecraft:magma_cream"
+				type: "item"
+			}]
+			subtitle: "用于炼制抗火药水"
+			tasks: [{
+				consume_items: true
+				count: 3L
+				id: "10CAC828A3829AD8"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "抗火药水（原版内容）"
+			x: -1.1999999999999993d
+			y: 6.3999999999999995d
+		}
+		{
+			dependencies: ["61E25E68B57B0E64"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "3F3AA9F1779E40DA"
+			rewards: [
+				{
+					count: 4
+					id: "45307E7CBE0517EE"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+				{
+					id: "491BBF49CC44BE65"
+					item: "minecraft:nether_wart"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "680A8766C48DB2A9"
+				type: "checkmark"
+			}]
+			title: "酿造师生活"
+			x: -1.7999999999999998d
+			y: 5.3d
+		}
+		{
+			can_repeat: true
+			dependencies: ["3F3AA9F1779E40DA"]
+			disable_toast: true
+			icon: "nameless_trinkets:fate_emerald"
+			id: "1C1CD03A9DAC1AE4"
+			rewards: [{
+				id: "1307837E9EED7B7F"
+				item: "cold_sweat:soul_sprout"
+				type: "item"
+			}]
+			subtitle: "用于炼制抗寒药水"
+			tasks: [{
+				consume_items: true
+				count: 9L
+				id: "359637534E966DBE"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "抗寒材料"
+			x: -2.3999999999999995d
+			y: 6.3999999999999995d
+		}
+		{
+			dependencies: ["61E25E68B57B0E64"]
+			icon: "minecraft:blaze_rod"
+			id: "720944C2BF1FA75A"
+			rewards: [
+				{
+					id: "359A439E5FD851F9"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "6082A5AC94AE65C9"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+			]
+			subtitle: "&c请珍惜这一个烈焰棒（用于找不到酿造台的情况）一次性交易"
+			tasks: [{
+				id: "4563D7CEEA0DDEE4"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "&e炼药"
+			x: -1.0999999999999996d
+			y: 3.999999999999999d
+		}
+		{
+			dependencies: ["2B404E58D42AF4CE"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: "minecraft:brewing_stand"
+			id: "61E25E68B57B0E64"
+			rewards: [
+				{
+					id: "4B9DA7837D52FE74"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:fire_resistance"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2178C8BBEF9404B8"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "cold_sweat:long_ice_resistance"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "可以抵消温度带来的负面影响，不会改变温度"
+			tasks: [{
+				id: "44B3856831E3842F"
+				type: "checkmark"
+			}]
+			title: "酿造药水"
+			x: -2.3999999999999995d
+			y: 3.999999999999999d
+		}
+		{
+			dependencies: ["6C5707E2B8BF333E"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "2B404E58D42AF4CE"
+			rewards: [{
+				count: 3
+				id: "7BBA8CC23705954B"
+				item: "cold_sweat:soul_sprout"
+				type: "item"
+			}]
+			subtitle: "为了更加直观的看到环境的温度，我们需要一个温度计"
+			tasks: [{
+				id: "0B505468285309E9"
+				item: "cold_sweat:thermometer"
+				type: "item"
+			}]
+			title: "温度计"
+			x: -1.0999999999999996d
+			y: 2.9d
+		}
+		{
+			dependencies: ["0B8984FDBF766CD4"]
+			description: [
+				"千万要&b远离冰天雪地！"
+				"千万要&c远离熔浆火焰！"
+			]
+			id: "6C5707E2B8BF333E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E527E3A3B3E8B5B"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "&b温度影响已经削弱，但是在末日环境下，一个不合理的体温会让你处于危险之中"
+			tasks: [{
+				id: "695060E499625877"
+				type: "checkmark"
+			}]
+			title: "&e体温控制"
+			x: -2.3999999999999995d
+			y: 2.9d
+		}
+		{
+			dependencies: ["0B8984FDBF766CD4"]
+			id: "399768ACCEEFA067"
+			tasks: [{
+				id: "037002E12E646988"
+				item: {
+					Count: 1
+					id: "minecraft:water_bucket"
+					tag: {
+						Purity: 3
+					}
+				}
+				type: "item"
+			}]
+			title: "纯净水"
+			x: 8.000000000000002d
+			y: 3.8999999999999995d
+		}
+		{
+			dependencies: ["399768ACCEEFA067"]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "minecraft:water"
+					Purity: 3
+				}
+			}
+			id: "2E9F00244A26BA8F"
+			rewards: [{
+				count: 5
+				id: "4D3E7DEC5845C552"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:water"
+						Purity: 3
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "40A8D303B172F476"
+				title: "该烧水了！"
+				type: "checkmark"
+			}]
+			x: 8.000000000000002d
+			y: 4.999999999999999d
+		}
+		{
+			dependencies: ["399768ACCEEFA067"]
+			hide_dependency_lines: true
+			id: "4DBE51B5AB450F2C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03A1EDDB3DF606A8"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			subtitle: "食物也能补充大量水分！"
+			tasks: [{
+				id: "3D80B08AC81200D3"
+				item: "farmersdelight:melon_popsicle"
+				type: "item"
+			}]
+			title: "食物补水"
+			x: 8.000000000000002d
+			y: 6.099999999999999d
+		}
+		{
+			dependencies: ["19E864B01F768DF5"]
+			description: ["描述bug，实际使用不影响&l&b较弱的回血强度，胜在便宜好用"]
+			hide_dependency_lines: true
+			icon: "scalinghealth:bandages"
+			id: "3F6326F63DE6B19D"
+			rewards: [{
+				auto: "enabled"
+				id: "6CC06D85AC62D044"
+				item: "scalinghealth:bandages"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "包扎伤口"
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "086D9994B1931989"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "回血绷带"
+			x: 1.7d
+			y: -6.7d
+		}
+		{
+			dependencies: ["19E864B01F768DF5"]
+			description: ["描述bug，实际使用不影响，使用后短时间可以恢复大量生命值，&l&b在高生命值时，百分比回血量极其强力"]
+			hide_dependency_lines: true
+			icon: "scalinghealth:medkit"
+			id: "0D7FC662A2D8883C"
+			rewards: [{
+				auto: "enabled"
+				id: "6154D1B5078AA4F1"
+				item: "scalinghealth:medkit"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "包扎伤口"
+			tasks: [{
+				consume_items: true
+				count: 128L
+				id: "5B12EFA62DE9EA14"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "医疗包"
+			x: 1.7d
+			y: -5.6d
+		}
+	]
+	title: "医疗与状态"
+}

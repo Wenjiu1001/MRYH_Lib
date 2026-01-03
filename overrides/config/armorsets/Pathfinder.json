@@ -1,0 +1,71 @@
+{
+    "armorSetName": "Pathfinder",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "zombiekit:skiing_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "zombiekit:skiing_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "zombiekit:skiing_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "zombiekit:skiing_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.movement_speed",
+            "value": 0.03,
+            "modifierUUID": "1e8aa4b9-1b66-4312-bd6b-0229f94e386d",
+            "description": "tooltips.mryh.armor.Pathfinder.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.attack_damage",
+            "value": 3,
+            "modifierUUID": "e4522566-d112-4826-92d5-ccdec062e627",
+            "description": "tooltips.mryh.armor.Pathfinder.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:speed",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Pathfinder.3",
+            "hideBonusDescription": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Pathfinder.4",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Pathfinder",
+        "tooltips.mryh.armor.Pathfinder_1",
+        "tooltips.mryh.armor.Pathfinder_2"
+    ]
+}

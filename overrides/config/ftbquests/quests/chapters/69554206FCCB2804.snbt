@@ -1,0 +1,412 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "69554206FCCB2804"
+	group: "3E291F6D711037EB"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_visible: true
+	icon: "supplementaries:key"
+	id: "69554206FCCB2804"
+	images: [{
+		height: 35.0d
+		image: "immersiveengineering:textures/models/blueprint_frame.png"
+		rotation: 0.0d
+		width: 39.0d
+		x: -5.1d
+		y: 0.3d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"在经历终结之战后，世界迎来了&c短暂的平静&f，但秩序却荡然无存。"
+				"联合政府分崩离析，社会进入&a无政府状态，幸存者分散成大大小小的自治群体&f。"
+				"科技飞升带来了&d身体潜能开发与先进装备&f，但也加剧了资源争夺与势力冲突。"
+				"尽管&e雏形心智被斩首，血肉之花凋零，但孢子生物的威胁仍未根除&f，“失落维度”成为封印危机的最后防线。"
+				"流传的说法称，&6“解决末影龙（菌群领主）就能终结末日”&f，然而真相依旧扑朔迷离。"
+				"在这片废墟之上，人类挣扎求生，"
+				"试图寻找新的方向，同时面对未知的挑战。"
+			]
+			hide_details_until_startable: false
+			icon: "minecraft:book"
+			id: "5026DA5C8AC38F3B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "718CF24E3F94C31F"
+				table_id: 3811677826396580542L
+				type: "choice"
+			}]
+			shape: "pentagon"
+			size: 3.0d
+			subtitle: "目前只能选择&b实验员"
+			tasks: [{
+				id: "0E816DDD95F27C3A"
+				type: "checkmark"
+			}]
+			title: "终究还是开始了"
+			x: -5.1000000000000005d
+			y: 0.6000000000000001d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: "scalinghealth:medkit"
+			id: "6F7169FBE7DD68B8"
+			tasks: [{
+				id: "79CCF91046C35980"
+				stage: "医生"
+				type: "gamestage"
+			}]
+			x: -0.29999999999999893d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: {
+				Count: 1
+				id: "zombie_extreme:police_baton"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3D4012EBF5027489"
+			tasks: [{
+				id: "3547831B559EDC5C"
+				stage: "警察"
+				type: "gamestage"
+			}]
+			x: -9.9d
+			y: 0.6d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 25
+					GunFireMode: "AUTO"
+					GunId: "tacz:ak47"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "723BEF7FC55B95BD"
+			tasks: [{
+				id: "2CC463D5322419B6"
+				stage: "退伍军人"
+				type: "gamestage"
+			}]
+			x: -0.2999999999999998d
+			y: 0.6d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: {
+				Count: 1
+				id: "apocalypsenow:fire_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "094D0527D8105986"
+			tasks: [{
+				id: "7DCD901DD83AEF7C"
+				stage: "消防员"
+				type: "gamestage"
+			}]
+			x: -9.9d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: {
+				Count: 1
+				id: "apocalypsenow:chefs_knife"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2A80CFFBAE7B0FED"
+			tasks: [{
+				id: "51FDE3D9E1908705"
+				stage: "厨师"
+				type: "gamestage"
+			}]
+			x: -4.1d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: "securitycraft:keycard_lv5"
+			id: "1693AB85828BBD12"
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				id: "498CF10D1F2858AC"
+				stage: "实验员"
+				type: "gamestage"
+			}]
+			x: -3.875d
+			y: -2.375d
+		}
+		{
+			dependencies: ["6F7169FBE7DD68B8"]
+			id: "6426F7341B8134BD"
+			tasks: [{
+				id: "002B65B69AD1579F"
+				type: "checkmark"
+			}]
+			x: -1.299999999999999d
+			y: 4.3d
+		}
+		{
+			dependencies: ["3D4012EBF5027489"]
+			id: "5B58968C73D10F75"
+			tasks: [{
+				id: "05B88F119593E024"
+				type: "checkmark"
+			}]
+			x: -8.9d
+			y: 0.6d
+		}
+		{
+			dependencies: ["723BEF7FC55B95BD"]
+			id: "4AEA073771A67B88"
+			tasks: [{
+				id: "3E2098C485F48163"
+				type: "checkmark"
+			}]
+			x: -1.2999999999999998d
+			y: 0.6d
+		}
+		{
+			dependencies: ["094D0527D8105986"]
+			id: "03620B7A2998FA94"
+			tasks: [{
+				id: "291535FFA693268B"
+				type: "checkmark"
+			}]
+			x: -8.9d
+			y: 4.3d
+		}
+		{
+			dependencies: ["2A80CFFBAE7B0FED"]
+			id: "04ABEC2EE525448D"
+			tasks: [{
+				id: "507FF7BF0F077620"
+				type: "checkmark"
+			}]
+			x: -5.1d
+			y: 4.3d
+		}
+		{
+			dependencies: ["1693AB85828BBD12"]
+			id: "74280602168F32A7"
+			shape: "square"
+			size: 1.25d
+			tasks: [{
+				id: "27D2F7CCDB8CA591"
+				type: "checkmark"
+			}]
+			title: "选择实验员篇，开启新章节"
+			x: -5.125d
+			y: -2.375d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			description: [
+				"&c阶段清除&f是如何使用的？"
+				"如果当你&6选择了其他职业&f，&4而非实验员&f"
+				"那么你就可以&e点击对应检查按钮&f，然后就可以&d清除当前阶段&f。"
+				"再&a重置本章节&f&b重新选择职业！&f"
+				"（这是给没有选择实验员的玩家准备的）"
+			]
+			icon: {
+				Count: 1
+				id: "zombiekit:exo_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2D5CCE2DD6E6BEFA"
+			rewards: [{
+				auto: "invisible"
+				id: "7F8C2388F6AEF7D8"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "实验员"
+				type: "gamestage"
+			}]
+			shape: "square"
+			size: 1.25d
+			tasks: [
+				{
+					id: "6E145DAC10A08BB4"
+					type: "checkmark"
+				}
+				{
+					id: "0F7364CF79577F7D"
+					stage: "实验员"
+					type: "gamestage"
+				}
+			]
+			title: "清除阶段 实验员"
+			x: -6.375d
+			y: -2.375d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: {
+				Count: 1
+				id: "zombie_extreme:military_suit_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "384520CD4850BC2C"
+			rewards: [{
+				auto: "invisible"
+				id: "0B268178D1EE25EC"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "退伍军人"
+				type: "gamestage"
+			}]
+			tasks: [
+				{
+					id: "09E733ED3751D48E"
+					type: "checkmark"
+				}
+				{
+					id: "51128BBBCF978259"
+					stage: "退伍军人"
+					type: "gamestage"
+				}
+			]
+			title: "清除阶段 退伍军人"
+			x: -2.3d
+			y: 0.6d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: {
+				Count: 1
+				id: "apocalypsenow:police_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3BDDB4BE30044C63"
+			rewards: [{
+				auto: "invisible"
+				id: "7BB365D3BDA07748"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "警察"
+				type: "gamestage"
+			}]
+			tasks: [
+				{
+					id: "5533559A7F5B47A7"
+					type: "checkmark"
+				}
+				{
+					id: "2B35FCCB0D305EFF"
+					stage: "警察"
+					type: "gamestage"
+				}
+			]
+			title: "清除阶段 警察"
+			x: -7.9d
+			y: 0.6d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: {
+				Count: 1
+				id: "apocalypsenow:fire_figther_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "35D95D7EBD731376"
+			rewards: [{
+				auto: "invisible"
+				id: "48F9C3EA16DA1FAF"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "消防员"
+				type: "gamestage"
+			}]
+			tasks: [
+				{
+					id: "2C146A78673FDE95"
+					type: "checkmark"
+				}
+				{
+					id: "2DD14317207A897B"
+					stage: "消防员"
+					type: "gamestage"
+				}
+			]
+			title: "清除阶段 消防员"
+			x: -7.9d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: "cuisinedelight:suspicious_mix"
+			id: "550E13964B138C14"
+			rewards: [{
+				auto: "invisible"
+				id: "2F2E25CB3758EE68"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "厨师"
+				type: "gamestage"
+			}]
+			tasks: [
+				{
+					id: "0CA92B40715024B3"
+					type: "checkmark"
+				}
+				{
+					id: "7C3DF385913299CE"
+					stage: "厨师"
+					type: "gamestage"
+				}
+			]
+			title: "清除阶段 厨师"
+			x: -6.1d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5026DA5C8AC38F3B"]
+			icon: "apocalypsenow:medicine_boxes"
+			id: "343F9035279E3873"
+			rewards: [{
+				auto: "invisible"
+				id: "182616F98DE835BC"
+				ignore_reward_blocking: true
+				remove: true
+				stage: "医生"
+				type: "gamestage"
+			}]
+			tasks: [
+				{
+					id: "23062C95D24BB499"
+					type: "checkmark"
+				}
+				{
+					id: "2CEF7792F2FAA07A"
+					stage: "医生"
+					type: "gamestage"
+				}
+			]
+			title: "清除阶段 医生"
+			x: -2.3d
+			y: 4.3d
+		}
+	]
+	title: "&d剧情篇（选择职业剧情开始游戏）"
+}

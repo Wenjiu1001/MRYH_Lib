@@ -1,0 +1,84 @@
+{
+    "armorSetName": "Brazilian_Army",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:brazilian_army_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:brazilian_army_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:brazilian_army_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:brazilian_army_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 10,
+            "modifierUUID": "986151cf-ef5b-4824-a9a7-9cc296a62ccc",
+            "description": "tooltips.mryh.armor.Brazilian_Army.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:resistance",
+            "value": 1.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Brazilian_Army.2",
+            "hideBonusDescription": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor",
+            "value": 5,
+            "modifierUUID": "bf502075-f8d3-4daf-bebe-99caaf696a5f",
+            "description": "tooltips.mryh.armor.Brazilian_Army.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.armor_toughness",
+            "value": 4,
+            "modifierUUID": "3882feb3-2f96-4b53-aed3-b3ffc5303373",
+            "description": "tooltips.mryh.armor.Brazilian_Army.4",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.max_health",
+            "value": 4,
+            "modifierUUID": "f8490c79-699c-4d75-b368-0e7988bbd69e",
+            "description": "tooltips.mryh.armor.Brazilian_Army.5",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Brazilian_Army",
+        "tooltips.mryh.armor.Brazilian_Army_1",
+        "tooltips.mryh.armor.Brazilian_Army_2"
+    ]
+}

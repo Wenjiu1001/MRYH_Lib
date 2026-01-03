@@ -1,0 +1,783 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "k",
+        "block": "minecraft:stripped_jungle_log[axis\u003dy]"
+      },
+      {
+        "char": "啦",
+        "block": "minecraft:cauldron"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "淡",
+        "block": "minecraft:spruce_door[facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "前",
+        "block": "minecraft:dark_oak_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "唯",
+        "block": "minecraft:smoker[facing\u003deast,lit\u003dfalse]",
+        "tag": {
+          "CookTime": 0,
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "BurnTime": 0,
+          "x": -540,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            },
+            "polymorph:block_entity_recipe_data": {}
+          },
+          "y": -77,
+          "Items": [],
+          "z": 577,
+          "id": "minecraft:smoker",
+          "CookTimeTotal": 0,
+          "RecipesUsed": {}
+        }
+      },
+      {
+        "char": "积",
+        "block": "refurbished_furniture:white_toilet[facing\u003dsouth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": -536,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -77,
+          "z": 577,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "洲",
+        "block": "minecraft:dark_oak_fence[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ӆ",
+        "block": "minecraft:gray_terracotta"
+      },
+      {
+        "char": "避",
+        "block": "minecraft:acacia_door[facing\u003dnorth,half\u003dlower,hinge\u003dleft,open\u003dtrue,powered\u003dfalse]"
+      },
+      {
+        "char": "望",
+        "block": "minecraft:dark_oak_wood[axis\u003dy]"
+      },
+      {
+        "char": "通",
+        "block": "minecraft:dark_oak_trapdoor[facing\u003dwest,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "丢",
+        "block": "refurbished_furniture:dark_stove[facing\u003dnorth,lit\u003dfalse,open\u003dfalse,powered\u003dfalse]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "TotalProcessingTime": 0,
+          "Enabled": "0b",
+          "Processing": "0b",
+          "NodePos": "-147884311560269L",
+          "ProcessingTime": 0,
+          "x": -538,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -77,
+          "Items": [],
+          "z": 579,
+          "id": "refurbished_furniture:stove",
+          "CookingSpaces": [
+            {
+              "CookingTime": 0,
+              "Position": 0,
+              "TotalCookingTime": 0
+            },
+            {
+              "CookingTime": 0,
+              "Position": 1,
+              "TotalCookingTime": 0
+            },
+            {
+              "CookingTime": 0,
+              "Position": 2,
+              "TotalCookingTime": 0
+            }
+          ]
+        }
+      },
+      {
+        "char": "朝",
+        "block": "refurbished_furniture:light_gray_kitchen_sink[facing\u003dnorth]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": -537,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -77,
+          "z": 579,
+          "id": "refurbished_furniture:kitchen_sink"
+        }
+      },
+      {
+        "char": "Ӈ",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dnorth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "乾",
+        "block": "minecraft:dark_oak_wood[axis\u003dz]"
+      },
+      {
+        "char": "约",
+        "block": "minecraft:dark_oak_door[facing\u003dsouth,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "乐",
+        "block": "minecraft:dark_oak_door[facing\u003dnorth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "区",
+        "block": "minecraft:jungle_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "导",
+        "block": "minecraft:dark_oak_fence[east\u003dtrue,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "云",
+        "block": "minecraft:dark_oak_fence[east\u003dfalse,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "键",
+        "block": "minecraft:dark_oak_fence[east\u003dfalse,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "怕",
+        "block": "minecraft:dark_oak_fence[east\u003dtrue,north\u003dtrue,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "集",
+        "block": "minecraft:dark_oak_fence[east\u003dfalse,north\u003dtrue,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "插",
+        "block": "minecraft:jungle_stairs[facing\u003dwest,half\u003dbottom,shape\u003dinner_left,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "紧",
+        "block": "minecraft:jungle_stairs[facing\u003dsouth,half\u003dbottom,shape\u003douter_right,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "徵",
+        "block": "minecraft:dark_oak_fence[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ӈ",
+        "block": "minecraft:lime_terracotta"
+      },
+      {
+        "char": "ӑ",
+        "block": "minecraft:stone_brick_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "能",
+        "mob": "mryh:mryh_easymobs",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "682s",
+          "x": -531,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -69,
+          "z": 587,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "将",
+        "block": "minecraft:stone_brick_stairs[facing\u003dnorth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "益",
+        "block": "minecraft:mushroom_stem[down\u003dtrue,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dtrue,west\u003dfalse]"
+      },
+      {
+        "char": "喜",
+        "block": "minecraft:mushroom_stem[down\u003dtrue,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "超",
+        "block": "minecraft:mushroom_stem[down\u003dtrue,east\u003dtrue,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "杨",
+        "block": "minecraft:mushroom_stem[down\u003dtrue,east\u003dtrue,north\u003dfalse,south\u003dtrue,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:gray_stained_glass"
+      },
+      {
+        "char": "ӌ",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dtrue,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "绝",
+        "block": "minecraft:mushroom_stem[down\u003dtrue,east\u003dtrue,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "尊",
+        "block": "minecraft:lever[face\u003dwall,facing\u003deast,powered\u003dtrue]"
+      },
+      {
+        "char": "孤",
+        "block": "minecraft:spruce_door[facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "均",
+        "block": "securitycraft:secret_birch_hanging_sign[attached\u003dfalse,rotation\u003d8,waterlogged\u003dfalse]",
+        "tag": {
+          "owner": "owner",
+          "ownerUUID": "ownerUUID",
+          "isBackSecret": "1b",
+          "Modules": [],
+          "is_waxed": "0b",
+          "isFrontSecret": "1b",
+          "allowlistEnabled": "0b",
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "x": -535,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            },
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "y": -76,
+          "z": 577,
+          "id": "securitycraft:secret_hanging_sign"
+        }
+      },
+      {
+        "char": "本",
+        "block": "minecraft:white_carpet"
+      },
+      {
+        "char": "刻",
+        "block": "minecraft:dark_oak_fence[east\u003dfalse,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "围",
+        "block": "minecraft:acacia_door[facing\u003dnorth,half\u003dupper,hinge\u003dleft,open\u003dtrue,powered\u003dfalse]"
+      },
+      {
+        "char": "班",
+        "block": "minecraft:green_wall_banner[facing\u003dnorth]",
+        "tag": {
+          "x": -524,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -76,
+          "z": 583,
+          "id": "minecraft:banner",
+          "Patterns": []
+        }
+      },
+      {
+        "char": "担",
+        "block": "minecraft:brewing_stand[has_bottle_0\u003dfalse,has_bottle_1\u003dfalse,has_bottle_2\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "Fuel": "0b",
+          "x": -535,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -76,
+          "Items": [],
+          "z": 579,
+          "id": "minecraft:brewing_stand",
+          "BrewTime": "0s"
+        }
+      },
+      {
+        "char": "考",
+        "block": "minecraft:dark_oak_trapdoor[facing\u003deast,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "演",
+        "block": "minecraft:dark_oak_door[facing\u003dsouth,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "爆",
+        "block": "minecraft:dark_oak_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "否",
+        "block": "minecraft:dark_oak_door[facing\u003dnorth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "收",
+        "block": "minecraft:green_wall_banner[facing\u003dsouth]",
+        "tag": {
+          "x": -544,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -75,
+          "z": 584,
+          "id": "minecraft:banner",
+          "Patterns": []
+        }
+      },
+      {
+        "char": "批",
+        "block": "minecraft:oak_wall_sign[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "back_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          },
+          "is_waxed": "0b",
+          "x": -536,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            },
+            "supplementaries:antique_ink": {
+              "ink": "0b"
+            }
+          },
+          "y": -76,
+          "z": 584,
+          "id": "minecraft:sign",
+          "front_text": {
+            "color": "black",
+            "has_glowing_text": "0b",
+            "messages": [
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}",
+              "{\"text\":\"\"}"
+            ]
+          }
+        }
+      },
+      {
+        "char": "周",
+        "block": "minecraft:dark_oak_door[facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Ӎ",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "Ӑ",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dtrue,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "端",
+        "block": "minecraft:light_gray_stained_glass"
+      },
+      {
+        "char": "打",
+        "block": "minecraft:iron_trapdoor[facing\u003dwest,half\u003dtop,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "钟",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:brown_kitchen_storage_cabinet[facing\u003dnorth,hinge\u003dleft,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -536,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -75,
+          "Items": [],
+          "z": 579,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "敌",
+        "loot": "mryh:loot_apartment",
+        "block": "refurbished_furniture:brown_kitchen_storage_cabinet[facing\u003dnorth,hinge\u003dright,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -535,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -75,
+          "Items": [],
+          "z": 579,
+          "id": "refurbished_furniture:cabinet"
+        }
+      },
+      {
+        "char": "Ӌ",
+        "block": "minecraft:sea_lantern"
+      },
+      {
+        "char": "达",
+        "block": "minecraft:green_wall_banner[facing\u003dwest]",
+        "tag": {
+          "x": -525,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -76,
+          "z": 585,
+          "id": "minecraft:banner",
+          "Patterns": []
+        }
+      },
+      {
+        "char": "香",
+        "block": "minecraft:dark_oak_door[facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "又",
+        "block": "minecraft:stone_brick_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "和",
+        "block": "minecraft:polished_andesite_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "层",
+        "block": "minecraft:quartz_stairs[facing\u003dwest,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:glowstone"
+      },
+      {
+        "char": "衣",
+        "block": "minecraft:quartz_stairs[facing\u003deast,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "v",
+        "block": "minecraft:iron_trapdoor[facing\u003dnorth,half\u003dtop,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "游",
+        "block": "minecraft:quartz_stairs[facing\u003dwest,half\u003dtop,shape\u003dinner_left,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "太",
+        "block": "minecraft:quartz_stairs[facing\u003dsouth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "伯",
+        "block": "minecraft:quartz_stairs[facing\u003deast,half\u003dtop,shape\u003dinner_right,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "友",
+        "block": "minecraft:iron_trapdoor[facing\u003dsouth,half\u003dtop,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "笔",
+        "block": "minecraft:stone_brick_stairs[facing\u003deast,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "因",
+        "block": "minecraft:stone_brick_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "回",
+        "block": "minecraft:iron_trapdoor[facing\u003deast,half\u003dtop,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ӊ",
+        "block": "minecraft:quartz_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "像",
+        "block": "minecraft:quartz_stairs[facing\u003dnorth,half\u003dtop,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "原",
+        "block": "minecraft:stone_brick_stairs[facing\u003deast,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "竟",
+        "block": "minecraft:polished_andesite_slab[type\u003ddouble,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "t",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dfalse,north\u003dtrue,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "雪",
+        "block": "minecraft:command_block[conditional\u003dfalse,facing\u003dnorth]",
+        "tag": {
+          "auto": "0b",
+          "powered": "0b",
+          "SuccessCount": 0,
+          "UpdateLastExecution": "1b",
+          "conditionMet": "0b",
+          "CustomName": "{\"text\":\"@\"}",
+          "Command": "",
+          "x": -538,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -72,
+          "z": 582,
+          "id": "minecraft:command_block",
+          "TrackOutput": "1b"
+        }
+      },
+      {
+        "char": "等",
+        "block": "minecraft:andesite"
+      },
+      {
+        "char": "晓",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dtrue,north\u003dfalse,south\u003dfalse,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "包",
+        "block": "minecraft:mushroom_stem[down\u003dtrue,east\u003dtrue,north\u003dtrue,south\u003dfalse,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "ӎ",
+        "block": "minecraft:stone_brick_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "认",
+        "block": "minecraft:mushroom_stem[down\u003dtrue,east\u003dtrue,north\u003dfalse,south\u003dfalse,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "官",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dtrue,north\u003dfalse,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "务",
+        "block": "minecraft:mushroom_stem[down\u003dfalse,east\u003dfalse,north\u003dfalse,south\u003dtrue,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "玩",
+        "block": "minecraft:soul_wall_torch[facing\u003dsouth]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "kkk 啦 a   淡    前",
+      "kkka唯 a 积 a    洲",
+      "kkkӆa避ӆaaaӆ    前",
+      "kkk望 通丢朝ӇӇ乾    约",
+      "kkk望      望     ",
+      "kkk望望望望望望望望  乐  ",
+      "kkk区         前  ",
+      "kkk区         导云前",
+      "kkk区 键  键  键 怕集 ",
+      "kkk插紧徵  ӈӑӑ徵 前  ",
+      "kk能k区徵  ӈ将将徵 约  ",
+      "kkkk区徵     徵    ",
+      "益益益益喜超     杨cccӌ",
+      "      绝ccc绝     ",
+      "                ",
+      "                "
+    ],
+    [
+      " 乐 a尊 a   孤     ",
+      " 前 a  a均 均a    本",
+      "前刻 ӆa围ӆaaaӆ    班",
+      " 前 望 通  担担考    演",
+      " 约 爆            ",
+      "             否  ",
+      "             收  ",
+      "乐            本本 ",
+      "前       批    本本 ",
+      "导云      ӈ    班  ",
+      "怕集前周    ӈӑӑ  演  ",
+      "         将将     ",
+      "ccccӍӐ     ӌcccӌ",
+      "      ӌcccӌ     ",
+      "                ",
+      "                "
+    ],
+    [
+      " 否 端  a 打 a     ",
+      " 收 a  aaaaa     ",
+      " 本 ӆaaӆaaaӆ     ",
+      " 班    钟敌钟敌      ",
+      " 演              ",
+      "                ",
+      "                ",
+      "否               ",
+      "收               ",
+      "本本      Ӌ       ",
+      "本本达香    ӈ       ",
+      "        又ӑӑ     ",
+      "ccccӍӐ  又又和ӌcccӌ",
+      "      ӌcccӌ     ",
+      "                ",
+      "                "
+    ],
+    [
+      "   a pӆ层j衣ӆpvpvp",
+      "   a vӆ游太伯ӆvpvpv",
+      "   ӆaӆӆӆӆӆӆpvpvp",
+      "     vp pvpvpvpv",
+      "     pvpvpvpvpvp",
+      "     vpvpvpvpvpv",
+      "     pvpvpvpvpvp",
+      "     vpvpvpvpvpv",
+      "     pvpvpvpvpvp",
+      "     vp友ӈ  vpvpv",
+      "     pvpӈ  pvpvp",
+      "     打p笔因  vpvpv",
+      "ccccӍӐ回笔因  ӌcccӌ",
+      "      ӌcccӐ     ",
+      "                ",
+      "                "
+    ],
+    [
+      "vpvӆvjjjjjjjjjjj",
+      "pvpӆpjjjjjjjjjjj",
+      "vpvӆӆjjjjjjjjjjj",
+      "pvpvpjjӉjjjjjjjj",
+      "vpvpvjjjjjjjjjjj",
+      "pvpvpjjjjjjjjjjj",
+      "vpvpvjjjjjjjjjjj",
+      "pvpvpjjjjjjjjjjj",
+      "vpvpvjjjjjjjjjjj",
+      "pvpvpjjjb像像bjjjj",
+      "vpvp打jj原ӈ  bjjjj",
+      "pvpvpj和因   bjjjj",
+      "ccccӍӐ竟因   Ӎ喜喜喜t",
+      "      ӍӐcӍӐ     ",
+      "                ",
+      "                "
+    ],
+    [
+      "jjjjj           ",
+      "jjjjj           ",
+      "jjjjj           ",
+      "jjjjj           ",
+      "jjjjj           ",
+      "jjjjj           ",
+      "jjjjj 雪         ",
+      "jjjjj等等等        ",
+      "jjjjj等等         ",
+      "jjjjj bbӍt喜晓    ",
+      "jjjjj包ӎӎӈ  认    ",
+      "jjjjj认     认    ",
+      "ttttt官     务tttt",
+      "玩 玩 玩 ӍtttӐ 玩 玩 ",
+      "      玩 玩 玩     ",
+      "                "
+    ]
+  ]
+}

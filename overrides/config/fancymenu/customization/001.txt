@@ -1,0 +1,87 @@
+type = menu
+
+customization-meta {
+  identifier = de.keksuccino.drippyloadingscreen.customization.DrippyOverlayScreen
+  randomgroup = 1
+  renderorder = foreground
+  randommode = false
+  randomonlyfirsttime = false
+}
+
+customization {
+  path = kandaowole/001.png
+  action = texturizebackground
+}
+
+customization {
+  keepaspectratio = false
+  action = backgroundoptions
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  original_pos_size_calculation = true
+  x = 148
+  width = 344
+  action = deep_customization_element:drippy_overlay_logo
+  actionid = 381d01a9-6896-4715-856f-219eb5e44cae1730125987239
+  y = 129
+  height = 86
+}
+
+customization {
+  orientation = top-left
+  hidden = false
+  x = -1000000
+  width = 0
+  action = deep_customization_element:drippy_overlay_background
+  actionid = f1ee7e96-91bd-45d0-8fe8-6c89caca4cd51730125987245
+  y = -1000000
+  height = 0
+}
+
+customization {
+  orientation = top-left
+  hidden = true
+  original_pos_size_calculation = true
+  x = 148
+  width = 344
+  action = deep_customization_element:drippy_overlay_progress_bar
+  actionid = 0b733500-be03-4267-9c53-b1b735d6a5001730125987245
+  y = 282
+  height = 10
+}
+
+customization {
+  orientation = mid-centered
+  background_texture = kanbujianwo/1010.png
+  bar_texture = kanbujianwo/1012.png
+  progress_for_element_orientation = false
+  background_color = #ABC8F7
+  x = -120
+  width = 240
+  bar_color = #5295FF
+  action = custom_layout_element:drippy_custom_loading_bar
+  actionid = 8937767f-6fa2-49ba-b505-ac2fe25fca5d1732111358212
+  y = -37
+  direction = right
+  height = 32
+}
+
+customization {
+  orientation = bottom-right
+  background_texture = kanbujianwo/ak470.png
+  bar_texture = kanbujianwo/ak47.png
+  progress_for_element_orientation = false
+  background_color = #ABC8F7
+  x = -132
+  width = 128
+  bar_color = #5295FF
+  action = custom_layout_element:drippy_custom_loading_bar
+  actionid = e9890c38-0bf3-4153-88d7-1119e6fbbe4d1730126122377
+  y = -34
+  direction = right
+  height = 32
+}
+

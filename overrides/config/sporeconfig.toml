@@ -1,0 +1,1326 @@
+
+[Spawns]
+	"mob|weight|minimum|maximum" = ["spore:inf_human|80|2|5", "spore:inf_drowned|10|1|2", "spore:inf_pillager|40|1|3", "spore:inf_villager|70|1|3", "spore:inf_player|20|1|2", "spore:inf_wanderer|25|1|2", "spore:inf_witch|25|1|2"]
+	"Mobs that spawn in laboratory type structures" = ["spore:inf_hazmat|70|2|5", "spore:inf_player|20|1|2", "spore:plagued|10|1|2"]
+	#Default false
+	"Should mobs be also able to spawn in daytime?" = true
+	#Default minecraft:is_overworld
+	"Dictates in what biome the infected spawn" = ["lostcities:lostcity"]
+	#Default 40
+	MobCap = 150
+	#Default forge:is_cold,minecraft:deep_dark
+	"Dictates in what biome the infected will NOT spawn" = ["forge:is_cold", "minecraft:deep_dark"]
+
+["Global Variables"]
+	"Global Health Modifier" = 4.0
+	#Default true
+	"Should the infected be weak to cold?" = true
+	"Hunger in seconds" = 300
+	"Global Armor Modifier" = 2.0
+	#Default true
+	"Should some infected have higher thinking such as opening doors or trying to break certain blocks?" = true
+	#Default true
+	"Should the infected starve overtime?" = true
+	"The amount of needed Proto Hiveminds for the world to change (Proto World Modifier)" = 2
+	"Global Damage Modifier" = 1.0
+	#Default true
+	"Should certain mobs wear costumes on occasions?" = true
+	#Default false
+	"Should the costumes be always active?" = false
+	#Default false
+	"Move the hivemind to the surface once it forms?" = true
+	#Default true
+	"Should evolved and hyper have a damage cap on hard mode?" = true
+	#Default true
+	"Should a calamity load chunks?" = false
+
+["Flesh Exoskeleton"]
+	#Default 0
+	#Range: > 0
+	"Armor Toughness" = 0
+	#Default 0
+	#Range: > 0
+	"Armor Knockback Resistance" = 0
+
+	["Flesh Exoskeleton".Helmet]
+		#Default 2
+		#Range: > 1
+		"Helmet Protection" = 2
+		#Default 350
+		#Range: > 1
+		"Helmet Durability" = 350
+
+	["Flesh Exoskeleton".Leggings]
+		#Default 5
+		#Range: > 1
+		"Leggings Protection" = 5
+		#Default 400
+		#Range: > 1
+		"Leggings Durability" = 400
+
+	["Flesh Exoskeleton".Boots]
+		#Default 350
+		#Range: > 1
+		"Boots Durability" = 350
+		#Default 2
+		#Range: > 1
+		"Boots Protection" = 2
+
+	["Flesh Exoskeleton".Chestplate]
+		#Default 6
+		#Range: > 1
+		"Chestplate Protection" = 6
+		#Default 500
+		#Range: > 1
+		"Chestplate Durability" = 500
+
+["Targeting Tasks"]
+	#Default false
+	"Should attack Animals?" = true
+	"Mobs Not Targeted" = ["minecraft:creeper", "minecraft:squid", "minecraft:bat", "minecraft:armor_stand", "creeperoverhaul:", "sculkhorde:", "fromanotherworld:"]
+	"Mobs that will run from infected" = ["minecraft:villager", "minecraft:wandering_trader", "roamers:bandit"]
+	"Mobs ALWAYS Targeted" = ["minecraft:villager", "minecraft:wandering_trader", "minecraft:iron_golem"]
+	#Default true
+	"Should attack other mobs?" = true
+	"Mobs that will target infected" = ["minecraft:iron_golem", "minecraft:snow_golem", "guardvillagers:guard", "roamers:roamer"]
+
+[Compatibilities]
+	#Default true
+	"Should there be a compatibility with FAW?" = false
+	#Default true
+	"Should there be a compatibility with Sculk Infection?" = false
+
+["Mob Roles, decides some of the interactions between the infected mobs"]
+	Disposable = ["spore:inf_human", "spore:inf_villager", "spore:inf_wanderer", "spore:knight", "spore:griefer", "spore:slasher", "spore:volatile", "spore:inf_vindicator", "minecraft:creeper"]
+	Ranged = ["spore:spitter", "spore:inf_pillager", "spore:braiomil", "spore:inf_evoker"]
+	Support = ["spore:inf_witch", "spore:braiomil", "spore:howler", "spore:busser"]
+	"Basic Infecteds" = ["spore:inf_human", "spore:inf_villager", "spore:inf_wanderer", "spore:inf_witch", "spore:inf_pillager", "spore:inf_player"]
+	"Evolved Infecteds" = ["spore:braiomil", "spore:knight", "spore:griefer", "spore:busser", "spore:spitter", "spore:leaper", "spore:slasher", "spore:howler", "spore:stalker", "spore:brute", "spore:inf_evoker", "spore:inf_vindicator"]
+
+[Effects]
+	"Mobs that are immune to the mycelium infection" = ["minecraft:ghast", "minecraft:iron_golem", "minecraft:magma_cube", "minecraft:mooshroom", "minecraft:phantom", "minecraft:skeleton_horse", "minecraft:snow_golem", "minecraft:stray", "minecraft:wither", "minecraft:skeleton"]
+	"Mobs that are damaged by corrosion" = ["minecraft:iron_golem"]
+
+["Mob Evolutions and Infection System"]
+
+	["Mob Evolutions and Infection System".Infections]
+		#Default true
+		"Should the player be infected on death?" = false
+		"Mobs and their infected counterparts" = ["minecraft:zombie|spore:inf_human", "minecraft:husk|spore:inf_husk", "minecraft:drowned|spore:inf_drowned", "minecraft:pillager|spore:inf_pillager", "minecraft:villager|spore:inf_villager", "guardvillagers:guard|spore:inf_villager", "recruits:recruit|spore:inf_villager", "recruits:bowman|spore:inf_villager", "recruits:recruit_shieldman|spore:inf_villager", "recruits:nomad|spore:inf_villager", "recruits:horseman|spore:inf_villager", "minecraft:witch|spore:inf_witch", "minecraft:wandering_trader|spore:inf_wanderer", "minecraft:evoker|spore:inf_evoker", "minecraft:vindicator|spore:inf_vindicator", "hunterillager:hunterillager|spore:inf_vindicator", "roamers:roamer|spore:inf_player", "roamers:bandit|spore:inf_player"]
+
+	["Mob Evolutions and Infection System".Evolutions]
+		"Infected Human Evolutions" = ["spore:knight", "spore:griefer", "spore:braiomil", "spore:busser"]
+		#Default 1
+		"Minimum amount of kills to start the evolution" = 3
+		"Infected Villager Evolutions" = ["spore:slasher", "spore:leaper", "spore:spitter"]
+		"Infected Pillager Evolutions" = ["spore:howler", "spore:stalker", "spore:brute"]
+		#Default 300
+		"Evolution Timer in seconds" = 300
+		#Default 7
+		"Minimum amount of kills to start the hyper evolution" = 7
+		"Infected Witch Evolutions" = ["spore:volatile"]
+		"Infected Husk Evolutions" = ["spore:thorn"]
+		"Infected Drowned Evolutions" = ["spore:bloater"]
+		"Infected Adventurer Evolutions" = ["spore:nuclea"]
+
+[Mobs]
+
+	[Mobs."Infected Hazmat"]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Hazmat Max health" = 20.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Hazmat Armor" = 6.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Hazmat Damage" = 6.0
+
+	[Mobs.Braurei]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braurei Armor" = 6.0
+		"Braurei buffs" = ["minecraft:speed", "minecraft:strength", "minecraft:resistance", "minecraft:fire_resistance", "minecraft:regeneration", "minecraft:absorption"]
+		#Default 80
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braurei Max health" = 80.0
+		"Hazard Braurei debuffs" = ["minecraft:slowness", "minecraft:weakness", "minecraft:wither", "minecraft:poison", "spore:mycelium_ef", "spore:marker"]
+
+	[Mobs."Infected Vindicator"]
+		#Default 28
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Vindicator Max health" = 28.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Vindicator Armor" = 4.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Vindicator Damage" = 7.0
+
+	[Mobs."Infected Human"]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Human Max health" = 15.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Human Damage" = 6.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Human Armor" = 1.0
+
+	[Mobs.Hallucination]
+		#Default 10%
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"chance for a hallucination to spawn when the victim is mad" = 10.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The mental damage dealt by hallucinations" = 4.0
+
+	[Mobs.Inquisitor]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inquisitor Armor" = 7.0
+		#Default 60
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inquisitor Max health" = 60.0
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inquisitor Damage" = 20.0
+
+	[Mobs."Infected Witch"]
+		#Default 4
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Witch Melee Damage" = 4.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Witch Max health" = 25.0
+		"Potions that are used to attack others , NOT effects" = ["minecraft:weakness", "minecraft:poison", "spore:mycelium_potion", "spore:marker_potion"]
+		#Default 60
+		#Range: > 1
+		"Sets the time before throwing a potion when attacking" = 60
+		#Default true
+		"Should Witches use Potions?" = true
+		"Potions that are used to buff infected , NOT effects" = ["minecraft:invisibility", "minecraft:swiftness", "minecraft:strength"]
+		#Default 40
+		#Range: > 1
+		"Sets the time before throwing a potion when buffing" = 40
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Witch Armor" = 1.0
+
+	[Mobs.Lacerator]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Lacerator Max health" = 30.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Lacerator Damage" = 6.0
+		#Default 8
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Lacerator Armor" = 8.0
+
+	[Mobs."Infected Drowned"]
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Drowned Damage" = 5.0
+		#Default 16
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Drowned Max health" = 16.0
+		#Default 1
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Drowned Armor" = 1.0
+
+	[Mobs.Stalker]
+		#Default 3
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Stalker Armor" = 3.0
+		#Default 55
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stalker Max health" = 55.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Stalker Damage" = 10.0
+
+	[Mobs.Braiomil]
+		#Default values: minecraft:poison|120|0 ,spore:mycelium|600|0 ,spore:marker|2400|1
+		"Braiomil Effects" = ["minecraft:poison|120|0", "spore:mycelium_ef|600|1", "spore:marker|2400|1"]
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braiomil Melee Damage" = 8.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braiomil Max health" = 25.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Braiomil Armor" = 4.0
+
+	[Mobs."Infected Player"]
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Player Damage" = 4.0
+		#Default 21
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Player Max health" = 21.0
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Player Armor" = 2.0
+
+	[Mobs.Griefer]
+		#Default 2
+		"Explosion Radius" = 2
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Griefer Damage" = 5.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Griefer Armor" = 3.0
+		#Default 45
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Griefer Max health" = 45.0
+		#Default true
+		"Should explosion break blocks ?" = true
+
+	[Mobs.Brotkatze]
+		#Default values: minecraft:poison|120|0 ,spore:mycelium|600|0 ,spore:marker|2400|1
+		"Braiomil Effects" = ["minecraft:wither|200|0", "minecraft:weakness|300|1", "spore:mycelium_ef|600|1", "spore:marker|2400|1"]
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brotkatze Armor" = 5.0
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brotkatze Max health" = 70.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brotkatze Damage" = 15.0
+
+	[Mobs.Plagued]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Plagued Max health" = 30.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Plagued Damage" = 5.0
+		#Default 5
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Plagued Armor" = 5.0
+
+	[Mobs.Knight]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Knight Max health" = 25.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Knight Damage" = 7.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Knight Armor" = 7.0
+
+	[Mobs.Mound]
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound Armor" = 2.0
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound range at the age of 4" = 20.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound range at the age of 3" = 15.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound range at the age of 2" = 10.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound default range" = 5.0
+		#Default true
+		"Should the mound spread foliage and infect blocks?" = true
+		#Default 900
+		#Range: > 1
+		"Sets Mound Ageing Cooldown" = 900
+		#Default 80
+		#Range: > 1
+		"Sets the range in which a mound checks for feedable blocks" = 80
+		#Default 30
+		#Range: > 1
+		"Sets Mound Infection Cooldown" = 30
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mound Max health" = 20.0
+		#Default 2
+		#Range: > 1
+		"Sets the amount of biomass a mound can feed a structure block at once" = 2
+
+	[Mobs.Leaper]
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leaper Damage" = 8.0
+		#Default 40
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leaper Max health" = 55.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Leaper Armor" = 3.0
+
+	[Mobs.Howler]
+		"Mobs that can be summoned by the Howler" = ["spore:inf_human", "spore:inf_villager", "spore:inf_pillager", "spore:knight"]
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howler Armor" = 4.0
+		#Default 32
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howler Max health" = 32.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howler Damage" = 5.0
+		"Howler buff effect list" = ["minecraft:regeneration", "minecraft:speed", "minecraft:health_boost", "minecraft:strength", "minecraft:resistance"]
+
+	[Mobs."Infected Villager"]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Villager Max health" = 20.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Villager Armor" = 1.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Villager Damage" = 6.0
+
+	[Mobs.Verwahrung]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verwahrung Max health" = 20.0
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Verwahrung Armor" = 2.0
+		"Verwahrung summons" = ["spore:knight", "spore:griefer", "spore:braiomil", "spore:leaper", "spore:slasher", "spore:inf_evoker", "spore:busser", "spore:volatile"]
+		"Verwahrung buffs" = ["minecraft:speed", "minecraft:strength", "minecraft:resistance", "minecraft:regeneration"]
+
+	[Mobs.Howitzer]
+		#Default values: minecraft:blindness|600|0, spore:mycelium|600|1, minecraft:slowness|600|1
+		"Gazenbreacher debuffs" = ["minecraft:blindness|600|0", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+		#Default values: minecraft:speed|600|0, minecraft:strength|600|0, minecraft:resistance|600|1
+		"Gazenbreacher buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		#Default 100
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Damage Cap , set to 0 to disable" = 500.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Armor" = 10.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Damage" = 15.0
+		"Mobs that may spawn out of its dropped bombs" = ["spore:inf_vindicator", "spore:busser", "spore:brute", "spore:knight", "spore:griefer", "spore:leaper", "spore:inf_evoker", "spore:spitter", "spore:stalker", "spore:braiomil"]
+		#Default 500
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Max health" = 500.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Howitzer Ranged Damage" = 10.0
+
+	[Mobs.Sieger]
+		#Default 300
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Sieger Max health" = 300.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Sieger Armor" = 25.0
+		#Default 70
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Sieger Damage Cap , set to 0 to disable" = 500.0
+		#Default values: minecraft:wither ,spore:mycelium ,minecraft:weakness
+		"Sieger explosion ranged effects" = ["minecraft:wither", "spore:mycelium_ef", "minecraft:weakness"]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Sieger Damage" = 30.0
+		#Default values: minecraft:speed|600|0 ,minecraft:strength|600|0 ,minecraft:resistance|600|1
+		"Sieger buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		#Default values: minecraft:weakness|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Sieger debuffs" = ["minecraft:weakness|600|1", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+
+	[Mobs."Infected Pillager"]
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Pillager Armor" = 2.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Pillager Damage" = 6.0
+		#Default 1.6f
+		"Sets Infected Pillager Range Damage" = 1.6
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Pillager Max health" = 20.0
+
+	[Mobs.Scamper]
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scamper Armor" = 3.0
+		#Default 600
+		#Range: > 1
+		"Sets Scamper Age" = 600
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scamper Damage" = 6.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scamper Max health" = 25.0
+		#Default true
+		"Should Scampers summon Mounds on death?" = true
+
+	[Mobs.Brute]
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brute Max health" = 70.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brute Armor" = 15.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Brute Damage" = 7.0
+
+	[Mobs.Vervathorn]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vervathorn Damage" = 7.0
+		#Default 40
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vervathorn Max health" = 40.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vervathorn Armor" = 10.0
+
+	[Mobs.Womb]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets the base armor of the Womb" = 6.0
+		"Mobs that are summoned for air support" = ["spore:hindenburg"]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets the base health of the Womb" = 30.0
+		#Default 100
+		#Range: > 1
+		"Sets the required biomass before it summons a calamity" = 100
+		"Mobs that are summoned for underground support" = ["spore:gazenbreacher", "spore:sieger"]
+		#Default 30
+		#Range: > 1
+		"Sets the time before the Womb gains one biomass" = 30
+		#Default 5
+		#Range: > 1
+		"How much biomass does it get from consuming infected" = 10
+		"Mobs that are summoned for water support" = ["spore:gazenbreacher"]
+		"Mobs that are summoned for ground support" = ["spore:sieger"]
+
+	[Mobs."Infected Evoker"]
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Evoker Damage" = 7.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Claw Damage" = 7.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Evoker Max health" = 35.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Evoker Armor" = 4.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Claw Max health" = 15.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Claw Armor" = 3.0
+
+	[Mobs.Phayres]
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Phayres Armor" = 10.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Phayres ranged Damage" = 6.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Phayres Max health" = 50.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Phayres Damage" = 6.0
+
+	[Mobs."Proto Hivemind"]
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Proto Damage Cap, set to 0 to disable" = 200.0
+		#Default true
+		"Should the hivemind spread madness?" = true
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Proto Melee damage" = 10.0
+		#Default 3.0
+		#Range: 0.1 ~ 1.7976931348623157E308
+		"Sets The chance for a raid to start" = 1.0
+		"Sentient Mobs targeted by the hivemind" = ["minecraft:villager", "minecraft:pillager", "guardvillagers:guard", "minecraft:evoker", "minecraft:vindicator", "recruits:recruit", "recruits:bowman", "recruits:recruit_shieldman", "recruits:nomad", "recruits:horseman", "roamers:roamer"]
+		#Default 15
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Chance for the death of a linked evolved infected to trigger the hivemind" = 15.0
+		"Mobs that the proto can summon to defend itself" = ["spore:mound", "spore:vigil", "spore:umarmed", "spore:usurper", "spore:braurei", "spore:verva", "spore:delusioner"]
+		#Default 300
+		#Range: > 1
+		"Sets the linking range" = 300
+		#Default 100
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Proto Max health" = 100.0
+		#Default true
+		"Should the hivemind send Vigils to raid?" = true
+		#Default true
+		"Should the hivemind build a wall of flesh around itself?" = false
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Proto Armor" = 10.0
+		#Default true
+		"Should the hivemind generate a chunkloader at its location?" = false
+
+	[Mobs.Volatile]
+		"Buffs the Volatile might give to its target" = ["minecraft:poison", "minecraft:weakness", "minecraft:hunger", "spore:marker"]
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Volatile Max health" = 60.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Volatile Damage" = 10.0
+		"Buffs the Volatile might get when hurt" = ["minecraft:regeneration", "minecraft:speed", "minecraft:resistance", "minecraft:fire_resistance"]
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Volatile Armor" = 4.0
+
+	[Mobs.Umarmer]
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Umarmer Max health" = 70.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Umarmer Armor" = 6.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Umarmer Damage" = 8.0
+
+	[Mobs."Infected Wandering Trader"]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Wandering Trader Damage" = 6.0
+		#Default 1
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Wandering Trader Armor" = 1.0
+		#Default true
+		"Can the Infected Wandering Trader use Potions" = true
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Wandering Trader Max health" = 20.0
+
+	[Mobs.Gastgeber]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gastgeber Armor" = 6.0
+		#Default 600
+		#Range: > 1
+		"Seconds before Gastgeber moves from the area" = 600
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gastgeber Damage" = 7.0
+		#Default 25
+		#Range: > 1
+		"Infection Range" = 25
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gastgeber Max health" = 70.0
+		#Default 30
+		#Range: > 1
+		"Seconds before Gastgeber spreads foliage" = 30
+
+	[Mobs.Usurper]
+		#Default 60
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Usurper Max health" = 60.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Usurper Armor" = 6.0
+
+	[Mobs.Hindenburg]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hindenburg Danage" = 15.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hindenburg Armor" = 5.0
+		#Default 400
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hindenburg Max health" = 400.0
+		#Default values: minecraft:jump_boost|600|0, minecraft:slow_falling|600|0, minecraft:resistance|600|1
+		"Hindenburg buffs" = ["minecraft:jump_boost|600|0", "minecraft:slow_falling|600|0", "minecraft:resistance|600|1"]
+		#Default 40
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Hindenburg Damage Cap , set to 0 to disable" = 50.0
+		#Default values: minecraft:nausea|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Hindenburg debuffs" = ["minecraft:nausea|600|1", "spore:mycelium_ef|600|1", "minecraft:slowness|600|1"]
+		#Default values: minecraft:wither, spore:mycelium, minecraft:weakness, minecraft:poison, spore:corrosion, minecraft:blindness
+		"Hindenburg explosion ranged effects" = ["minecraft:wither", "spore:mycelium_ef", "minecraft:weakness", "minecraft:poison", "spore:corrosion", "minecraft:blindness"]
+
+	[Mobs.Slasher]
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Slasher Max health" = 35.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Slasher Damage" = 10.0
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Slasher Armor" = 2.0
+
+	[Mobs."Infected Husk"]
+		#Default 3
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Infected Husk Armor" = 3.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Husk Damage" = 6.0
+		#Default 21
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infected Husk Max health" = 21.0
+
+	[Mobs.Wendigo]
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Wendigo Armor" = 8.0
+		#Default 75
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Wendigo Max health" = 75.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Wendigo Damage" = 15.0
+		#Default true
+		"Should the wendigo take off ur armor?" = true
+
+	[Mobs.Vigil]
+		#The max wave of infected a vigil can summon
+		"Vigil max wave" = ["spore:inf_vindicator", "spore:busser", "spore:inf_witch", "spore:brute", "spore:knight", "spore:griefer", "spore:leaper", "spore:inf_evoker", "spore:spitter", "spore:stalker", "spore:howler", "spore:braiomil"]
+		#The mixed wave of infected a vigil can summon
+		"Vigil mix wave" = ["spore:inf_human", "spore:inf_villager", "spore:inf_pillager", "spore:inf_wanderer", "spore:knight", "spore:griefer", "spore:leaper", "spore:inf_evoker", "spore:spitter"]
+		#Default 60
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vigil Max health" = 60.0
+		#The base wave of infected a vigil can summon
+		"Vigil min wave" = ["spore:inf_human", "spore:inf_drowned", "spore:inf_villager", "spore:inf_pillager", "spore:inf_drowned"]
+		#Default 15
+		#Range: > 1
+		"Sets the maximum size of the wave" = 15
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Vigil Armor" = 5.0
+
+	[Mobs.Gazenbreacher]
+		#Default values: minecraft:darkness|600|0, spore:mycelium|600|1, minecraft:hunger|600|1
+		"Gazenbreacher debuffs" = ["minecraft:darkness|600|0", "spore:mycelium_ef|600|1", "minecraft:hunger|600|1"]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher Damage" = 25.0
+		#Default 100
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher Damage Cap , set to 0 to disable" = 500.0
+		#Default values: minecraft:speed|600|0, minecraft:conduit_power|600|0, minecraft:resistance|600|1
+		"Gazenbreacher buffs" = ["minecraft:speed|600|0", "minecraft:conduit_power|600|0", "minecraft:resistance|600|1"]
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher Armor" = 15.0
+		#Default 350
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher Max health" = 350.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Gazenbreacher bile damage" = 10.0
+
+	[Mobs.Scent]
+		#Default 4000
+		"Scent life" = 4000
+		#Default 5
+		"The chance for the scent to spawn from a mob dying (1-100)" = 0
+		#Default true
+		"Should Scents have particles?" = false
+		#Default 300
+		"The average amount of time it will take for a mob to be summoned" = 300
+		#Default true
+		"Should Scents spawn?" = false
+		"Overcharged Scent buff effect list" = ["minecraft:regeneration", "minecraft:speed", "minecraft:health_boost", "minecraft:strength", "minecraft:resistance"]
+		#Default 5
+		"The max amount of Scents that can spawn in an area" = 5
+		"Mobs that can be summoned by the Scent" = ["spore:inf_human", "spore:inf_villager", "spore:inf_pillager"]
+		#Default 4
+		"Overcharged Scent bonus kill points" = 4
+		#Default true
+		"Should scent summon entities?" = false
+
+	[Mobs.Spitter]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Spitter Damage at long range" = 6.0
+		#Default 1
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Spitter Armor" = 1.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Spiter Max health" = 15.0
+		#Default 1
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Spitter Damage at close range" = 1.0
+
+	[Mobs.Delusioner]
+		#Default 2
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Delusioner Armor" = 2.0
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Delusioner Max health" = 35.0
+
+	[Mobs.Specter]
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Specter Max health" = 70.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Specter Damage" = 10.0
+		#Default 8
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Specter Armor" = 8.0
+
+	[Mobs.Jagdhund]
+		#Default 35
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Jagdhund Max health" = 35.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Jagdhund Damage" = 7.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Jagdhund Armor" = 4.0
+
+	[Mobs.Scavenger]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scavenger Max health" = 40.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scavenger Damage" = 7.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Scavenger Armor" = 4.0
+
+	[Mobs.Ogre]
+		#Default 100
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Ogre Max health" = 100.0
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Ogre Damage" = 20.0
+		#Default 12
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Ogre Armor" = 12.0
+
+	[Mobs."Infested Construct"]
+		#Default 60
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infested Construct Max health" = 60.0
+		#Default 50
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infested Construct Golem Max health" = 50.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infested Construct Damage" = 15.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Infested Construct Armor" = 10.0
+		#Default 70
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The chance for an iron golem to be corrupted" = 70.0
+		"Infested Construct Metal values" = ["minecraft:iron_block|27", "minecraft:anvil|93", "minecraft:dispenser|4", "minecraft:dropper|3", "minecraft:hopper|15", "minecraft:repeater|6", "minecraft:comparator|3", "minecraft:iron_ore|16", "minecraft:deepslate_iron_ore|16", "minecraft:blast_furnace|27", "minecraft:iron_door|12", "minecraft:piston|8"]
+
+	[Mobs.Bloater]
+		#Default 40
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bloater Max health" = 40.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bloater Damage" = 6.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bloater Armor" = 6.0
+
+	[Mobs.Tendril]
+		#Default true
+		"Should tendrils go to food containers ?" = false
+		#Default true
+		"Should tendrils go to spawners ?" = false
+		#Default true
+		"Should tendrils go to human remains ?" = false
+
+	[Mobs.Nuckelave]
+		#Default 55
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Nuckelave Max health" = 55.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Nuckelave Damage" = 8.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Nuckelave Armor" = 6.0
+
+	[Mobs.Hexenmeister]
+		#Default 80
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Hexenmeister Max health" = 80.0
+		#Default 15
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Hexenmeister Damage" = 15.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Infected Hexenmeister Armor" = 10.0
+
+	[Mobs.Nuke]
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Damage range of the Nuke at max" = 6.0
+		#Default 10
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"The Damage of the Nuke" = 10.0
+		#Default 300
+		#Range: > 1
+		"The lifespan of a Nuke" = 300
+
+	[Mobs.Axtwerfer]
+		#Default 80
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Axtwerfer Max health" = 80.0
+		#Default 18
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Axtwerfer Damage" = 18.0
+		#Default 9
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Axtwerfer Ranged Damage" = 9.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Axtwerfer Armor" = 7.0
+
+	[Mobs.Hohlfresser]
+		#Default 250
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Max health" = 250.0
+		#Default 20
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Damage" = 20.0
+		#Default 1
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Ramged Damage" = 1.0
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Armor" = 25.0
+		#Default 70
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Hohlfresser Damage Cap , set to 0 to disable" = 50.0
+		#Default values: minecraft:speed|600|0 ,minecraft:strength|600|0 ,minecraft:resistance|600|1
+		"Sieger buffs" = ["minecraft:speed|600|0", "minecraft:strength|600|0", "minecraft:resistance|600|1"]
+		#Default values: minecraft:weakness|600|1 ,spore:mycelium|600|1 ,minecraft:slowness|600|1
+		"Sieger debuffs" = ["minecraft:weakness|600|0", "minecraft:mining_fatigue|600|0", "spore:mycelium_ef|600|1"]
+
+	[Mobs.Bioblob]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bioblob Max health" = 50.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bioblob Damage" = 10.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Bioblob Ranged Damage" = 6.0
+		#Default 8
+		#Range: 0.0 ~ 1.7976931348623157E308
+		"Sets Bioblob Armor" = 8.0
+
+	[Mobs.Saugling]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Saugling Max health" = 25.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Saugling Damage" = 7.0
+		#Default 5
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Saugling Armor" = 5.0
+
+	[Mobs.Inebrieter]
+		#Default 30
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inebrieter Max health" = 30.0
+		#Default 7
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inebrieter Damage" = 7.0
+		#Default 3
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Inebrieter Armor" = 3.0
+		"Buffs the Inebrieter might give to its patient" = ["minecraft:regeneration|300|1", "minecraft:resistance|400|0", "minecraft:speed|200|1"]
+
+	[Mobs.Protector]
+		#Default 50
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Protector Max health" = 50.0
+		#Default 8
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Protector Damage" = 8.0
+		#Default 12
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Protector Armor" = 12.0
+
+	[Mobs.Mephetic]
+		#Default 25
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mephetic Max health" = 25.0
+		#Default 6
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mephetic Damage" = 6.0
+		#Default 4
+		#Range: 1.0 ~ 1.7976931348623157E308
+		"Sets Mephetic Armor" = 4.0
+		"Potions that are used to attack others , NOT effects" = ["minecraft:harming", "minecraft:weakness", "minecraft:poison", "spore:mycelium_potion", "spore:marker_potion"]
+
+[Elytron]
+	#Default 0
+	#Range: > 0
+	"Knockback Resistance" = 0
+	#Default 1
+	#Range: > 0
+	Toughness = 1
+	#Default 500
+	#Range: > 1
+	Durability = 500
+	#Default 5
+	#Range: > 1
+	Protection = 5
+
+["Plated Exoskeleton"]
+	#Default 1
+	#Range: > 0
+	"Armor Toughness" = 1
+	#Default 0
+	#Range: > 0
+	"Armor Knockback Resistance" = 0
+
+	["Plated Exoskeleton".Helmet]
+		#Default 4
+		#Range: > 1
+		"Helmet Protection" = 10
+		#Default 350
+		#Range: > 1
+		"Helmet Durability" = 1600
+
+	["Plated Exoskeleton".Leggings]
+		#Default 6
+		#Range: > 1
+		"Leggings Protection" = 12
+		#Default 400
+		#Range: > 1
+		"Leggings Durability" = 1600
+
+	["Plated Exoskeleton".Boots]
+		#Default 350
+		#Range: > 1
+		"Boots Durability" = 10
+		#Default 3
+		#Range: > 1
+		"Boots Protection" = 2
+
+	["Plated Exoskeleton".Chestplate]
+		#Default 8
+		#Range: > 1
+		"Chestplate Protection" = 14
+		#Default 500
+		#Range: > 1
+		"Chestplate Durability" = 1600
+
+["Living Exoskeleton"]
+	#Default 1
+	#Range: > 0
+	"Armor Toughness" = 1
+	#Default 1
+	#Range: > 0
+	"Armor Knockback Resistance" = 1
+
+	["Living Exoskeleton".Helmet]
+		#Default 4
+		#Range: > 1
+		"Helmet Protection" = 12
+		#Default 350
+		#Range: > 1
+		"Helmet Durability" = 800
+
+	["Living Exoskeleton".Leggings]
+		#Default 9
+		#Range: > 1
+		"Leggings Protection" = 16
+		#Default 400
+		#Range: > 1
+		"Leggings Durability" = 1000
+
+	["Living Exoskeleton".Boots]
+		#Default 350
+		#Range: > 1
+		"Boots Durability" = 800
+		#Default 4
+		#Range: > 1
+		"Boots Protection" = 14
+
+	["Living Exoskeleton".Chestplate]
+		#Default 10
+		#Range: > 1
+		"Chestplate Protection" = 18
+		#Default 500
+		#Range: > 1
+		"Chestplate Durability" = 1200
+
+["Griefing Parameters"]
+	"The block breaking hardness of calamities" = 50
+	"The block breaking hardness of experiments" = 5
+	"The block breaking hardness of hyper evolveds" = 20
+
+["Weapons and Tools OwO"]
+
+	["Weapons and Tools OwO".Crossbow]
+		#Default 350
+		"Crossbow Durability" = 700
+		#Default 1.0
+		"Crossbow Range Damage Modifier" = 1.0
+
+	["Weapons and Tools OwO".Scythe]
+		#Default 750
+		Durability = 1200
+		#Default 10
+		#Range: > 1
+		Damage = 8
+
+	["Weapons and Tools OwO".Bow]
+		#Default 350
+		"Bow Durability" = 700
+		#Default 5
+		#Range: > 1
+		Damage = 5
+		#Default 1.0
+		"Bow Range Damage Modifier" = 1.0
+
+	["Weapons and Tools OwO".Rapier]
+		#Default 750
+		Durability = 900
+		#Default 9
+		#Range: > 1
+		Damage = 10
+
+	["Weapons and Tools OwO".Maul]
+		#Default 1000
+		Durability = 3000
+		#Default 9
+		#Range: > 1
+		Damage = 7
+
+	["Weapons and Tools OwO".Sickle]
+		#Default 600
+		Durability = 1200
+		#Default 9
+		#Range: > 1
+		Damage = 12
+
+	["Weapons and Tools OwO".Knife]
+		#Default 250
+		Durability = 400
+		#Default 6
+		#Range: > 1
+		Damage = 6
+
+	["Weapons and Tools OwO".Mace]
+		#Default 600
+		Durability = 1000
+		#Default 14
+		#Range: > 1
+		Damage = 9
+
+	["Weapons and Tools OwO"."Combat Shovel"]
+		#Default 1000
+		Durability = 2800
+		#Default 9
+		#Range: > 1
+		Damage = 6
+
+	["Weapons and Tools OwO".GreatSword]
+		#Default 750
+		Durability = 2000
+		#Default 12
+		#Range: > 1
+		Damage = 12
+		#Default 8
+		#Range: > 1
+		Armor = 8
+		#Default 2
+		#Range: > 1
+		Toughness = 2
+
+	["Weapons and Tools OwO".Saber]
+		#Default 750
+		Durability = 1000
+		#Default 10
+		#Range: > 1
+		Damage = 8
+
+	["Weapons and Tools OwO"."Gas Masks"]
+		"Gas masks" = ["spore:gas_mask"]
+
+	["Weapons and Tools OwO".Spear]
+		#Default 600
+		Durability = 800
+		#Default 11
+		#Range: > 1
+		Damage = 11
+
+	["Weapons and Tools OwO".Pickaxe]
+		#Default 1000
+		Durability = 2500
+		#Default 9
+		#Range: > 1
+		Damage = 10
+
+	["Weapons and Tools OwO"."Weapon Agents data"]
+		#Durability increase 60%
+		#Range: > 2
+		"Durability increase 60%" = 60
+		#Damage increase 40%
+		#Range: > 2
+		"Damage increase 40%" = 40
+		#Protection increase 30%
+		#Range: > 2
+		"Protection increase 30%" = 30
+		#Toughness increase 3
+		#Range: > 0
+		"Toughness increase 3" = 3
+		#Enchantability increase 6
+		#Range: > 1
+		"Enchantability increase 6" = 6
+
+	["Weapons and Tools OwO".Cleaver]
+		#Default 750
+		Durability = 750
+		#Default 14
+		#Range: > 1
+		Damage = 14
+		Decapitation = ["minecraft:skeleton|minecraft:skeleton_skull", "minecraft:wither_skeleton|minecraft:wither_skeleton_skull", "minecraft:zombie|minecraft:zombie_head", "minecraft:creeper|minecraft:creeper_head", "minecraft:piglin|minecraft:piglin_head"]
+
+	["Weapons and Tools OwO".BattleAxe]
+		#Default 750
+		Durability = 750
+		#Default 15
+		#Range: > 1
+		Damage = 15
+
+	["Weapons and Tools OwO".Halberd]
+		#Default 750
+		Durability = 750
+		#Default 11
+		#Range: > 1
+		Damage = 11
+
+	["Weapons and Tools OwO".Chakram]
+		#Default 600
+		Durability = 600
+		#Default 10
+		#Range: > 1
+		Damage = 10
+
+	["Weapons and Tools OwO".Reaver]
+		#Default 6
+		Damage = 6
+		#Default 300
+		#Range: > 1
+		Durability = 300
+		"Loot from basic infected" = ["spore:claw_fragment|10", "spore:mutated_fiber|30", "minecraft:string|15"]
+		"Loot from basic evolved infected" = ["spore:claw_fragment|40", "spore:mutated_fiber|40", "spore:armor_fragment|45", "spore:tumor|20"]
+		"Loot from basic hyper infected" = ["spore:claw_fragment|60", "spore:mutated_fiber|50", "spore:armor_fragment|15", "spore:tumor|35"]
+		"Loot from organoids" = ["spore:organoid_membrane|40", "spore:mutated_fiber|30", "spore:tumor|45"]
+		"Loot from calamities" = ["spore:claw_fragments|100", "spore:mutated_fiber|100", "spore:tumor|100", "spore:armor_fragment|100"]
+
+	["Weapons and Tools OwO".PSI]
+		#Default 300
+		Durability = 300
+		#Default 6
+		#Range: > 1
+		Damage = 6
+		#Default 3
+		#Range: > 1
+		"Damage Multiplier" = 3
+		#Default 25
+		"Max charge" = 25
+
+	["Weapons and Tools OwO"."Syringe Gun"]
+		#Default 300
+		Durability = 300
+		#Default 5
+		#Range: > 1
+		Damage = 5
+
+	["Weapons and Tools OwO".Shield]
+		#Default 1000
+		Durability = 1000
+		#Default 5
+		#Range: > 1
+		Damage = 5
+
+[Explosion]
+	#Default 16
+	"Hindenburg nuke" = 16
+	#Default 2
+	"Tumor explosion" = 2
+	#Default 2
+	"Kamikaze Phayres explosion" = 2
+	#Default 3
+	"Volatile explosion" = 3
+	#Default 3
+	"Infected Scientist gastank explosion" = 3
+
+["Despawning system"]
+	"Maximum number of regular infected" = 60
+	"Maximum number of evolved infected" = 35
+	"Maximum number of hyper infected" = 20
+	"Maximum number of organoids" = 30
+	"Maximum number of scents" = 0
+	"Mobs that will not be despawned by the system" = ["spore:proto", "spore:reconstructor", "spore:gastgaber", "spore:specter", "spore:inf_construct", "spore:scamper"]
+
+["Living Upgraded Chestplate"]
+
+	["Living Upgraded Chestplate"."Helmet Upgraded"]
+		#Default 600
+		#Range: > 1
+		"Helmet Durability" = 600
+		#Default 6
+		#Range: > 1
+		"Helmet Protection" = 12
+
+	["Living Upgraded Chestplate"."Chestplate Upgraded"]
+		#Default 700
+		#Range: > 1
+		"Chestplate Durability" = 700
+		#Default 13
+		#Range: > 1
+		"Chestplate Protection" = 20
+
+	["Living Upgraded Chestplate"."Leggings Upgraded"]
+		#Default 650
+		#Range: > 1
+		"Leggings Durability" = 650
+		#Default 10
+		#Range: > 1
+		"Leggings Protection" = 16
+
+	["Living Upgraded Chestplate"."Boots Upgraded"]
+		#Default 400
+		#Range: > 1
+		"Boots Durability" = 400
+		#Default 5
+		#Range: > 1
+		"Boots Protection" = 14
+

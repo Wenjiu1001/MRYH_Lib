@@ -1,0 +1,87 @@
+{
+  "armorSetName": "Outcast_2",
+  "performanceMode": true,
+  "head": {
+    "itemKey": "minecraft:chainmail_helmet",
+    "mixAndMatch": [
+      "minecraft:iron_helmet",
+      "minecraft:golden_helmet",
+      "minecraft:diamond_helmet",
+      "minecraft:netherite_helmet",
+      "apocalypsenow:yellow_football_armor_helmet",
+      "apocalypsenow:red_football_armor_helmet",
+      "apocalypsenow:blue_football_armor_helmet",
+      "apocalypsenow:black_football_armor_helmet"
+    ]
+  },
+  "chest": {
+    "itemKey": "minecraft:chainmail_chestplate",
+    "mixAndMatch": [
+      "minecraft:iron_chestplate",
+      "minecraft:golden_chestplate",
+      "minecraft:diamond_chestplate",
+      "minecraft:netherite_chestplate",
+      "apocalypsenow:yellow_football_armor_chestplate",
+      "apocalypsenow:red_football_armor_chestplate",
+      "apocalypsenow:blue_football_armor_chestplate",
+      "apocalypsenow:black_football_armor_chestplate"
+    ]
+  },
+  "legs": {
+    "itemKey": "minecraft:chainmail_leggings",
+    "mixAndMatch": [
+      "minecraft:iron_leggings",
+      "minecraft:golden_leggings",
+      "minecraft:diamond_leggings",
+      "minecraft:netherite_leggings",
+      "apocalypsenow:yellow_football_armor_leggings",
+      "apocalypsenow:red_football_armor_leggings",
+      "apocalypsenow:blue_football_armor_leggings",
+      "apocalypsenow:black_football_armor_leggings"
+    ]
+  },
+  "boots": {
+    "itemKey": "minecraft:chainmail_boots",
+    "mixAndMatch": [
+      "minecraft:iron_boots",
+      "minecraft:golden_boots",
+      "minecraft:diamond_boots",
+      "minecraft:netherite_boots",
+      "apocalypsenow:yellow_football_armor_boots",
+      "apocalypsenow:red_football_armor_boots",
+      "apocalypsenow:blue_football_armor_boots",
+      "apocalypsenow:black_football_armor_boots"
+    ]
+  },
+  "partialBonusRequiredAmount": 2,
+  "partialSetBonuses": [
+    {
+      "type": "attribute",
+      "name": "minecraft:generic.movement_speed",
+      "value": 0.01,
+      "modifierUUID": "2b5fdc80-85d4-4af6-b25c-c09ad0cb352a",
+      "description": "tooltips.mryh.armor.Outcast_2.1",
+      "attributeOperation": 0,
+      "interactionType": "self",
+      "hideBonusDescription": false,
+      "onlyImmuneToNewEffects": false
+    }
+  ],
+  "fullSetBonuses": [
+    {
+      "type": "attribute",
+      "name": "minecraft:generic.movement_speed",
+      "value": 0.02,
+      "modifierUUID": "a8e279d9-14dc-44f0-8292-91c3d9eed064",
+      "description": "tooltips.mryh.armor.Outcast_2.2",
+      "attributeOperation": 0,
+      "interactionType": "self",
+      "hideBonusDescription": false,
+      "onlyImmuneToNewEffects": false
+    }
+  ],
+  "hideGeneratedTooltip": false,
+  "customTooltips": [
+    "tooltips.mryh.armor.Outcast"
+  ]
+}

@@ -1,0 +1,3816 @@
+{
+	consume_items: true
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "03BD9C02DC10230A"
+	group: "17E387F90B228EC1"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_visible: true
+	icon: {
+		Count: 1
+		id: "tacz:ammo_box"
+		tag: {
+			AllTypeCreative: 1b
+		}
+	}
+	id: "03BD9C02DC10230A"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: false
+			dependencies: ["65E6800D8AA4BF3B"]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 7
+					GunFireMode: "SEMI"
+					GunId: "tacz:deagle_golden"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "65644B7C669873A3"
+			size: 2.0d
+			subtitle: "&f嘿朋友，我是这里最大的武器商乔尔。如果你想要&a更高级的武器&f请拿联邦政府发的&a相关凭证&f来兑换（&e子弹售卖会在完成&d商店升级II&e任务后解锁)"
+			tasks: [{
+				id: "1C29C0DDAEA169FA"
+				type: "checkmark"
+			}]
+			title: "&b武器商"
+			x: -6.300000000000001d
+			y: -0.15000000000000002d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:9mm"
+				}
+			}
+			id: "6D55D310A93F5BFA"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "7EF07965DB10D233"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:9mm"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "1ABA9121D73CB8C8"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "9mm手枪弹"
+			x: -12.549999999999999d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:45acp"
+				}
+			}
+			id: "072DBC0DA7BB10D4"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "44B0A43B68997AF6"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:45acp"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "10B2447F999BDB73"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: ".45手枪弹"
+			x: -10.449999999999998d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:12g"
+				}
+			}
+			id: "7D9834016E8D3B8B"
+			rewards: [{
+				auto: "enabled"
+				count: 324
+				id: "347FB171084C1330"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:12g"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9324枚"
+			tasks: [{
+				consume_items: true
+				count: 60L
+				id: "44DB28E55F84FC60"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "12号口径散弹"
+			x: -2.049999999999999d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:50ae"
+				}
+			}
+			id: "1843F1CAB96C3E6E"
+			rewards: [{
+				auto: "enabled"
+				count: 432
+				id: "296CD10E4E029523"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:50ae"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9432枚"
+			tasks: [{
+				consume_items: true
+				count: 70L
+				id: "04FBAD81F7B10E13"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: ".50 AE手枪弹"
+			x: -12.549999999999999d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:357mag"
+				}
+			}
+			id: "1ADBF6AAEEEF964D"
+			rewards: [{
+				auto: "enabled"
+				count: 432
+				id: "22D208237BB2860E"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:357mag"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9432枚"
+			tasks: [{
+				consume_items: true
+				count: 60L
+				id: "670AFFBF7649C38F"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: ".357 马格南手枪弹"
+			x: -10.449999999999998d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:50bmg"
+				}
+			}
+			id: "233B82206B311D9A"
+			rewards: [{
+				auto: "enabled"
+				count: 270
+				id: "28DFCF4EB12978AA"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:50bmg"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9270枚"
+			tasks: [{
+				consume_items: true
+				count: 540L
+				id: "4AB624C1ED79E308"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: ".50 BMG 步枪弹"
+			x: -4.149999999999999d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:308"
+				}
+			}
+			id: "7DE58D38C2D3BB45"
+			rewards: [{
+				auto: "enabled"
+				count: 432
+				id: "6CBAF485326E29D4"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:308"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9432枚"
+			tasks: [{
+				consume_items: true
+				count: 81L
+				id: "5A54CB984172C118"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: ".308 温彻斯特 步枪弹"
+			x: -4.149999999999999d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:338"
+				}
+			}
+			id: "64DA9AD4F65E2940"
+			rewards: [{
+				auto: "enabled"
+				count: 270
+				id: "1C19FEF78D31C249"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:338"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9270枚"
+			tasks: [{
+				consume_items: true
+				count: 105L
+				id: "6812385E657B50D9"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: ".338 拉普马格南狙击弹"
+			x: -6.249999999999998d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:762x39"
+				}
+			}
+			id: "62E252D331D60B4C"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "07972AE8530FDC73"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:762x39"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "1B4A6E4B95310949"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "7.62x39mm步枪弹"
+			x: -10.449999999999998d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:556x45"
+				}
+			}
+			id: "017492C7B9C391FD"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "5E8493598161AF25"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:556x45"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "602A272845F9FD67"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "5.56x45mm步枪弹"
+			x: -12.549999999999999d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 5
+					GunFireMode: "SEMI"
+					GunId: "tacz:ai_awp"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "454D1BE8E2CAE8AB"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "68B7EE36D0E5901C"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "1C2551EC05A8788E"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "3B89C216897F10ED"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "2E64D422A654C4FB"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "120356847453CE83"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "3BF22F95B3C94863"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "3A12722355589D1A"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "427ADBDDD56FB7AE"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "2196CD87CF00A7E2"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "7D315A8C44F9D4AE"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 270L
+				id: "05463F1A6DCF21E7"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "普通枪械十连抽"
+			x: -11.7d
+			y: 0.4d
+		}
+		{
+			can_repeat: true
+			dependencies: ["65644B7C669873A3"]
+			icon: "nameless_trinkets:mysterious_trinket"
+			id: "5CE2F1087726FA55"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "791CD8C2AE3363E3"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F5996BFA4553D55"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0092028E4A1424E2"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "307F7E948B944B55"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "26ABA5A1F988A248"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66081AF471C4073E"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3BF1021F065DAB2D"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7BC5C96F07061237"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5846C117D9C2F1C8"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "761FE3A3BCACE7E1"
+					table_id: 8131785177084550756L
+					type: "random"
+				}
+				{
+					id: "44DBB608232D681C"
+					item: "nameless_trinkets:mysterious_trinket"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 270L
+				id: "762B274CE58AB828"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "饰品十连抽"
+			x: -10.7d
+			y: 0.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"348ABD328C2A266C"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 10
+					GunFireMode: "SEMI"
+					GunId: "emxarms:emx_pmg90"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "78D9A13373AD622D"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3F85FE44CC4E545A"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "308AA46A32E194DE"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "6B3B424029898DC9"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "237BA804ED642FA1"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "4EB2A7A5C6651EB9"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "004FC2BC21EB5B8F"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "4926624D780BEAFB"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "10748D2F2F5855B0"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "1095D6315BB78E2F"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "5C9717E1EFAE502C"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 180L
+					id: "3EE4F980C985643D"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "0164B3E981F5442D"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 9L
+					id: "26EBE2EFA6D07374"
+					item: "mryh:high_permession"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 9L
+					id: "65B8F4424A6FF640"
+					item: "apocalypsenow:highvaluemoneyblock"
+					type: "item"
+				}
+			]
+			title: "高级枪械十连抽"
+			x: -13.7d
+			y: 0.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"348ABD328C2A266C"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 10
+					GunFireMode: "SEMI"
+					GunId: "emxarms:emx_pmg90"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "6CED23699D04D658"
+			rewards: [{
+				auto: "enabled"
+				id: "71A12540FE1F3CD9"
+				table_id: 5947632153780938788L
+				team_reward: true
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 20L
+					id: "0324E530C1B2C7FB"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "584324CBA1157AC2"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "1535DF2E9ADBF8B5"
+					item: "mryh:high_permession"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "1B231B296B8E4C56"
+					item: "apocalypsenow:highvaluemoneyblock"
+					type: "item"
+				}
+			]
+			title: "高级枪械单抽"
+			x: -13.7d
+			y: -0.6d
+		}
+		{
+			can_repeat: true
+			dependencies: ["65644B7C669873A3"]
+			icon: "nameless_trinkets:mysterious_trinket"
+			id: "3BEF7CDD406E6A54"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "377D08103979A2AB"
+				table_id: 8131785177084550756L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "3C7D700FD9840463"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "饰品单抽"
+			x: -10.7d
+			y: -0.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 5
+					GunFireMode: "SEMI"
+					GunId: "tacz:ai_awp"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "4C548E8A2F7D05B8"
+			rewards: [{
+				auto: "enabled"
+				id: "15732DADBDFC67F2"
+				table_id: 8124598184717895091L
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "0FDC152BEC29C515"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "普通枪械单抽"
+			x: -11.7d
+			y: -0.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 20
+					GunFireMode: "SEMI"
+					GunId: "helldiver2:r63_diligence"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "2BC054182E48C2A4"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "30CD96D9CA8E89A5"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "67F66715165637C1"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "3C7C8BD564E06280"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "043865AFCB943E7A"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "2433F335159C63DA"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "2DF0E4D3E23A498D"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "50D12A0CBDA65A06"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "382F2F3480AB8392"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "17BB00AAFCAD822B"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "0534D9C50AB6188A"
+					table_id: 6645872187098150092L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 90L
+					id: "6DDEF7E46BCEB6AE"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 90L
+					id: "5D5A30817264A36F"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "2D9D4388CCEAE2FF"
+					item: "mryh:medium_permession"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 9L
+					id: "6E914281E42ED9D2"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+			]
+			title: "中级枪械十连抽"
+			x: -12.7d
+			y: 0.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 20
+					GunFireMode: "SEMI"
+					GunId: "helldiver2:r63_diligence"
+					HasBulletInBarrel: 1b
+				}
+			}
+			id: "0AA9A461AEE53B15"
+			rewards: [{
+				auto: "enabled"
+				id: "0F4EA73FFCF1B45D"
+				table_id: 6645872187098150092L
+				type: "random"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 10L
+					id: "429B52B014732529"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 10L
+					id: "59E3D80FB31D0992"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "3FAA916436F1DB6C"
+					item: "mryh:medium_permession"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "1BA94B2AE37BCD39"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+			]
+			title: "中级枪械单抽"
+			x: -12.7d
+			y: -0.6d
+		}
+		{
+			can_repeat: true
+			dependencies: ["65644B7C669873A3"]
+			icon: "minecraft:netherite_upgrade_smithing_template"
+			id: "6A009DD93A4B856F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11AF833E0631D569"
+				table_id: 7551483626012885610L
+				team_reward: true
+				type: "random"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "683D6494BED3A9D0"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "材料单抽"
+			x: -8.7d
+			y: -0.6d
+		}
+		{
+			can_repeat: true
+			dependencies: ["65644B7C669873A3"]
+			icon: "minecraft:netherite_upgrade_smithing_template"
+			id: "1B0E0C4708FFA8A6"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3AB55E67B884AF86"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "169849D45067176B"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "1A765DE01F4CBF49"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "571B07ECD1C7C58E"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "6B04F58CC6F2BCC5"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "7FF758EA6F2A838B"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "4263E43F69047EB5"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "0BE21D3AD8E8FEF8"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "5EC9E86FACFF5764"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+				{
+					auto: "enabled"
+					id: "151757E0853F400D"
+					table_id: 7551483626012885610L
+					team_reward: true
+					type: "random"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 270L
+				id: "79065FDF689159FF"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "材料十连抽"
+			x: -8.7d
+			y: 0.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+			]
+			id: "07FA93C2E61C8465"
+			rewards: [{
+				id: "3997FF48C412A185"
+				item: "minecraft:netherite_scrap"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 20L
+				id: "2A8A9874501F2260"
+				item: "minecraft:netherite_upgrade_smithing_template"
+				type: "item"
+			}]
+			x: -9.7d
+			y: -0.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+			]
+			id: "7406E17E77C4FECC"
+			rewards: [{
+				id: "0210D833B44CA082"
+				item: "minecraft:nether_star"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 100L
+				id: "60BAD980636B423B"
+				item: "minecraft:netherite_upgrade_smithing_template"
+				type: "item"
+			}]
+			x: -9.7d
+			y: 0.4d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "cyber_armorer:bullet_sniper"
+				}
+			}
+			id: "5D9C0A0D294AF0AD"
+			rewards: [{
+				auto: "enabled"
+				count: 270
+				id: "1314D6EED7593162"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "cyber_armorer:bullet_sniper"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9270枚"
+			tasks: [{
+				consume_items: true
+				count: 168L
+				id: "0215CC9A5E1C4556"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "狙击弹"
+			x: -6.249999999999998d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "cyber_armorer:bullet_buckshot"
+				}
+			}
+			id: "3104314E016FB54A"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "7B0B07EE7CC73BB7"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "cyber_armorer:bullet_buckshot"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 120L
+				id: "4732F68BAB420D35"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "霰弹"
+			x: -8.35d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "cyber_armorer:bullet_rifle"
+				}
+			}
+			id: "47A46DC380DCCF43"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "789E17BE49BD9D84"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "cyber_armorer:bullet_rifle"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 101L
+				id: "31F8CFDDA06C4BF2"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "步枪弹"
+			x: -10.449999999999998d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "cyber_armorer:bullet_pistol"
+				}
+			}
+			id: "486E2E4EFFC664D1"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "711BA82658403B94"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "cyber_armorer:bullet_pistol"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 67L
+				id: "1EE27BA0CDDD0F7B"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "手枪弹"
+			x: -12.549999999999999d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:30_06"
+				}
+			}
+			id: "4F3B23898DFED7EB"
+			rewards: [{
+				auto: "enabled"
+				count: 432
+				id: "14313A0AD98EB3BF"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:30_06"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9432枚"
+			tasks: [{
+				consume_items: true
+				count: 66L
+				id: "54B222AE007E6643"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: ".30-06 春田 步枪弹"
+			x: -8.35d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:58x42"
+				}
+			}
+			id: "66738CC20DB5461C"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "27DB190180E4FA12"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:58x42"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 90L
+				id: "12265FD8E4B40F60"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "5.8mm 步枪弹"
+			x: -6.249999999999998d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:762x54"
+				}
+			}
+			id: "1B2B1E9ABB0BB7BA"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "076B8B93645C7F49"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:762x54"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 90L
+				id: "1CE1B96F42073A5A"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "7.62x54mm 步枪弹"
+			x: -8.35d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:57x28"
+				}
+			}
+			id: "623A46638C821526"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "56B8EE9D5A08C3DB"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:57x28"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 120L
+				id: "14353EE2BC426DF5"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "5.7x28mm 穿甲弹"
+			x: -6.249999999999998d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:762x25"
+				}
+			}
+			id: "4494D24CB33E32BA"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "3A61413C23143D24"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:762x25"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 54L
+				id: "141BF8581105E70B"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "7.62x25mm 手枪弹"
+			x: -8.35d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:46x30"
+				}
+			}
+			id: "356530E7B10CD8C9"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "57DF4C3E9CC1FB62"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:46x30"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 45L
+				id: "2BBFE7BAFC543F5C"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "4.6mm 穿甲弹"
+			x: -4.149999999999999d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:68x51fury"
+				}
+			}
+			id: "0012CDB2E0FCE83B"
+			rewards: [{
+				auto: "enabled"
+				count: 540
+				id: "2F8CB36CA5AA9CB2"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:68x51fury"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9540枚"
+			tasks: [{
+				consume_items: true
+				count: 90L
+				id: "2955A01BC59B0A29"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "6.8x51mm 步枪弹"
+			x: -2.049999999999999d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+				"5EB6B3A2A49A71D4"
+			]
+			id: "1AE2B6B6725EF55A"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "2F6EBA0A10CA9E85"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "6167EF9C603E201E"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombie_extreme:police_suit_helmet"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【1】"
+			x: -4.8d
+			y: 2.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"5EB6B3A2A49A71D4"
+				"2B02105EF7863886"
+			]
+			id: "048775F8C48A813B"
+			rewards: [{
+				auto: "enabled"
+				count: 3
+				id: "35279E752DF860C4"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "1D70E4531D592C6C"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombie_extreme:police_suit_chestplate"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【2】"
+			x: -5.8d
+			y: 2.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"5EB6B3A2A49A71D4"
+				"2B02105EF7863886"
+			]
+			id: "4BB243F7DDEA25EB"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "251E71F5BB449600"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "7AD378B7B67C1BA2"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombie_extreme:military_suit_helmet"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【3】"
+			x: -3.8d
+			y: 2.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"5EB6B3A2A49A71D4"
+				"2B02105EF7863886"
+			]
+			id: "6002A2B7AB2AAEA5"
+			rewards: [{
+				auto: "enabled"
+				count: 5
+				id: "6CBB58FACC1CD6C2"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "5A9413738253D5CD"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombie_extreme:military_suit_chestplate"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【4】"
+			x: -8.8d
+			y: 2.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"5EB6B3A2A49A71D4"
+				"2B02105EF7863886"
+			]
+			id: "1BBA95EF41B4C83B"
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "02BA7557B13A20D7"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "5F9CABCD520DE072"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombie_extreme:camouflage_suit_forest_helmet"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【5】"
+			x: -6.8d
+			y: 2.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+				"5EB6B3A2A49A71D4"
+			]
+			id: "5530C64E1C977C00"
+			rewards: [{
+				auto: "enabled"
+				count: 6
+				id: "5975303913EFA12E"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "55EC7E04F332213B"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombie_extreme:camouflage_suit_forest_chestplate"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【6】"
+			x: -7.8d
+			y: 2.6d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+				"5EB6B3A2A49A71D4"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+				"07E5D0ED4EBDC50C"
+			]
+			id: "2CECD066A906B925"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "2B070389438E4C11"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "674DCE950C22FFEB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombiekit:snow_tactical_helmet"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【7】"
+			x: -3.8000000000000007d
+			y: 3.6000000000000005d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+				"5EB6B3A2A49A71D4"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+				"07E5D0ED4EBDC50C"
+			]
+			id: "7E6E415B614113FB"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "7300DA382D693FB7"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "2327EE92C0276495"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombiekit:snow_tactical_chestplate"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【8】"
+			x: -4.800000000000001d
+			y: 3.6000000000000005d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+				"5EB6B3A2A49A71D4"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+				"07E5D0ED4EBDC50C"
+			]
+			id: "4DE9F4AA5141586B"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "645BA224C82D249A"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "46EB02C391D93C7B"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombiekit:desert_tactical_helmet"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【8】"
+			x: -5.800000000000001d
+			y: 3.6000000000000005d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+				"5EB6B3A2A49A71D4"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+				"07E5D0ED4EBDC50C"
+			]
+			id: "0D9C14315C1EB97F"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "19B3609CA888D32F"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "23A596F77D4DF9EB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombiekit:desert_tactical_chestplate"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【10】"
+			x: -6.800000000000001d
+			y: 3.6000000000000005d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+				"5EB6B3A2A49A71D4"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+				"07E5D0ED4EBDC50C"
+			]
+			id: "6C16644077FAC149"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "1EB195EA97EB1718"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "323AB5F7BE448F55"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombiekit:forest_tactical_helmet"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【11】"
+			x: -7.800000000000001d
+			y: 3.6000000000000005d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"2B02105EF7863886"
+				"5EB6B3A2A49A71D4"
+				"17041EA558F2D510"
+				"348ABD328C2A266C"
+				"07E5D0ED4EBDC50C"
+			]
+			id: "2269571AEE5421F4"
+			rewards: [{
+				auto: "enabled"
+				count: 10
+				id: "76C680059F51E852"
+				item: "apocalypsenow:money_block"
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "7786B594C245BA8C"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "zombiekit:forest_tactical_chestplate"
+					tag: {
+						Damage: 0
+						Insulation: [ ]
+					}
+				}
+				type: "item"
+			}]
+			title: "&f防具收购【12】"
+			x: -8.8d
+			y: 3.6000000000000005d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "25B5CCF281219471"
+			rewards: [{
+				id: "28D48F8961101E74"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:556x45"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 33L
+					id: "638094029363A377"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0E16A7857ED44FAD"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 5.56x45mm步枪弹"
+			x: -11.549999999999999d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "3B6DF16A7BE4F2B2"
+			rewards: [{
+				id: "2574BB607109C0C2"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 12L
+				id: "4D7FE2AE5540F49E"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "大容量弹药箱-1"
+			x: -14.1d
+			y: -6.8d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "3FB867C816A3057C"
+			rewards: [{
+				id: "3148E331B112527C"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:762x39"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 33L
+					id: "4450EF5E186C43AA"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "29182FE12BB20806"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 7.62x39mm步枪弹"
+			x: -9.449999999999998d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "52DC24FA17904524"
+			rewards: [{
+				id: "0BEB9E508C9E6DD9"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:58x42"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 93L
+					id: "2CB95E3D42DBCB86"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "61068DA2C4D01916"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 5.8mm 步枪弹"
+			x: -5.249999999999998d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "7D77063A9A7D84A6"
+			rewards: [{
+				id: "6A499776122B3B2E"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:762x54"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 93L
+					id: "601C04B9C8BEA946"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "19E1A51969751AD6"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 7.62x54mm 步枪弹"
+			x: -7.349999999999999d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "6D18DC9BF037F4CF"
+			rewards: [{
+				id: "5B0F4A1751D40BD6"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 432
+						AmmoId: "tacz:308"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含432枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 84L
+					id: "291CAC6F04384B93"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "4D54FA3A7D4FF89D"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 .308 温彻斯特 步枪弹"
+			x: -3.1499999999999986d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "147EA87A8F69C432"
+			rewards: [{
+				id: "55E40170C137EEE6"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:68x51fury"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 93L
+					id: "49C702ABC9BB7D75"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "3654A054346CAAA6"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 6.8x51mm 步枪弹"
+			x: -1.049999999999999d
+			y: -6.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "062028330B949BAB"
+			rewards: [{
+				id: "6643047DAC79A428"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:9mm"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 33L
+					id: "581F77150C32AE5F"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "0C42575EE42F8D52"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 9mm手枪弹"
+			x: -11.55d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "0B338F0B324C9C9C"
+			rewards: [{
+				id: "1F54F1A8CC3FB5F2"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:45acp"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 33L
+					id: "45C188B8CE7F63F7"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "6BCD43A23CD07714"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 .45手枪弹"
+			x: -9.449999999999998d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "1522E0044AF3AFDE"
+			rewards: [{
+				id: "33B1AA9DDD8A9369"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:762x25"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 56L
+					id: "3F544A0D0012BDF7"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "01CBB7BD29E3E371"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 7.62x25mm 手枪弹"
+			x: -7.349999999999999d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "53CB3F6D7D379398"
+			rewards: [{
+				id: "78D77B933031192C"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:57x28"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 123L
+					id: "15A11FA673739DF3"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "5D492CD591FCAFDA"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 5.7x28mm 穿甲弹"
+			x: -5.249999999999998d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "34CCBFDAF1CA1E40"
+			rewards: [{
+				id: "19F4F9197AAB4DCF"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "tacz:46x30"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 48L
+					id: "042A03575894CB14"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "75406FF382642E93"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 4.6mm 穿甲弹"
+			x: -3.1499999999999986d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "69660716478B2319"
+			rewards: [{
+				id: "192022415020E8BB"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 324
+						AmmoId: "tacz:12g"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含324枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 63L
+					id: "4E9A88CBAC27EA08"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "6AA3D6EFD83A1E22"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 12号口径散弹"
+			x: -1.049999999999999d
+			y: -5.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "6D9E8882B430E3D6"
+			rewards: [
+				{
+					id: "1EDA5AB640692148"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "4AAF0BDA73A4FFC8"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "13C11FEC1D8F2FC9"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 36L
+				id: "0F2675FFCA2725D7"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "大容量弹药箱-2"
+			x: -14.1d
+			y: -5.15d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "0A8DB3C932008EFD"
+			rewards: [
+				{
+					id: "7A5F11B5BE5CC5A1"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "1D2D256BF82CCD0A"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "353705FF267C4F0E"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "0ACC44F7761A7A81"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "16E28B127CF9B277"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 60L
+				id: "34C8390902775786"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "大容量弹药箱-3"
+			x: -14.1d
+			y: -3.499999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "347ED17AFF33C8EE"
+			rewards: [{
+				id: "2168CD9FE0F1D317"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 432
+						AmmoId: "tacz:50ae"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含432枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 73L
+					id: "4C959F669DC4D132"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "3047A5DC1CA51DD1"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 .50 AE手枪弹"
+			x: -11.55d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "1F5AF718A3707DA7"
+			rewards: [{
+				id: "7C0C093285C23E11"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 432
+						AmmoId: "tacz:357mag"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含432枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 63L
+					id: "431B31EF9ED490CF"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "3FD4E38EC73805E0"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 .357 马格南手枪弹"
+			x: -9.449999999999998d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "7CC75A7DFDF292E8"
+			rewards: [{
+				id: "5ABC17D4700E8479"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 324
+						AmmoId: "tacz:30_06"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含432枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 66L
+					id: "0D501D91BEF3F9F0"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "6A8357BD1E2440EA"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 .30-06 春田 步枪弹"
+			x: -7.349999999999999d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "57F6FF07865897DC"
+			rewards: [{
+				id: "1ACC7333133369A7"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 270
+						AmmoId: "tacz:338"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含270枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 108L
+					id: "232AC4162E17AE9C"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "3E1F2E7E9B93AF60"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 .338 拉普马格南狙击弹"
+			x: -5.249999999999998d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "17F87913448FBA94"
+			rewards: [{
+				id: "1EE0D7F8125045B3"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 270
+						AmmoId: "tacz:50bmg"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含270枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 560L
+					id: "57B1099715F5134B"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "532452946B67490A"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 .50 BMG 步枪弹"
+			x: -3.1499999999999986d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "1FD122C31E30CDA9"
+			rewards: [{
+				id: "69366D06A296D65F"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "cyber_armorer:bullet_pistol"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 70L
+					id: "02A444E01BC0225A"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "6379F642CBA5535C"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 手枪弹"
+			x: -11.55d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "244C8B097ACE3949"
+			rewards: [{
+				id: "05BEC87C0E5D203B"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "cyber_armorer:bullet_rifle"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 104L
+					id: "3F12D669E384050C"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "6145171CD4CFADB9"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 步枪弹"
+			x: -9.449999999999998d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "39150BE8F1E56B18"
+			rewards: [{
+				id: "3C144058FC4B8C1E"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "cyber_armorer:bullet_buckshot"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 123L
+					id: "6DEFFC73192235FA"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "1EC4FDCA3090486B"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 霰弹"
+			x: -7.349999999999999d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "556F6735BCF0D504"
+			rewards: [{
+				id: "1F4F87F2FB1EC879"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 540
+						AmmoId: "cyber_armorer:bullet_sniper"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含540枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 338L
+					id: "14CBB86585436401"
+					item: "apocalypsenow:money"
+					type: "item"
+				}
+				{
+					id: "287D536655541479"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 狙击弹"
+			x: -5.249999999999998d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: ["65644B7C669873A3"]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:9mm"
+				}
+			}
+			id: "37ED27FD1DF4D5A2"
+			rewards: [{
+				auto: "disabled"
+				count: 270
+				id: "5B434758EAECF960"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:9mm"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "785EB31D13033E42"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "9mm手枪弹"
+			x: -3.5d
+			y: -0.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["65644B7C669873A3"]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:45acp"
+				}
+			}
+			id: "4E852BABA7453E47"
+			rewards: [{
+				auto: "disabled"
+				count: 270
+				id: "2BDD147865906E36"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:45acp"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 30L
+				id: "59B7B03EA2F13082"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: ".45手枪弹"
+			x: -2.4000000000000004d
+			y: -0.1d
+		}
+		{
+			can_repeat: true
+			dependencies: ["65644B7C669873A3"]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:12g"
+				}
+			}
+			id: "02D8A6AE0E4D61F2"
+			rewards: [{
+				auto: "disabled"
+				count: 162
+				id: "52160FDFA2CF2D51"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:12g"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 60L
+				id: "14C4709ACBB526AC"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "12号口径散弹"
+			x: -1.3000000000000007d
+			y: -0.1d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "338C44E5F54F4810"
+			rewards: [{
+				id: "0C310825293FEF2C"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 54
+						AmmoId: "tacz:40mm"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含54枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 12L
+					id: "26DB8A77B6259395"
+					item: "apocalypsenow:highvaluemoneyblock"
+					type: "item"
+				}
+				{
+					id: "774620ACD809603D"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 40mm 榴弹"
+			x: -1.049999999999999d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:40mm"
+				}
+			}
+			id: "2DEC39F02ED9DC3C"
+			rewards: [{
+				count: 27
+				id: "08C7D84C81B169A9"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:40mm"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&927枚"
+			tasks: [{
+				count: 6L
+				id: "2FBFCC836F9E4A21"
+				item: "apocalypsenow:highvaluemoneyblock"
+				type: "item"
+			}]
+			title: "40mm 榴弹"
+			x: -2.049999999999999d
+			y: -4.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "bc:pg9"
+				}
+			}
+			id: "156739B612E5EED9"
+			rewards: [{
+				count: 27
+				id: "4134EAA5C43B0711"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "bc:pg9"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&927枚"
+			tasks: [{
+				consume_items: true
+				count: 46L
+				id: "4155B21EE6078C25"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "PG-9 破甲火箭弹"
+			x: -2.049999999999999d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo"
+				tag: {
+					AmmoId: "tacz:rpg_rocket"
+				}
+			}
+			id: "5F07BBE4965E153A"
+			rewards: [{
+				count: 27
+				id: "012686CB1B00DA32"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:rpg_rocket"
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&927枚"
+			tasks: [{
+				count: 46L
+				id: "6352AC58F7E4CC39"
+				item: "apocalypsenow:money_block"
+				type: "item"
+			}]
+			title: "RPG-7 火箭弹"
+			x: -4.149999999999999d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "7B83CA7DB66EC825"
+			rewards: [{
+				id: "334CA648A70FEC95"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 54
+						AmmoId: "tacz:rpg_rocket"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含54枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 91L
+					id: "0C203F45EA7D145B"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+				{
+					id: "12BC79DD14B091B1"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 RPG-7 火箭弹"
+			x: -3.1499999999999986d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:ammo_box"
+				tag: {
+					Level: 2
+				}
+			}
+			id: "697327B797714CBD"
+			rewards: [{
+				id: "49F99EF08CA8DD9D"
+				item: {
+					Count: 1
+					id: "tacz:ammo_box"
+					tag: {
+						AmmoCount: 54
+						AmmoId: "bc:pg9"
+						Level: 2
+					}
+				}
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "&9【内含54枚】"
+			tasks: [
+				{
+					consume_items: true
+					count: 91L
+					id: "26CD1129A410F763"
+					item: "apocalypsenow:money_block"
+					type: "item"
+				}
+				{
+					id: "2F7996142DB8A714"
+					item: {
+						Count: 1
+						id: "tacz:ammo_box"
+						tag: {
+							Level: 2
+						}
+					}
+					match_nbt: true
+					type: "item"
+				}
+			]
+			title: "盒装 PG-9 破甲火箭弹"
+			x: -1.049999999999999d
+			y: -3.6499999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: [
+				"65644B7C669873A3"
+				"17041EA558F2D510"
+			]
+			icon: "tacz:target"
+			id: "79273D76137B2F2C"
+			rewards: [{
+				count: 10
+				id: "6A0558C1B3533446"
+				item: "tacz:target"
+				team_reward: true
+				type: "item"
+			}]
+			size: 3.0d
+			tasks: [{
+				consume_items: true
+				count: 100L
+				id: "7192E495E3008C65"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			title: "标靶购买"
+			x: 1.3500000000000014d
+			y: -5.1499999999999995d
+		}
+	]
+	title: "军火商店"
+}

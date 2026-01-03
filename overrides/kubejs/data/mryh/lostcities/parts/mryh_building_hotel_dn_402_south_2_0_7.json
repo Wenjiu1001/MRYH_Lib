@@ -1,0 +1,236 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "θ",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "apocalypsenow:walker_3"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "450s",
+          "x": 575,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -33,
+          "z": -595,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "ӓ",
+        "block": "minecraft:spruce_trapdoor[facing\u003dsouth,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "e",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "春",
+        "block": "minecraft:spruce_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "Ӿ",
+        "block": "minecraft:spruce_trapdoor[facing\u003deast,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "τ",
+        "block": "minecraft:spruce_trapdoor[facing\u003dsouth,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "翻",
+        "block": "doomsday_decoration:aircondition[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "详",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "doomsday_decoration:officedrawers_2[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 575,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -4,
+          "Items": [],
+          "z": -606,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "顾",
+        "loot": "mryh:chest_loot_hotel",
+        "block": "doomsday_decoration:officedrawers_1[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "x": 575,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 1,
+          "Items": [],
+          "z": -604,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "愿",
+        "block": "doomsday_decoration:waterdispenser[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "受",
+        "block": "minecraft:quartz_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "肉",
+        "block": "doomsday_decoration:pottedplant[facing\u003dsouth,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaaaabθ",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaaaabӓ",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaababb",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaae春",
+      "aaaaaaaaaaaaaaea"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaababӾ",
+      "aaaaaaaaaaaaaabӾ",
+      "aaaaaaaaaaaababӾ",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaababb",
+      "aaaaaaaaaaaaaabτ",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaea"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaabab翻",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaababb",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaea"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaadd",
+      "aaaaaaaaaaaabadb",
+      "aaaaaaaaaaaaaadb",
+      "aaaaaaaaaaaabadb",
+      "aaaaaaaaaaaaaadb",
+      "aaaaaaaaaaaaaaeb",
+      "aaaaaaaaaaaaaaeb",
+      "aaaaaaaaaaaaaadb",
+      "aaaaaaaaaaaaaadb",
+      "aaaaaaaaaaaabadb",
+      "aaaaaaaaaaaabadb",
+      "aaaaaaaaaaaabadb",
+      "aaaaaaaaaaaaaadb",
+      "aaaaaaaaaaaaaaeb",
+      "aaaaaaaaaaaaaaeb"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaacc",
+      "aaaaaaaaaaaabac详",
+      "aaaaaaaaaaaaaac详",
+      "aaaaaaaaaaaabac顾",
+      "aaaaaaaaaaaaaac顾",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaca",
+      "aaaaaaaaaaaaaaca",
+      "aaaaaaaaaaaabaca",
+      "aaaaaaaaaaaabac愿",
+      "aaaaaaaaaaaabacc",
+      "aaaaaaaaaaaaaa受肉",
+      "aaaaaaaaaaaaaa受a",
+      "aaaaaaaaaaaaaa受a"
+    ],
+    [
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaabb",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaea",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaaaaba",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaababa",
+      "aaaaaaaaaaaababb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}

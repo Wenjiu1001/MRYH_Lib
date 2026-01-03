@@ -1,0 +1,73 @@
+{
+    "armorSetName": "Salvager",
+    "performanceMode": true,
+    "head": {
+        "itemKey": "apocalypsenow:forestguard_helmet",
+        "mixAndMatch": []
+    },
+    "chest": {
+        "itemKey": "apocalypsenow:forestguard_chestplate",
+        "mixAndMatch": []
+    },
+    "legs": {
+        "itemKey": "apocalypsenow:forestguard_leggings",
+        "mixAndMatch": []
+    },
+    "boots": {
+        "itemKey": "apocalypsenow:forestguard_boots",
+        "mixAndMatch": []
+    },
+    "partialBonusRequiredAmount": 2,
+    "partialSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.movement_speed",
+            "value": 0.05,
+            "modifierUUID": "8a86a578-1ce5-4e3f-8c0a-df65e1257e6d",
+            "description": "tooltips.mryh.armor.Salvager.1",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        }
+    ],
+    "fullSetBonuses": [
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.luck",
+            "value": 2,
+            "modifierUUID": "e86aa066-65a3-4ff7-b21d-baad7f88f570",
+            "description": "tooltips.mryh.armor.Salvager.2",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "attribute",
+            "name": "minecraft:generic.knockback_resistance",
+            "value": 1,
+            "modifierUUID": "72453d64-8669-471f-acd5-b1cb8d92e39c",
+            "description": "tooltips.mryh.armor.Salvager.3",
+            "attributeOperation": 0,
+            "interactionType": "self",
+            "hideBonusDescription": false,
+            "onlyImmuneToNewEffects": false
+        },
+        {
+            "type": "effect",
+            "name": "minecraft:regeneration",
+            "value": 0.0,
+            "interactionType": "self",
+            "interactionDuration": 300,
+            "description": "tooltips.mryh.armor.Salvager.4",
+            "hideBonusDescription": false
+        }
+    ],
+    "hideGeneratedTooltip": false,
+    "customTooltips": [
+        "tooltips.mryh.armor.Salvager",
+        "tooltips.mryh.armor.Salvager_1",
+        "tooltips.mryh.armor.Salvager_2"
+    ]
+}

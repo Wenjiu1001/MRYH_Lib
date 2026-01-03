@@ -1,0 +1,965 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2130C3C59A414B4D"
+	group: "3E291F6D711037EB"
+	icon: {
+		Count: 1
+		id: "sophisticatedstorage:netherite_chest"
+		tag: {
+			woodType: "oak"
+		}
+	}
+	id: "2130C3C59A414B4D"
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5583EEFB5226AE2C"]
+			id: "2507350723893B06"
+			tasks: [{
+				id: "418075407044AD6F"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:netherite_chest"
+					tag: {
+						woodType: "oak"
+					}
+				}
+				type: "item"
+			}]
+			x: -1.7999999999999998d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["5897A13D569BA656"]
+			id: "06B3525FEF8C6A8E"
+			tasks: [{
+				id: "762DCC854566BEFE"
+				item: "sophisticatedstorage:basic_to_netherite_tier_upgrade"
+				type: "item"
+			}]
+			x: -3.3d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["5897A13D569BA656"]
+			id: "130F96E15D0E5011"
+			tasks: [{
+				id: "61C64DA0C43B2CDD"
+				item: "sophisticatedstorage:diamond_to_netherite_tier_upgrade"
+				type: "item"
+			}]
+			x: -4.8d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["0A4614BE30B49F9E"]
+			id: "5897A13D569BA656"
+			tasks: [{
+				id: "30F1B28B1FD8899D"
+				item: "sophisticatedstorage:basic_to_diamond_tier_upgrade"
+				type: "item"
+			}]
+			x: -3.3d
+			y: 1.0999999999999996d
+		}
+		{
+			dependencies: ["0D035E5A9C678F0E"]
+			id: "5583EEFB5226AE2C"
+			tasks: [{
+				id: "73EC321695372278"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:diamond_chest"
+					tag: {
+						woodType: "oak"
+					}
+				}
+				type: "item"
+			}]
+			x: -1.7999999999999998d
+			y: 1.0999999999999996d
+		}
+		{
+			dependencies: ["402E24C28573EDE9"]
+			id: "0D035E5A9C678F0E"
+			tasks: [{
+				id: "16CAEB5FB8B780E3"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:gold_chest"
+					tag: {
+						woodType: "oak"
+					}
+				}
+				type: "item"
+			}]
+			x: -1.7999999999999998d
+			y: -0.40000000000000036d
+		}
+		{
+			dependencies: ["6EBCD9651FBFE794"]
+			id: "0A4614BE30B49F9E"
+			tasks: [{
+				id: "0E24DC571F6C73EC"
+				item: "sophisticatedstorage:basic_to_gold_tier_upgrade"
+				type: "item"
+			}]
+			x: -3.3d
+			y: -0.40000000000000036d
+		}
+		{
+			dependencies: ["0A4614BE30B49F9E"]
+			id: "66D910F0B6071EE7"
+			tasks: [{
+				id: "4B0626E30E723D17"
+				item: "sophisticatedstorage:gold_to_diamond_tier_upgrade"
+				type: "item"
+			}]
+			x: -4.8d
+			y: 1.0999999999999996d
+		}
+		{
+			dependencies: ["485A4B21465934F9"]
+			id: "0A2A5073A1CFBEBF"
+			tasks: [{
+				id: "1CCD6D722F0CF52E"
+				item: "sophisticatedstorage:iron_to_diamond_tier_upgrade"
+				type: "item"
+			}]
+			x: -6.3d
+			y: 1.0999999999999996d
+		}
+		{
+			dependencies: ["2D438276A0ACA6D6"]
+			id: "28D009FDE3FA7150"
+			tasks: [{
+				id: "79114D1AEB041FA2"
+				item: "sophisticatedstorage:copper_to_diamond_tier_upgrade"
+				type: "item"
+			}]
+			x: -7.8d
+			y: 1.0999999999999996d
+		}
+		{
+			dependencies: ["5C22BE6ED17F1D62"]
+			id: "2D438276A0ACA6D6"
+			tasks: [{
+				id: "1F49AE791D02FF34"
+				item: "sophisticatedstorage:copper_to_gold_tier_upgrade"
+				type: "item"
+			}]
+			x: -6.3d
+			y: -0.40000000000000036d
+		}
+		{
+			dependencies: ["6EBCD9651FBFE794"]
+			id: "485A4B21465934F9"
+			tasks: [{
+				id: "68CE36A8ADA3342A"
+				item: "sophisticatedstorage:iron_to_gold_tier_upgrade"
+				type: "item"
+			}]
+			x: -4.8d
+			y: -0.40000000000000036d
+		}
+		{
+			dependencies: ["196B472F49C6BADD"]
+			id: "5C22BE6ED17F1D62"
+			tasks: [{
+				id: "47F5FD7D9C984CB9"
+				item: "sophisticatedstorage:copper_to_iron_tier_upgrade"
+				type: "item"
+			}]
+			x: -4.8d
+			y: -1.9000000000000004d
+		}
+		{
+			dependencies: ["5BA56B7E3D7C7F24"]
+			id: "6EBCD9651FBFE794"
+			tasks: [{
+				id: "5F53B05261E2A4F4"
+				item: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+				type: "item"
+			}]
+			x: -3.3d
+			y: -1.9000000000000004d
+		}
+		{
+			dependencies: ["524118B91BA3A012"]
+			description: ["通过升级可以在不破坏容器的情况下对容器升级"]
+			id: "5BA56B7E3D7C7F24"
+			tasks: [{
+				id: "6FD755F7A6C39921"
+				item: "sophisticatedstorage:basic_tier_upgrade"
+				type: "item"
+			}]
+			x: -3.3d
+			y: -3.4000000000000004d
+		}
+		{
+			dependencies: ["5BA56B7E3D7C7F24"]
+			id: "196B472F49C6BADD"
+			tasks: [{
+				id: "14C2CDD2C581DE31"
+				item: "sophisticatedstorage:basic_to_copper_tier_upgrade"
+				type: "item"
+			}]
+			x: -4.8d
+			y: -3.4000000000000004d
+		}
+		{
+			dependencies: ["7B8849C42BD87D10"]
+			description: ["精妙存储是同精妙背包一样的存储模组，很多的升级与精妙背包相同，但是合成表会有一点变化。精妙存储的升级可以单向升级为精妙背包的升级"]
+			id: "524118B91BA3A012"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D980411190A7C27"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1EE0534D5A790C03"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:copper_chest"
+					tag: {
+						woodType: "oak"
+					}
+				}
+				type: "item"
+			}]
+			title: "精妙存储线"
+			x: -1.7999999999999998d
+			y: -3.4000000000000004d
+		}
+		{
+			dependencies: ["524118B91BA3A012"]
+			id: "402E24C28573EDE9"
+			tasks: [{
+				id: "48C9EF030CF1221E"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:iron_chest"
+					tag: {
+						woodType: "oak"
+					}
+				}
+				type: "item"
+			}]
+			x: -1.7999999999999998d
+			y: -1.9000000000000004d
+		}
+		{
+			dependencies: ["1A05C537E5DDA075"]
+			description: [
+				"限类木桶可以等效看做精妙存储版的抽屉，侧面右键可以打开限类木桶。"
+				""
+				"手持物品右键UI面可以存入物品，左键拿出一个，shift+左键拿出一组’"
+			]
+			id: "2B35D7B54D60750E"
+			tasks: [{
+				id: "7E72214C4FE0E85F"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:limited_barrel_1"
+					tag: {
+						woodType: "oak"
+					}
+				}
+				type: "item"
+			}]
+			x: -0.2999999999999998d
+			y: -1.9000000000000004d
+		}
+		{
+			dependencies: ["524118B91BA3A012"]
+			description: ["桶同样可以升级"]
+			id: "1A05C537E5DDA075"
+			tasks: [{
+				id: "737C8698B2FD5FD4"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:copper_barrel"
+					tag: {
+						woodType: "oak"
+					}
+				}
+				type: "item"
+			}]
+			x: -0.2999999999999998d
+			y: -3.4000000000000004d
+		}
+		{
+			dependencies: ["2741A057EA90D489"]
+			description: [
+				"现在有两种方式来帮助你存放更多的物品"
+				""
+				"一种是&e精妙存储&f来增加单个容器的大小和堆叠"
+				""
+				"一种是&b精致存储&f将物品以数据的形式存储起来。"
+			]
+			icon: "minecraft:trapped_chest"
+			id: "7B8849C42BD87D10"
+			rewards: [{
+				id: "341760B110AADAF7"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:copper_barrel"
+					tag: {
+						woodType: "cherry"
+					}
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.0d
+			tasks: [{
+				id: "79C3C1646590801C"
+				title: "物品放不下了怎么办？"
+				type: "checkmark"
+			}]
+			x: 0.7000000000000002d
+			y: -6.4d
+		}
+		{
+			dependencies: ["7B8849C42BD87D10"]
+			description: ["你是不是会觉得物品太多太杂，箱子完全不够用？是时候使用精致存储为你的居所创建一个存储中心了。&e精致存储是一个的大容量存储 Mod，它可以提供一个基于网络的存储系统，你可以将物品和流体存储在可大规模扩展的设备网络上。"]
+			id: "0B995E10F12BBDD1"
+			rewards: [{
+				id: "4181F94EEF5CDA41"
+				item: "sophisticatedbackpacks:gold_backpack"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "64AE4349CA758AE5"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			title: "精致存储线"
+			x: 3.2d
+			y: -3.4000000000000004d
+		}
+		{
+			dependencies: ["0B995E10F12BBDD1"]
+			description: ["精妙存储的方块物品的基础材料"]
+			id: "2A16504DA9BFDACA"
+			rewards: [{
+				id: "00265D156F6466B9"
+				item: "apocalypsenow:money"
+				type: "item"
+			}]
+			tasks: [{
+				id: "226B0AB001B8FCEB"
+				item: "refinedstorage:machine_casing"
+				type: "item"
+			}]
+			x: 3.2d
+			y: -1.9000000000000004d
+		}
+		{
+			dependencies: ["2A16504DA9BFDACA"]
+			description: ["硅是信息化时代的重要材料"]
+			id: "195BB3753B105DB1"
+			rewards: [{
+				id: "207D061DD3DA37CF"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "273FD579E4C1B6B9"
+				item: "refinedstorage:silicon"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: -1.9000000000000004d
+		}
+		{
+			dependencies: ["2A16504DA9BFDACA"]
+			description: ["控制器是精致存储的核心，它需要电力来维持它运行。控制器会自动接入与它相连的精妙存储的方块，当你加入的元件越多，所需的耗电量也就越大。&a将发电机与控制器直接相连或许是个不错的选择"]
+			id: "7C4CB7CA603E0AC3"
+			rewards: [{
+				count: 2
+				id: "0D99FFE7EA926D7A"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5660094E770956FC"
+				item: "refinedstorage:controller"
+				type: "item"
+			}]
+			x: 3.2d
+			y: -0.40000000000000036d
+		}
+		{
+			dependencies: ["2A16504DA9BFDACA"]
+			description: ["用来制作各种处理器的原材料"]
+			id: "4CEBE218F50BA60F"
+			rewards: [{
+				count: 8
+				id: "65E99E364589B819"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3EA64087120CB8F3"
+				item: "refinedstorage:processor_binding"
+				type: "item"
+			}]
+			x: 4.7d
+			y: -1.9000000000000004d
+		}
+		{
+			dependencies: ["4CEBE218F50BA60F"]
+			id: "6992EEF2B30C725B"
+			rewards: [{
+				id: "3A2055E26CE2C8A0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "244838893B708091"
+				item: "refinedstorage:basic_processor"
+				type: "item"
+			}]
+			x: 6.2d
+			y: -2.9000000000000004d
+		}
+		{
+			dependencies: ["4CEBE218F50BA60F"]
+			id: "53E36E9B3A6907E3"
+			rewards: [{
+				id: "1E5F264B4312E2BE"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6FACFE02726572A6"
+				item: "refinedstorage:improved_processor"
+				type: "item"
+			}]
+			x: 6.2d
+			y: -1.9000000000000004d
+		}
+		{
+			dependencies: ["4CEBE218F50BA60F"]
+			id: "3DCD16D0BB4F93BB"
+			rewards: [{
+				id: "21F862D31F3A9BC6"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "16E93BC8930CC0F6"
+				item: "refinedstorage:advanced_processor"
+				type: "item"
+			}]
+			x: 6.2d
+			y: -0.9000000000000004d
+		}
+		{
+			dependencies: ["37E44A6B22CF0249"]
+			id: "0F7B0F834A4BEC11"
+			rewards: [{
+				id: "6B2E8F73A127FA3A"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "55180C6726F1B819"
+				item: "refinedstorage:4k_storage_part"
+				type: "item"
+			}]
+			x: 4.7d
+			y: -0.40000000000000036d
+		}
+		{
+			dependencies: ["7C4CB7CA603E0AC3"]
+			description: ["接下来为了存储物品，你需要先制作存储元件。"]
+			id: "37E44A6B22CF0249"
+			rewards: [{
+				id: "64541F004D31373A"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D5E4959936B713E"
+				item: "refinedstorage:1k_storage_part"
+				type: "item"
+			}]
+			x: 3.2d
+			y: 1.0999999999999996d
+		}
+		{
+			dependencies: ["37E44A6B22CF0249"]
+			id: "0F4F4DB7DF105FAF"
+			rewards: [{
+				id: "40B23F9F8DE7F836"
+				item: "minecraft:gold_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E0D401A1EB02CFC"
+				item: "refinedstorage:16k_storage_part"
+				type: "item"
+			}]
+			x: 4.7d
+			y: 0.5999999999999996d
+		}
+		{
+			dependencies: ["37E44A6B22CF0249"]
+			id: "58842FC449C110ED"
+			rewards: [
+				{
+					id: "6CF3D03CD9148380"
+					item: "minecraft:lapis_block"
+					type: "item"
+				}
+				{
+					id: "014E6411DBDBFBF7"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "368C79E704FA8EB5"
+				item: "refinedstorage:64k_storage_part"
+				type: "item"
+			}]
+			x: 4.7d
+			y: 1.5999999999999996d
+		}
+		{
+			dependencies: ["37E44A6B22CF0249"]
+			description: ["同样的，流体也能存储进终端，不过需要使用流体存储元件来存储。"]
+			id: "61F06D5B8A3EBD50"
+			rewards: [{
+				id: "01376687182BC3A2"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "091CC12C8D36C253"
+				item: "refinedstorage:64k_fluid_storage_part"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: 1.0999999999999996d
+		}
+		{
+			dependencies: ["61F06D5B8A3EBD50"]
+			description: ["同样的，你需要流体终端来操作流体"]
+			id: "17C6CFB559576F93"
+			rewards: [{
+				id: "6F1A3382769F6ACA"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "68A0822AC7D2AF74"
+				item: "refinedstorage:fluid_grid"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: -0.40000000000000036d
+		}
+		{
+			dependencies: ["2E8405E1F07B03BD"]
+			description: ["为了使用无线终端，你需要制作一个无线访问点。将其与你的终端相连就可以使用了"]
+			id: "63CBA4C6968EA771"
+			rewards: [{
+				count: 4
+				id: "05A528293DF66F5A"
+				item: "refinedstorage:range_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C36F22A56200C8D"
+				item: "refinedstorage:wireless_transmitter"
+				type: "item"
+			}]
+			x: 0.20000000000000018d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["63CBA4C6968EA771"]
+			description: [
+				"无线终端可以让你远距离使用终端，除了距离限制外真的很不错"
+				""
+				"无线终端需要充电，你需要发展机械动力用特斯拉线圈给其充电"
+			]
+			id: "7A7EF8CBA8D72CDC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6AA63B28429BC6BC"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3E01F65E4F8F53EA"
+				item: "refinedstorage:wireless_grid"
+				type: "item"
+			}]
+			x: 0.20000000000000018d
+			y: 4.1d
+		}
+		{
+			dependencies: ["7A7EF8CBA8D72CDC"]
+			id: "216C4D8E93539601"
+			tasks: [{
+				id: "134189E6153098FC"
+				item: "refinedstorageaddons:wireless_crafting_grid"
+				type: "item"
+			}]
+			x: 0.20000000000000018d
+			y: 5.6d
+		}
+		{
+			dependencies: ["2E8405E1F07B03BD"]
+			description: ["你是否觉得从终端内拿出物品再合成很麻烦？合成终端可以帮你解决这个问题"]
+			id: "2E16137D141E32FE"
+			rewards: [{
+				id: "4762433A782C55C0"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "56C89778EC481F62"
+				item: "refinedstorage:crafting_grid"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: 4.1d
+		}
+		{
+			dependencies: ["5681CA875A522272"]
+			description: ["你需要一个终端来使用这一套系统，然后你就可以将你大量物品丢入终端里了"]
+			id: "2E8405E1F07B03BD"
+			rewards: [{
+				id: "563FCF92CBB2AF6E"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B7091F035B02D6F"
+				item: "refinedstorage:grid"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["2E16137D141E32FE"]
+			description: [
+				"你是否厌倦了手动合成？精致存储的自动合成首先要做一个样板终端"
+				""
+				"建议样板终端左上角选择只显示合成"
+			]
+			id: "38B6A0A775D0070F"
+			tasks: [{
+				id: "317B078745285BD4"
+				item: "refinedstorage:pattern_grid"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: 5.6d
+		}
+		{
+			dependencies: ["38B6A0A775D0070F"]
+			description: ["用来记录合成表，将其放进装配室生效"]
+			id: "6895DD3DD0EFDA35"
+			tasks: [{
+				id: "1DD7063C4B82B88C"
+				item: "refinedstorage:pattern"
+				type: "item"
+			}]
+			x: 0.20000000000000018d
+			y: 7.1d
+		}
+		{
+			dependencies: ["38B6A0A775D0070F"]
+			description: [
+				"装配室是自动合成的核心，一个装配室至多放9个样板"
+				""
+				"只会合成有模板记录过的合成表"
+			]
+			id: "6B76649ED1DFB9D4"
+			tasks: [{
+				id: "0A7C5BFC4A6F6975"
+				item: "refinedstorage:crafter"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: 7.1d
+		}
+		{
+			dependencies: ["6B76649ED1DFB9D4"]
+			description: ["可以远程控制装配室内的模板"]
+			id: "71BB777D10205FE8"
+			tasks: [{
+				id: "04C1F47162FFCBDC"
+				item: "refinedstorage:crafter_manager"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: 8.6d
+		}
+		{
+			dependencies: ["71BB777D10205FE8"]
+			description: ["可以查看到当前自动合成的进度"]
+			id: "35D31ED062579FFF"
+			tasks: [{
+				id: "744A588095255911"
+				item: "refinedstorage:crafting_monitor"
+				type: "item"
+			}]
+			x: 1.7000000000000002d
+			y: 10.1d
+		}
+		{
+			dependencies: ["37E44A6B22CF0249"]
+			description: ["这一个存储方块，将其放在控制器边上，它可以为你存储1k个物品。不同大小的存储方块需要不同的存储核心。"]
+			id: "5681CA875A522272"
+			rewards: [{
+				id: "19EB71CB54C0D37D"
+				item: "refinedstorage:1k_storage_part"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1E72BA182591FCE3"
+				item: "refinedstorage:1k_storage_block"
+				type: "item"
+			}]
+			x: 3.2d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["5681CA875A522272"]
+			description: ["你发现大量用存储方块会很占空间？那么用磁盘代替存储方块是个不错的选择"]
+			id: "125A2DCFCE4171C1"
+			rewards: [{
+				id: "16A9B5093A321A6F"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "49FDFD09F63B9270"
+				item: "refinedstorage:storage_housing"
+				type: "item"
+			}]
+			x: 4.7d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["125A2DCFCE4171C1"]
+			description: ["为了使用磁盘，你需要一个磁盘驱动器"]
+			id: "3FF16B65CCB571BC"
+			rewards: [{
+				id: "1F8610761C3ADD98"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "17F196B02E3D7C51"
+				item: "refinedstorage:disk_drive"
+				type: "item"
+			}]
+			x: 6.2d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["3FF16B65CCB571BC"]
+			description: ["当你开始使用更高级的磁盘时，发现不能像存储方块那样之前存储的物品用线缆导出到别的存储元件中，你需要一个磁盘操纵器来帮助你清空不需要的磁盘.同时，它也能把终端内的物品导出到磁盘上方便你转移"]
+			id: "738ADE5653F5E117"
+			rewards: [{
+				id: "430949411C3C9F75"
+				type: "xp"
+				xp: 1000
+			}]
+			tasks: [{
+				id: "4DA469B48827B2E2"
+				item: "refinedstorage:disk_manipulator"
+				type: "item"
+			}]
+			x: 7.7d
+			y: 2.5999999999999996d
+		}
+		{
+			dependencies: ["536A95A4AC824E34"]
+			description: ["成型面板可以在面前放出指定好的方块"]
+			id: "37AB2A5262F765B0"
+			rewards: [{
+				id: "793501506E4CA88A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6A58D2CA1C07D66D"
+				item: "refinedstorage:constructor"
+				type: "item"
+			}]
+			x: 4.7d
+			y: 4.1d
+		}
+		{
+			dependencies: ["536A95A4AC824E34"]
+			description: ["破坏面板可以将面前的方块破坏并吸入终端"]
+			id: "599E5364FD9DD6EA"
+			rewards: [{
+				id: "40EA5466D4A8FC78"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "5A0F9B66ED40D488"
+				item: "refinedstorage:destructor"
+				type: "item"
+			}]
+			x: 6.2d
+			y: 4.1d
+		}
+		{
+			dependencies: ["5681CA875A522272"]
+			description: ["线缆可以远程链接存储方块"]
+			id: "536A95A4AC824E34"
+			rewards: [{
+				count: 2
+				id: "2EDFEE72751A8AAA"
+				item: "minecraft:diamond_ore"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7833549BD5D925C2"
+				item: "refinedstorage:cable"
+				type: "item"
+			}]
+			x: 3.2d
+			y: 4.1d
+		}
+		{
+			dependencies: ["536A95A4AC824E34"]
+			description: ["输入面板可以将容器内的物品&c送入终端"]
+			id: "1EBC27C8BA62AE81"
+			rewards: [{
+				id: "2C4FB40C6FDF67A1"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "74AD1C3D34B6990B"
+				item: "refinedstorage:importer"
+				type: "item"
+			}]
+			x: 3.2d
+			y: 5.6d
+		}
+		{
+			dependencies: ["536A95A4AC824E34"]
+			description: ["输出面板可以将终端内的物品&e送入此容器"]
+			id: "214EF49097F12ED6"
+			rewards: [{
+				id: "6B9736B80D1C318E"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3FB85689817AAE37"
+				item: "refinedstorage:exporter"
+				type: "item"
+			}]
+			x: 4.7d
+			y: 5.6d
+		}
+		{
+			dependencies: ["536A95A4AC824E34"]
+			description: ["外部存储面板可以将此容器加入精妙存储"]
+			id: "176124D5416F12EE"
+			rewards: [{
+				id: "321B2FA408F83631"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "35C7F87458F18A89"
+				item: "refinedstorage:external_storage"
+				type: "item"
+			}]
+			x: 6.2d
+			y: 5.6d
+		}
+		{
+			dependencies: ["3CBC9A5BC0A1DAE0"]
+			id: "209F5EA6C91EAB73"
+			subtitle: "可以在任意维度访问库存"
+			tasks: [{
+				id: "701D4B182B93E325"
+				item: "rsinfinitybooster:dimension_card"
+				type: "item"
+			}]
+			x: 3.2d
+			y: 10.1d
+		}
+		{
+			dependencies: ["536A95A4AC824E34"]
+			description: [
+				"是不是经常觉得精致存储还不够好？你可以做不同的升级来给精致存储的部分组件升级"
+				""
+				"&a不同组件能搭载的升级种类不同，每个组件最多使用4个升级"
+			]
+			id: "3CBC9A5BC0A1DAE0"
+			rewards: [{
+				count: 4
+				id: "7378D9B3D7B2DA94"
+				item: "refinedstorage:upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3893D2672F2DEFE6"
+				item: "refinedstorage:upgrade"
+				type: "item"
+			}]
+			x: 3.2d
+			y: 8.6d
+		}
+		{
+			dependencies: ["3CBC9A5BC0A1DAE0"]
+			id: "54992016B7A59D62"
+			subtitle: "无限访问距离"
+			tasks: [{
+				id: "46EC2F080D9E64BA"
+				item: "rsinfinitybooster:infinity_card"
+				type: "item"
+			}]
+			x: 4.7d
+			y: 10.1d
+		}
+		{
+			dependencies: ["3CBC9A5BC0A1DAE0"]
+			id: "61805877F7C7DA3E"
+			subtitle: "增加工作速度（效果可叠加）"
+			tasks: [{
+				id: "6E2A09EADD260900"
+				item: "refinedstorage:speed_upgrade"
+				type: "item"
+			}]
+			x: 4.7d
+			y: 8.6d
+		}
+		{
+			dependencies: ["3CBC9A5BC0A1DAE0"]
+			id: "077CCE1CDD54C03A"
+			subtitle: "增加无线信号范围（效果可叠加）"
+			tasks: [{
+				id: "31CDEBE1EF1F10BC"
+				item: "refinedstorage:range_upgrade"
+				type: "item"
+			}]
+			x: 4.7d
+			y: 7.1d
+		}
+	]
+	title: "精妙存储"
+}

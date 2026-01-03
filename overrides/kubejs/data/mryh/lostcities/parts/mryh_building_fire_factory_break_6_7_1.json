@@ -1,0 +1,603 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "n",
+        "block": "saros_road_blocks_mod:asphalt[facing\u003dnorth,texture_variant\u003ddefault,variant\u003ddefault]"
+      },
+      {
+        "char": "h",
+        "block": "biomesoplenty:cut_white_sandstone"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "N",
+        "block": "doomsday_decoration:ladder_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "面",
+        "block": "minecraft:oak_wood[axis\u003dy]"
+      },
+      {
+        "char": "货",
+        "loot": "mryh:chest_loot_fire_factory",
+        "block": "refurbished_furniture:oak_crate[open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -4,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -54,
+          "Items": [],
+          "z": -515,
+          "id": "refurbished_furniture:crate"
+        }
+      },
+      {
+        "char": "枫",
+        "loot": "mryh:chest_loot_fire_factory",
+        "block": "doomsday_decoration:acrate_2[waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -3,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "Items": [],
+          "z": -501,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "v",
+        "block": "minecraft:vine[east\u003dfalse,north\u003dfalse,south\u003dtrue,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "狠",
+        "block": "doomsday_decoration:blood[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "宰",
+        "block": "biomesoplenty:high_grass[age\u003d7]"
+      },
+      {
+        "char": "浮",
+        "block": "biomesoplenty:high_grass[age\u003d3]"
+      },
+      {
+        "char": "沐",
+        "loot": "mryh:chest_loot_research_institute_gun",
+        "block": "doomsday_decoration:weapon_rack[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -58,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -54,
+          "Items": [],
+          "z": -527,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "廿",
+        "loot": "mryh:chest_loot_research_institute_armorammo",
+        "block": "apocalypsenow:military_storage[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -21,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -54,
+          "Items": [],
+          "z": -515,
+          "id": "apocalypsenow:military_storage"
+        }
+      },
+      {
+        "char": "倍",
+        "loot": "mryh:chest_loot_fire_factory",
+        "block": "doomsday_decoration:acrate_2[waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -66,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "Items": [],
+          "z": -533,
+          "id": "doomsday_decoration:acrate"
+        }
+      },
+      {
+        "char": "P",
+        "block": "create:cut_limestone_wall[east\u003dtall,north\u003dnone,south\u003dnone,up\u003dfalse,waterlogged\u003dfalse,west\u003dtall]"
+      },
+      {
+        "char": "e",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "B",
+        "block": "doomsday_decoration:pole[axis\u003dy,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ґ",
+        "block": "create:cut_limestone_wall[east\u003dnone,north\u003dtall,south\u003dtall,up\u003dfalse,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "l",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "尾",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "apocalypsenow:walker_23"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "483s",
+          "x": -108,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -50,
+          "z": -502,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "钰",
+        "block": "doomsday_decoration:warningline[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "跌",
+        "block": "doomsday_decoration:ironstaircase[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "摊",
+        "block": "doomsday_decoration:anticollisionbucket[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "蒐",
+        "block": "doomsday_decoration:verticaltilewall[east\u003dnone,north\u003dtall,south\u003dtall,up\u003dfalse,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "枝",
+        "block": "minecraft:gravel"
+      },
+      {
+        "char": "蛙",
+        "block": "doomsday_decoration:wastepaper_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "透",
+        "block": "doomsday_decoration:guardrail[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "搔",
+        "block": "doomsday_decoration:ironrod[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "翘",
+        "block": "doomsday_decoration:escalator[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "录",
+        "block": "immersiveengineering:slab_sheetmetal_iron[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "j",
+        "block": "immersiveengineering:sheetmetal_iron"
+      },
+      {
+        "char": "缕",
+        "block": "doomsday_decoration:ironrod[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "陵",
+        "block": "doomsday_decoration:warningline[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "脉",
+        "block": "doomsday_decoration:sandbag[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "墟",
+        "block": "create:cut_limestone_wall[east\u003dnone,north\u003dtall,south\u003dnone,up\u003dtrue,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "憔",
+        "loot": "mryh:chest_loot_research_institute_armorammo",
+        "block": "apocalypsenow:military_storage[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -8,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -46,
+          "Items": [],
+          "z": -477,
+          "id": "apocalypsenow:military_storage"
+        }
+      },
+      {
+        "char": "H",
+        "block": "create:vertical_framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "峦",
+        "loot": "mryh:chest_loot_research_institute_armorammo",
+        "block": "doomsday_decoration:ammunitionbox[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": -57,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "Items": [],
+          "z": -526,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "抹",
+        "block": "doomsday_decoration:escalator[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "V",
+        "block": "create:vertical_framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "胺",
+        "loot": "mryh:chest_loot_money",
+        "block": "doomsday_decoration:atm_2[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "x": -152,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "Items": [],
+          "z": -469,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "醒",
+        "block": "doomsday_decoration:guardrail[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "袅",
+        "block": "refurbished_furniture:doorbell[enabled\u003dfalse,facing\u003dwest]",
+        "tag": {
+          "Connections": [
+            "L"
+          ],
+          "NodePos": "-17042432352309L",
+          "Owner": [
+            "I",
+            98194845,
+            1357072001,
+            -1149561164,
+            -788030190
+          ],
+          "CustomName": "",
+          "x": -63,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -53,
+          "z": -519,
+          "id": "refurbished_furniture:doorbell",
+          "Powered": "0b"
+        }
+      },
+      {
+        "char": "舔",
+        "block": "create:vertical_framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "路",
+        "block": "immersiveengineering:steel_slope[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": -68,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -30,
+          "z": -493,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "1b"
+        }
+      },
+      {
+        "char": "起",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "虚",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "F",
+        "block": "doomsday_decoration:pole[axis\u003dz,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ҏ",
+        "block": "immersiveengineering:slab_sheetmetal_iron[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "瑞",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "勦",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "焦",
+        "block": "zombie_extreme:wire"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:vine[east\u003dtrue,north\u003dfalse,south\u003dfalse,up\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "丐",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "ҏ",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "G",
+        "block": "doomsday_decoration:pole[axis\u003dx,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "替",
+        "block": "doomsday_decoration:cornerlamppost[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "灭",
+        "block": "biomesoplenty:smooth_white_sandstone_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "嗔",
+        "block": "create:cut_limestone_wall[east\u003dnone,north\u003dlow,south\u003dtall,up\u003dtrue,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "脑",
+        "block": "immersiveengineering:steel_slope[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 1,
+          "x": -64,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -51,
+          "z": -525,
+          "totalLength": 2,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "圆",
+        "block": "create:cut_limestone_wall[east\u003dnone,north\u003dlow,south\u003dlow,up\u003dfalse,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "x",
+        "block": "minecraft:vine[east\u003dfalse,north\u003dfalse,south\u003dfalse,up\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "皇",
+        "block": "biomesoplenty:smooth_white_sandstone_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "遽",
+        "block": "create:cut_limestone_wall[east\u003dlow,north\u003dtall,south\u003dtall,up\u003dtrue,waterlogged\u003dfalse,west\u003dnone]"
+      },
+      {
+        "char": "堉",
+        "block": "create:cut_limestone_wall[east\u003dlow,north\u003dnone,south\u003dlow,up\u003dtrue,waterlogged\u003dfalse,west\u003dlow]"
+      },
+      {
+        "char": "Q",
+        "block": "create:cut_limestone_wall[east\u003dlow,north\u003dnone,south\u003dnone,up\u003dfalse,waterlogged\u003dfalse,west\u003dlow]"
+      },
+      {
+        "char": "念",
+        "block": "biomesoplenty:smooth_white_sandstone_stairs[facing\u003deast,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "A",
+        "block": "immersiveengineering:slab_steel_scaffolding_grate_top[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "策",
+        "block": "immersiveengineering:slab_steel_scaffolding_grate_top[type\u003ddouble,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "ccccccnnnncccnnn",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh",
+      "hhhhhhnnnnhhhhhh"
+    ],
+    [
+      "aaaNaaa面货枫vv a狠a",
+      "a宰浮aaa沐廿枫倍cPPea枫",
+      "aaaBaaa廿aaҐaa面枫货",
+      "alaaaaaaa尾ce面钰钰钰",
+      "aaa跌aaaaaaҐaa摊aa",
+      "aaaaaaaaaa蒐aaaa枝",
+      "aaBaaaaa蛙aҐaaaaa",
+      "透aaaaaaaaaҐaaa搔枝",
+      "翘aaaaaaaaaҐaaaaa",
+      "录aaaaaaaaa蒐aaaaa",
+      "jaaaaaaaaaҐaaa缕枝",
+      "录aaaaaaaaace摊aa枝",
+      "aaaaaaaaaaҐ陵陵陵陵陵",
+      "aaBaaaaaaa蒐aaaaa",
+      "aaaaaaaaaaҐaaaaa",
+      "aaa跌aaaa脉脉墟脉脉脉aa"
+    ],
+    [
+      "aaaNaaa面货枫vvvava",
+      "aaaaaaa憔a倍cHHea枫",
+      "aaaBaaa峦aaҐaa面枫货",
+      "alaaaaaaaace面aaa",
+      "aaa抹aaaaaaVaaaaa",
+      "aaa跌aaaaaaVaaaaa",
+      "aaBaaaaaaaVaaaaa",
+      "胺aaaaaaaaaVaaaaa",
+      "醒aaaaaaaaaVaaaaa",
+      "j袅aaaaaaaaVaaaaa",
+      "jaaaaaaaaaVaaaaa",
+      "j袅aaaaaaaaceaaaa",
+      "aaaaaaaaaaVaaaaa",
+      "aaBaaaaaaaVaaaaa",
+      "aaaaaaaaaaVaaaaa",
+      "aaa抹aaaaa脉舔脉脉aaa"
+    ],
+    [
+      "aaaNaaa面面avvvava",
+      "aaaaaaaaa倍cHHeaa",
+      "aaaBaaaaaaҐaa面枫a",
+      "路laaaaaaaace面aaa",
+      "aaaaaaaaaa起aaaaa",
+      "aaa抹aaaaaa起aaaaa",
+      "aa虚跌aaaaaa起aaaaa",
+      "aaFaaaaaaa起aaaaa",
+      "aaFaaaaaaa起aaaaa",
+      "ҎaFaaaaaaa起aaaaa",
+      "jaFaaaaaaa起aaaaa",
+      "ҎaFaaaaaaaceaaaa",
+      "aaFaaaaaaa起aaaaa",
+      "aa瑞aaaaaaa起aaaaa",
+      "aaaaaaaaaa起aaaaa",
+      "aaaaaaaaaa勦aaaaa"
+    ],
+    [
+      "aaaNaaa焦焦avvvava",
+      "aaaaaaaaayc丐ҏeee",
+      "GGG替aaaaaa灭嗔aaaa",
+      "脑laaaaaaaaceaaaa",
+      "aaaaaaaaaa灭圆aaaa",
+      "aaaaxaaaaa灭圆aaaa",
+      "GG替抹aaaaaa灭圆aaaa",
+      "aaa跌aaaaaa灭圆aaaa",
+      "aaaaaaaaaa灭圆aaaa",
+      "aaaaaaaaaa灭圆aaaa",
+      "aaaaaaaaaa灭圆aaaa",
+      "aaaaaaaaaaceaaaa",
+      "aaaaaaaaaa灭圆aaaa",
+      "GG替aaaaaaa灭圆aaaa",
+      "aaaaaaaaaa灭圆aaaa",
+      "aaaaaaaaaa灭圆aaaa"
+    ],
+    [
+      "aaaNaaaaaavvvava",
+      "aaaaaaaaayc皇皇皇皇皇",
+      "aaaBaaaaaa遽堉QQQQ",
+      "脑laaaaaaaaceaaaa",
+      "aaaaaaaaaa念aaaaa",
+      "aaaaxaaaaa念aaaaa",
+      "AA策aaaaaaa念aaaaa",
+      "AAA抹aaaaaa念aaaaa",
+      "AAA跌aaaaaa念aaaaa",
+      "AAAaaaaaaa念aaaaa",
+      "AAAaaaaaaa念aaaaa",
+      "AAAaaaaaaaceaaaa",
+      "AAAaaaaaaa念aaaaa",
+      "AA策aaaaaaa念aaaaa",
+      "aaaaaaaaaa念aaaaa",
+      "aaaaaaaaaa念aaaaa"
+    ]
+  ]
+}

@@ -1,0 +1,1046 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "2E03BBF36253A52B"
+	group: "3E291F6D711037EB"
+	icon: "minecraft:writable_book"
+	id: "2E03BBF36253A52B"
+	images: [
+		{
+			height: 3.0d
+			image: "minecraft:item/clock_00"
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.3d
+			y: -1.0d
+		}
+		{
+			height: 6.0d
+			image: "create:item/clipboard_and_quill"
+			order: 3
+			rotation: 0.0d
+			width: 6.0d
+			x: -6.5d
+			y: 4.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5E670DD55461AC2D"]
+			id: "2BA74F762276648E"
+			shape: "octagon"
+			size: 2.5d
+			tasks: [{
+				advancement: "minecraft:survive/survive0"
+				criterion: ""
+				id: "51AE17B20E8E0290"
+				type: "advancement"
+			}]
+			x: -1.7d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["2BA74F762276648E"]
+			id: "789DC9FD3FE2F00F"
+			rewards: [
+				{
+					id: "07A001FA403EA957"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3A168B40FBEBDD43"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive10"
+				criterion: ""
+				id: "189C153417A6E1EA"
+				type: "advancement"
+			}]
+			x: 0.7500000000000007d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["789DC9FD3FE2F00F"]
+			id: "4DF9CC15E4A117FC"
+			rewards: [
+				{
+					id: "52E0D93B813E172B"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "33D9859FFEEC0269"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive20"
+				criterion: ""
+				id: "2ACCD77517A32156"
+				type: "advancement"
+			}]
+			x: 2.049999999999999d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["4DF9CC15E4A117FC"]
+			id: "4F6D2DB60B90E894"
+			rewards: [
+				{
+					id: "3EE7695E83144FAB"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "17F5D9A6B7945B6E"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive30"
+				criterion: ""
+				id: "3D2DBED883D5C48C"
+				type: "advancement"
+			}]
+			x: 3.3500000000000005d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["4F6D2DB60B90E894"]
+			id: "615F26DCBAB700B9"
+			rewards: [
+				{
+					id: "06BB1A7456E1BDA8"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0756221FA2C20331"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive40"
+				criterion: ""
+				id: "6C2027FF6316EBA8"
+				type: "advancement"
+			}]
+			x: 4.6499999999999995d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["615F26DCBAB700B9"]
+			id: "16FED9D323B05556"
+			rewards: [
+				{
+					id: "1F31264D8F7FF45C"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "44814E8969831662"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive50"
+				criterion: ""
+				id: "3860E011C75B6A63"
+				type: "advancement"
+			}]
+			x: 5.95d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["16FED9D323B05556"]
+			id: "4533998761D758A2"
+			rewards: [
+				{
+					id: "1E0318E3E999EEA1"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1228A8557748BBF7"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "7D6B2C93358A8914"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive60"
+				criterion: ""
+				id: "15992A49DE651F8F"
+				type: "advancement"
+			}]
+			x: 7.249999999999999d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["4533998761D758A2"]
+			id: "28FAF569C456BC9E"
+			rewards: [
+				{
+					count: 4
+					id: "66800FAAA80E20FF"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "7D395B1D408B83A1"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive70"
+				criterion: ""
+				id: "5F3AB7D8566DBF04"
+				type: "advancement"
+			}]
+			x: 8.55d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["28FAF569C456BC9E"]
+			id: "06EA4BD39440B1D2"
+			rewards: [
+				{
+					count: 4
+					id: "62123E13392A0867"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "0FB1B8433D519707"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive80"
+				criterion: ""
+				id: "433B98428139B657"
+				type: "advancement"
+			}]
+			x: 9.850000000000001d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["06EA4BD39440B1D2"]
+			id: "6D70608F9F19E61A"
+			rewards: [
+				{
+					count: 4
+					id: "4B467AF622F8B45E"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "3A6D222873FF92C8"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "6D61459DF01CB43F"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "zombiekit:exo_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "minecraft:survive/survive90"
+				criterion: ""
+				id: "77A4AA480D3F635B"
+				type: "advancement"
+			}]
+			x: 11.149999999999999d
+			y: 1.5000000000000004d
+		}
+		{
+			dependencies: ["6D70608F9F19E61A"]
+			id: "72907682A5F8BE12"
+			rewards: [
+				{
+					count: 4
+					id: "0C66120B88A7F69D"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "72F0BCA0B6574E1C"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				advancement: "minecraft:survive/survive100"
+				criterion: ""
+				id: "39E646049BFCE3FA"
+				type: "advancement"
+			}]
+			x: 12.8d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3D5A83EBBB0460DC"
+				"5AA634FDE68D7A36"
+				"395047409BF567BF"
+				"233DF137DDEB7AE8"
+				"4D4C2D9263CFB51E"
+				"0EBE5D06E603F3AB"
+				"43E5B0E93A6B8C6F"
+				"5DBC3FFC0C93ABBA"
+				"6A2A91F19A0A111B"
+				"74CA2D5578C599E1"
+				"2A3473B9E4A6D1F5"
+				"2E05C909075799AD"
+				"7A0F212D84D9425F"
+				"51369C830C64E097"
+				"638B13A780D8BF52"
+			]
+			icon: "nameless_trinkets:gods_crown"
+			id: "634CF80172513ECF"
+			rewards: [
+				{
+					id: "683EC8B18EF8612E"
+					item: "nameless_trinkets:gods_crown"
+					type: "item"
+				}
+				{
+					id: "3B66497E4BE54DB6"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "zombiekit:exo_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 3.0d
+			tasks: [{
+				id: "4CCC172F2FDD0CC1"
+				title: "完成挑战的你应得的"
+				type: "checkmark"
+			}]
+			x: 11.700000000000001d
+			y: 6.9d
+		}
+		{
+			dependencies: ["0533663AF9961603"]
+			icon: "minecraft:clock"
+			id: "3D5A83EBBB0460DC"
+			rewards: [{
+				id: "335E7C6798C36230"
+				item: "minecraft:nether_star"
+				random_bonus: 3
+				type: "item"
+			}]
+			tasks: [{
+				id: "53C3C8CEDB209DEE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 720000
+			}]
+			title: "游玩10小时"
+			x: 6.1d
+			y: 4.2d
+		}
+		{
+			dependencies: ["4F6F0A3727360A32"]
+			icon: "minecraft:clock"
+			id: "0533663AF9961603"
+			rewards: [{
+				count: 2
+				id: "347BC8E70F823F93"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7B8F6367615FB2D3"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 360000
+			}]
+			title: "游玩5小时"
+			x: 5.1d
+			y: 4.2d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			icon: "minecraft:clock"
+			id: "4F6F0A3727360A32"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DC32BF6304A8BAE"
+				table_id: 7551483626012885610L
+				type: "random"
+			}]
+			tasks: [{
+				id: "19EF0A8157A6C668"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 72000
+			}]
+			title: "游玩1小时"
+			x: 4.1d
+			y: 4.2d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			id: "5AA634FDE68D7A36"
+			rewards: [{
+				id: "620213D8BCFDE8DA"
+				table_id: 8131785177084550756L
+				type: "random"
+			}]
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "marbledsarsenal:black_juggernaut_armor_boots"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "3FCB9360E93AFC49"
+				stat: "minecraft:walk_one_cm"
+				type: "stat"
+				value: 100000
+			}]
+			x: 4.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			id: "2E05C909075799AD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "049729DDE97D1C4E"
+				table_id: 8124598184717895091L
+				type: "random"
+			}]
+			tasks: [{
+				icon: "securitycraft:camera_monitor"
+				id: "4E781BB39EEF47DF"
+				stat: "minecraft:fish_caught"
+				type: "stat"
+				value: 1000
+			}]
+			x: 3.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			id: "7A0F212D84D9425F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7DB512993A024AB2"
+				table_id: 5191457491801453017L
+				type: "random"
+			}]
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "11AB2B0BE2F37289"
+				stat: "minecraft:damage_taken"
+				type: "stat"
+				value: 500
+			}]
+			x: 7.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			description: ["品尝所有农夫乐事本体的食物"]
+			id: "4D4C2D9263CFB51E"
+			rewards: [
+				{
+					count: 10
+					id: "7F170BADF9FAA23D"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					id: "1EF897246392CC42"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "farmersdelight:main/master_chef"
+				criterion: ""
+				id: "2D9F08852EC1D1C0"
+				type: "advancement"
+			}]
+			title: "&d厨神当道"
+			x: 5.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			description: [
+				"存活五十天"
+				"中途没有死亡"
+			]
+			icon: "scalinghealth:heart_crystal"
+			id: "233DF137DDEB7AE8"
+			rewards: [
+				{
+					id: "08D620D485BDBC13"
+					item: "nameless_trinkets:ethereal_wings"
+					type: "item"
+				}
+				{
+					id: "3ED59977E1C3308C"
+					item: "minecraft:nether_star"
+					random_bonus: 2
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "404308296DBDBC1C"
+				stat: "minecraft:time_since_death"
+				type: "stat"
+				value: 1200000
+			}]
+			title: "&d永生之名"
+			x: 4.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			description: [
+				"到访这53个生物群系："
+				"恶地 竹林 沙滩 桦木森林 樱花树林 冷水海洋 黑森林 冷水深海 深暗之域 冰冻深海 温水深海 深海 沙漠 溶洞 风蚀恶地 繁花森林 森林 冻洋 冰封山峰 冻河 雪林 冰刺之地 尖峭山峰 丛林 温水海洋 繁茂洞穴 红树林沼泽 草甸 蘑菇岛 海洋 原始桦木森林 原始松木针叶林 原始云杉针叶林 平原 河流 热带高原 热带草原 积雪沙滩 雪原 积雪山坡 积雪针叶林 稀疏丛林 裸岩山峰 石岸 向日葵平原 沼泽 针叶林 暖水海洋 风袭森林 风袭沙砾丘陵 风袭丘陵 风袭热带草原 疏林恶地"
+			]
+			id: "395047409BF567BF"
+			rewards: [{
+				id: "3FE61507FE270A02"
+				item: "nameless_trinkets:cracked_crown"
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "minecraft:adventure/adventuring_time"
+				criterion: ""
+				id: "12979035B02A779D"
+				type: "advancement"
+			}]
+			title: "&d探索的时光"
+			x: 3.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			id: "6D476380CFF3B06A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C265DB1D95F386F"
+				table_id: 4327625748582789488L
+				type: "random"
+			}]
+			tasks: [{
+				disable_toast: true
+				icon: "minecraft:chest"
+				id: "17B3D7F7830126FF"
+				stat: "lootr:looted_stat"
+				type: "stat"
+				value: 10
+			}]
+			x: 4.1d
+			y: 5.300000000000001d
+		}
+		{
+			dependencies: ["6D476380CFF3B06A"]
+			id: "576AE222E89DD7C4"
+			rewards: [
+				{
+					count: 4
+					id: "7F1C42C6C37C4FFF"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3395F2DBBEAB82DA"
+					table_id: 4327625748582789488L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "593DF1DD924F6ACB"
+					table_id: 4327625748582789488L
+					type: "random"
+				}
+			]
+			tasks: [{
+				icon: "minecraft:chest"
+				id: "61DCF1CEFFB5DD11"
+				stat: "lootr:looted_stat"
+				type: "stat"
+				value: 100
+			}]
+			x: 5.1d
+			y: 5.300000000000001d
+		}
+		{
+			dependencies: ["576AE222E89DD7C4"]
+			id: "43E5B0E93A6B8C6F"
+			rewards: [
+				{
+					id: "08A3204757BEEFF3"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+				{
+					id: "33531BD225FE9A1F"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					id: "5D3BFA78FB584D07"
+					item: "minecraft:nether_star"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "008D17C785F2A567"
+					table_id: 4327625748582789488L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19BB9A879FFACB92"
+					table_id: 4327625748582789488L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3DEC8940E4B63464"
+					table_id: 4327625748582789488L
+					type: "random"
+				}
+			]
+			tasks: [{
+				icon: "minecraft:chest"
+				id: "6337BA276B05E198"
+				stat: "lootr:looted_stat"
+				type: "stat"
+				value: 500
+			}]
+			x: 6.1d
+			y: 5.300000000000001d
+		}
+		{
+			dependencies: ["5E670DD55461AC2D"]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "34E32CB420321DA8"
+			rewards: [{
+				id: "46BD97CE51CFE164"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 3.0d
+			tasks: [{
+				id: "0DF09241993A225B"
+				title: "这边是部分统计信息"
+				type: "checkmark"
+			}]
+			title: "&2统计与挑战"
+			x: -1.3d
+			y: 7.0d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			description: ["制造并启动一个满级的蒸汽锅炉"]
+			icon: "create:blaze_burner"
+			id: "74CA2D5578C599E1"
+			rewards: [{
+				count: 4
+				id: "536F1C26F3AFA60E"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "minecraft:protection"
+							lvl: 5s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "create:steam_engine_maxed"
+				criterion: ""
+				id: "083221728C6AA12C"
+				type: "advancement"
+			}]
+			title: "&d全速前进！"
+			x: 2.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			description: [
+				"吃下这40种食物中的每一种："
+				"苹果 烤马铃薯 甜菜根 甜菜汤 面包 胡萝卜 紫颂果 熟鸡肉 熟鳕鱼 熟羊肉 熟猪排 熟兔肉 熟鲑鱼 曲奇 干海带 附魔金苹果 发光浆果 金苹果 金胡萝卜 蜂蜜瓶 西瓜片 蘑菇煲 毒马铃薯 马铃薯 河豚 南瓜派 兔肉煲 生牛肉 生鸡肉 生鳕鱼 生羊肉 生猪排 生兔肉 生鲑鱼 腐肉 蜘蛛眼 牛排 谜之炖菜 甜浆果 热带鱼"
+			]
+			id: "0EBE5D06E603F3AB"
+			rewards: [
+				{
+					id: "00C0A421FF524E00"
+					item: "create:creative_fluid_tank"
+					type: "item"
+				}
+				{
+					id: "0B4A83CAF685A053"
+					item: "minecraft:nether_star"
+					random_bonus: 1
+					type: "item"
+				}
+			]
+			tasks: [{
+				advancement: "minecraft:husbandry/balanced_diet"
+				criterion: ""
+				id: "471E795A9267AD5F"
+				type: "advancement"
+			}]
+			title: "&d均衡饮食"
+			x: 6.6d
+			y: 7.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			icon: "immersive_aircraft:industrial_gears"
+			id: "6A2A91F19A0A111B"
+			rewards: [
+				{
+					count: 2
+					id: "0A8C16BECFA733F7"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "213D29031C311D36"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A7738267FA4C931"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "55A847C2FE8FBAB6"
+					item: "immersive_aircraft:enhanced_propeller"
+					type: "item"
+				}
+				{
+					id: "22B11D7760BBB5EE"
+					item: "immersive_aircraft:eco_engine"
+					type: "item"
+				}
+				{
+					id: "245BF566BA4F9E46"
+					item: "immersive_aircraft:nether_engine"
+					type: "item"
+				}
+				{
+					id: "343F0402C3AE4C03"
+					item: "immersive_aircraft:steel_boiler"
+					type: "item"
+				}
+				{
+					id: "55EB96A195DBA25B"
+					item: "immersive_aircraft:industrial_gears"
+					type: "item"
+				}
+				{
+					id: "51445E372BD88AEB"
+					item: "immersive_aircraft:sturdy_pipes"
+					type: "item"
+				}
+				{
+					id: "2049F089BD9F712C"
+					item: "immersive_aircraft:gyroscope"
+					type: "item"
+				}
+				{
+					id: "3154B8D5B29E0196"
+					item: "immersive_aircraft:hull_reinforcement"
+					type: "item"
+				}
+				{
+					id: "2593C26B5B6F6F02"
+					item: "immersive_aircraft:improved_landing_gear"
+					type: "item"
+				}
+			]
+			title: "&d飞机部件制造商"
+			x: 2.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			id: "5DBC3FFC0C93ABBA"
+			rewards: [
+				{
+					id: "61F4F2CFDD873882"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+				{
+					count: 10
+					id: "5EF5FC73E7B5054C"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "26D934A2D8BB2197"
+					item: "minecraft:nether_star"
+					random_bonus: 2
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "minecraft:emerald"
+				id: "0463C18D9A2EFA77"
+				stat: "minecraft:traded_with_villager"
+				type: "stat"
+				value: 500
+			}]
+			x: 5.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			icon: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:protection"
+						lvl: 4s
+					}]
+				}
+			}
+			id: "51369C830C64E097"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0584C359DC5BA8C9"
+					table_id: 3656727606630867623L
+					type: "random"
+				}
+				{
+					id: "3E4136007D63EC69"
+					item: "minecraft:nether_star"
+					random_bonus: 1
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "minecraft:emerald"
+				id: "3ABEEB8CC65AF3B4"
+				stat: "minecraft:enchant_item"
+				type: "stat"
+				value: 200
+			}]
+			x: 7.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			id: "638B13A780D8BF52"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2EC18A801E99D4CF"
+					table_id: 2817020068662278935L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "455D05B97CFFB972"
+					table_id: 4327625748582789488L
+					type: "random"
+				}
+			]
+			tasks: [{
+				icon: "minecraft:emerald"
+				id: "4B9621950F9EBF4E"
+				stat: "minecraft:interact_with_crafting_table"
+				type: "stat"
+				value: 10000
+			}]
+			x: 6.6d
+			y: 8.8d
+		}
+		{
+			dependencies: ["190232395F9D724E"]
+			id: "2A3473B9E4A6D1F5"
+			rewards: [
+				{
+					id: "2AAD2D1091934DC9"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "3DD0BEFEBF311F56"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								Insulation: [ ]
+							}
+						}
+						id: "zombiekit:exo_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7706EF57E9669310"
+					table_id: 5947632153780938788L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "399AD890B5495285"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 10000
+			}]
+			x: 6.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["6680CBF7C6375222"]
+			id: "190232395F9D724E"
+			rewards: [
+				{
+					count: 2
+					id: "65972CEE7908B0FE"
+					item: "minecraft:netherite_scrap"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6740A1FCF95ECC19"
+					table_id: 8124598184717895091L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6328D1CBD1327D56"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 1000
+			}]
+			x: 5.1d
+			y: 6.4d
+		}
+		{
+			dependencies: ["34E32CB420321DA8"]
+			id: "6680CBF7C6375222"
+			invisible: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11107799159B3775"
+				table_id: 8131785177084550756L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C6D3E4C7ED4CF0E"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 100
+			}]
+			x: 4.1d
+			y: 6.4d
+		}
+	]
+	title: "生存记录"
+}

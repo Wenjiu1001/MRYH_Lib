@@ -1,0 +1,47 @@
+{
+  "display": {
+    "flash": {
+      "size": 0.75,
+      "yOffset": 3.5,
+      "zOffset": -3.8
+    }
+  },
+  "general": {
+    "gripType": "cgm:two_handed",
+    "maxAmmo": 1,
+    "rate": 20,
+    "recoilAngle": 5.0,
+    "recoilDurationOffset": 0.25,
+    "recoilKick": 1.0
+  },
+  "modules": {
+    "attachments": {
+      "scope": {
+        "yOffset": 5.2,
+        "zOffset": 2.7
+      },
+      "stock": {
+        "yOffset": 3.6,
+        "zOffset": 8.2
+      }
+    },
+    "zoom": {
+      "fovModifier": 0.6,
+      "yOffset": 5.7,
+      "zOffset": 3.0
+    }
+  },
+  "projectile": {
+    "damage": 25.0,
+    "gravity": true,
+    "item": "cgm:grenade",
+    "life": 50,
+    "size": 0.2,
+    "speed": 3.0,
+    "visible": true
+  },
+  "sounds": {
+    "fire": "cgm:item.grenade_launcher.fire",
+    "reload": "cgm:item.pistol.reload"
+  }
+}

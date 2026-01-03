@@ -1,0 +1,234 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "g",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "f",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "m",
+        "block": "immersiveengineering:steel_scaffolding_standard[waterlogged\u003dfalse]"
+      },
+      {
+        "char": "钉",
+        "block": "immersiveengineering:steel_slope[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": 227,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -39,
+          "z": -39,
+          "totalLength": 1,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "0b"
+        }
+      },
+      {
+        "char": "妥",
+        "block": "immersiveengineering:steel_slope[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "slopePosition": 0,
+          "x": 229,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -40,
+          "z": -38,
+          "totalLength": 1,
+          "id": "immersiveengineering:structuralarm",
+          "onCeiling": "1b"
+        }
+      },
+      {
+        "char": "t",
+        "block": "minecraft:chain[axis\u003dy,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "靦",
+        "block": "doomsday_decoration:cornerventilationduct_2[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "酒",
+        "block": "doomsday_decoration:ventilationduct[axis\u003dx,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "突",
+        "block": "doomsday_decoration:ventilationduct[axis\u003dz,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "最",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "undead_revamp2:thegliter"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "0s",
+          "x": 188,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -34,
+          "z": -104,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "Ұ",
+        "block": "minecraft:polished_diorite"
+      },
+      {
+        "char": "h",
+        "block": "minecraft:gray_concrete"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:stone"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "aaaaaagaaaaaaaaf",
+      "aaaaagaaaaaaaaaf",
+      "aaaaagaaaaaaaaaf",
+      "aaaagaaaaaaaaaaf",
+      "aaaagaaaaaaaaaaf",
+      "aaagaaaaaaaaaaaf",
+      "aagaaaaaaaaaaaaf",
+      "agaaaaaaaaaaaaaf",
+      "gaaaaaaaaaaaaaaf",
+      "mm钉mm妥aaaaaaaaaf",
+      "mm钉mm妥aaaaaaaaaf",
+      "aaaaaaaaaaaaaaaf",
+      "aaaaaaaaaaaaaaaf",
+      "aaaaaaaaaaaaaaaf",
+      "aaaaaaaaaaaaaaaf",
+      "aaaataaaataaaaaf"
+    ],
+    [
+      "aaaaaagaaaaaaaad",
+      "aaaaagaaaaaaaaad",
+      "aaaaagaaaaaaaaad",
+      "aaaagaaaaaaaaaad",
+      "aaaagaaaaaaaaaad",
+      "aaagaaaaaaaaaaad",
+      "aagaaaaaaaaaaaad",
+      "agaaaaaaaaaaaaad",
+      "gaaaaaaaaaaaaaad",
+      "mma钉mm妥aaaaaaaad",
+      "mma钉mm妥aaaa靦酒酒酒d",
+      "aaaaaaaaaaa突aaad",
+      "aaaaaaaaaaa突aaad",
+      "aaaaaaaaaaa最aaad",
+      "aaaaaaaaaaa突aaad",
+      "aaaataaaata突aaad"
+    ],
+    [
+      "aaaaaagaaaaaaaad",
+      "aaaaagaaaaaaaaad",
+      "aaaaagaaaaaaaaad",
+      "aaaagaaaaaaaaaad",
+      "aaaagaaaaaaaaaad",
+      "aaagaaaaaaaaaaad",
+      "aagaaaaaaaaaaaad",
+      "agaaaaaaaaaaaaad",
+      "gaaaaaaaaaaaaaad",
+      "mmaa钉mm妥aaaaaaad",
+      "mmaa钉mm妥aaataaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaataaaatataaad"
+    ],
+    [
+      "aaaaaagaaaaaaaad",
+      "aaaaagaaaaaaaaad",
+      "aaaaagaaaaaaaaad",
+      "aaaagaaaaaaaaaad",
+      "aaaagaaaaaaaaaad",
+      "aaagaaaaaaaaaaad",
+      "aagaaaaaaaaaaaad",
+      "agaaaaaaaaaaaaad",
+      "gaaaaaaaaaaaaaad",
+      "mmaaa钉mm妥aaaaaad",
+      "mmaaa钉mm妥aataaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaataaaatataaad"
+    ],
+    [
+      "aaaaaagaaaaaaaad",
+      "aaaaagaaaaaaaaad",
+      "aaaaagaaaaaaaaad",
+      "aaaagaaaaaaaaaad",
+      "aaaagaaaaaaaaaad",
+      "aaagaaaaaaaaaaad",
+      "aagaaaaaaaaaaaad",
+      "agaaaaaaaaaaaaad",
+      "gaaaaaaaaaaaaaad",
+      "mmaaaa钉mm妥aaaaad",
+      "mmaaaa钉mm妥ataaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaad",
+      "aaaaaaaaaaaaaaaҰ",
+      "aaaataaaatataaad"
+    ],
+    [
+      "aaaaaagffffhdddd",
+      "aaaaagfffffhdddd",
+      "aaaaagffffhddddd",
+      "aaaagfffffhddddd",
+      "aaaagffffhdddddd",
+      "aaagfffffhdddddd",
+      "aagfffffhddddddd",
+      "agffffffhddddddd",
+      "gffffffhdddddddd",
+      "ffffffhddddddddd",
+      "fffffhdddddddddh",
+      "ffffhddddddddddh",
+      "ffffhdddddddddhb",
+      "ffhhdddddddddhdb",
+      "fhddddddddddhddb",
+      "hdddddddddddhddb"
+    ]
+  ]
+}

@@ -1,0 +1,556 @@
+[
+  {
+    "minlight": 3,
+    "hostile": true,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "hostile": true,
+    "dimension": "minecraft:overworld",
+    "mincount": 400,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "hostile": true,
+    "dimension": "lostcities:lostcity",
+    "mincount": 200,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mod": "spore",
+    "dimension": "minecraft:overworld",
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mod": "deadland",
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": "minecraft:pig",
+    "mincount": 20,
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:infected",
+      "zombie_extreme:parasite",
+      "undead_revamp2:the_moonflower"
+    ],
+    "maxdaycount": 0,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:runner",
+      "zombie_extreme:devestated",
+      "tacz_npcs:test_scav",
+      "tacz_npcs:scav",
+      "undead_revamp2:thehorrorsdecoys",
+      "undead_revamp2:thegliter",
+      "undead_revamp2:therod",
+      "undead_revamp2:axestrom",
+      "undead_revamp2:thesmoker"
+    ],
+    "maxdaycount": 10,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:crawler",
+      "zombie_extreme:infected_police",
+      "zombie_extreme:infected_hazmat",
+      "undead_revamp2:thesomnolence",
+      "undead_revamp2:theswarmer",
+      "undead_revamp2:thepregnant",
+      "undead_revamp2:thebidy",
+      "undead_revamp2:theskeeper"
+    ],
+    "maxdaycount": 20,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:military",
+      "zombie_extreme:inflated",
+      "zombie_extreme:divided",
+      "undead_revamp2:thehunter",
+      "undead_revamp2:thelurker",
+      "undead_revamp2:thespectre",
+      "undead_revamp2:sucker",
+      "undead_revamp2:crackleball",
+      "undead_revamp2:invisiimmortal",
+      "undead_revamp2:theimmortal"
+    ],
+    "maxdaycount": 30,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:infected_military",
+      "zombie_extreme:explosive_infected",
+      "tacz_npcs:scav_usec_pistol_armored",
+      "tacz_npcs:scav_usec_pistol",
+      "tacz_npcs:scav_usec",
+      "tacz_npcs:scav_usec_armored",
+      "undead_revamp2:thebeartamer",
+      "undead_revamp2:thewolf"
+    ],
+    "maxdaycount": 40,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:clicker",
+      "zombie_extreme:boomer",
+      "zombie_extreme:revived",
+      "tacz_npcs:terrorist_scav_pistol",
+      "tacz_npcs:terrorist_scav_pistol_armored",
+      "tacz_npcs:terrorist_scav",
+      "tacz_npcs:terrorist_no_armor",
+      "undead_revamp2:thespitter",
+      "undead_revamp2:invisiblebidy",
+      "undead_revamp2:thebidyupside",
+      "undead_revamp2:deadclogger",
+      "undead_revamp2:theordure",
+      "undead_revamp2:clogger",
+      "undead_revamp2:invisiclogger",
+      "undead_revamp2:bomber"
+    ],
+    "maxdaycount": 50,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:assasin_black_ops",
+      "zombie_extreme:chainsaw",
+      "zombie_extreme:infected_juggernaut",
+      "undead_revamp2:thebeartamer"
+    ],
+    "maxdaycount": 60,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:faceless",
+      "zombie_extreme:ram",
+      "undead_revamp2:slaveman"
+    ],
+    "maxdaycount": 70,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:fetus",
+      "zombie_extreme:night_hunter",
+      "zombie_extreme:goon",
+      "undead_revamp2:theheavy",
+      "undead_revamp2:thehorrors"
+    ],
+    "maxdaycount": 80,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "zombie_extreme:rat_king",
+      "zombie_extreme:demolisher",
+      "zombie_extreme:zero_patient"
+    ],
+    "maxdaycount": 90,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:inf_scientist",
+      "spore:inf_player",
+      "spore:inf_drowned",
+      "spore:inf_wanderer",
+      "spore:inf_evoker",
+      "spore:inf_vindicator",
+      "spore:inf_pillager",
+      "spore:inf_witch",
+      "spore:inf_villager",
+      "spore:inf_husk",
+      "spore:inf_human"
+    ],
+    "dimension": "lostcities:lostcity",
+    "maxdaycount": 60,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:proto",
+      "spore:reconstructor",
+      "spore:delusioner",
+      "spore:verva",
+      "spore:braurei",
+      "spore:usurper",
+      "spore:umarmed",
+      "spore:vigil",
+      "spore:mound",
+      "spore:gastgaber",
+      "spore:scamper",
+      "spore:claw",
+      "spore:illusion",
+      "spore:scent",
+      "spore:volatile",
+      "spore:brute",
+      "spore:stalker",
+      "spore:howler",
+      "spore:spitter",
+      "spore:slasher",
+      "spore:leaper",
+      "spore:busser",
+      "spore:braiomil",
+      "spore:griefer",
+      "spore:knight",
+      "spore:brot"
+    ],
+    "dimension": "lostcities:lostcity",
+    "maxdaycount": 70,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:wendigo",
+      "spore:inquisitor",
+      "spore:plagued"
+    ],
+    "dimension": "lostcities:lostcity",
+    "maxdaycount": 80,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:hindenburg",
+      "spore:gazenbreacher",
+      "spore:sieger",
+      "spore:howitzer"
+    ],
+    "dimension": "lostcities:lostcity",
+    "maxdaycount": 90,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "spore:proto"
+    ],
+    "mincount": 4,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "minspawndist": 1000,
+    "maxspawndist": 5000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 10,
+    "maxcount": 150
+  },
+  {
+    "minspawndist": 5000,
+    "maxspawndist": 10000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 20,
+    "maxcount": 155
+  },
+  {
+    "minspawndist": 10000,
+    "maxspawndist": 15000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 40,
+    "maxcount": 160
+  },
+  {
+    "minspawndist": 15000,
+    "maxspawndist": 20000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 60,
+    "maxcount": 165
+  },
+  {
+    "minspawndist": 20000,
+    "maxspawndist": 30000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 80,
+    "maxcount": 170
+  },
+  {
+    "minspawndist": 30000,
+    "maxspawndist": 50000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 100,
+    "maxcount": 175
+  },
+  {
+    "minspawndist": 50000,
+    "maxspawndist": 100000,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 120,
+    "maxcount": 180
+  },
+  {
+    "mintime": 12000,
+    "maxtime": 23999,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 80,
+    "maxcount": 200
+  },
+  {
+    "mintime": 0,
+    "maxtime": 11999,
+    "hostile": true,
+    "result": "deny",
+    "mincount": 40,
+    "maxcount": 200
+  },
+  {
+    "weather": "rain",
+    "hostile": true,
+    "result": "allow",
+    "mincount": 40,
+    "maxcount": 200
+  },
+  {
+    "incity": true,
+    "hostile": true,
+    "result": "allow",
+    "mincount": 20,
+    "maxcount": 200
+  },
+  {
+    "maxdaycount": 5,
+    "hostile": true,
+    "area": "spawn",
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "maxdaycount": 10,
+    "hostile": true,
+    "area": "hope",
+    "mincount": 20,
+    "mintime": 0,
+    "maxtime": 11999,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "maxdaycount": 20,
+    "hostile": true,
+    "area": "hope",
+    "mincount": 30,
+    "mintime": 0,
+    "maxtime": 11999,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "maxdaycount": 30,
+    "hostile": true,
+    "area": "hope",
+    "mincount": 40,
+    "mintime": 0,
+    "maxtime": 11999,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "maxdaycount": 40,
+    "hostile": true,
+    "area": "hope",
+    "mincount": 50,
+    "mintime": 0,
+    "maxtime": 11999,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "maxdaycount": 50,
+    "hostile": true,
+    "area": "hope",
+    "mincount": 50,
+    "mintime": 0,
+    "maxtime": 11999,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime",
+    "mob": "minecraft:zombie",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime",
+    "seesky": true,
+    "mob": "minecraft:zombie",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  },
+  {
+    "phase": "bosstime2",
+    "mob": "undead_revamp2:therod",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime2",
+    "seesky": true,
+    "mob": "undead_revamp2:therod",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  },
+  {
+    "phase": "bosstime3",
+    "mob": "zombie_extreme:inflated",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime3",
+    "seesky": true,
+    "mob": "zombie_extreme:inflated",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  },
+  {
+    "phase": "bosstime4",
+    "mob": "undead_revamp2:thewolf",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime4",
+    "seesky": true,
+    "mob": "undead_revamp2:thewolf",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  },
+  {
+    "phase": "bosstime5",
+    "mob": "undead_revamp2:clogger",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime5",
+    "seesky": true,
+    "mob": "undead_revamp2:clogger",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  },
+  {
+    "phase": "bosstime6",
+    "mob": "zombie_extreme:chainsaw",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime6",
+    "seesky": true,
+    "mob": "zombie_extreme:chainsaw",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  },
+  {
+    "phase": "bosstime7",
+    "mob": "spore:brot",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime7",
+    "seesky": true,
+    "mob": "spore:brot",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  },
+  {
+    "phase": "bosstime8",
+    "mob": "undead_revamp2:theheavy",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime8",
+    "seesky": true,
+    "mob": "undead_revamp2:theheavy",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  },
+  {
+    "phase": "bosstime9",
+    "mob": "spore:howitzer",
+    "mincount": 2,
+    "when": "onjoin",
+    "result": "deny"
+  },
+  {
+    "phase": "bosstime9",
+    "seesky": true,
+    "mob": "spore:howitzer",
+    "when": "onjoin",
+    "result": "allow",
+    "healthmultiply": 50,
+    "damagemultiply": 5,
+    "speedmultiply": 2
+  }
+]

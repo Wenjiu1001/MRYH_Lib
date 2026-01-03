@@ -1,0 +1,562 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "e",
+        "block": "create:framed_glass_trapdoor[facing\u003dnorth,half\u003dtop,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "c",
+        "block": "create:framed_glass"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:cyan_terracotta"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "l",
+        "block": "minecraft:smooth_quartz"
+      },
+      {
+        "char": "洒",
+        "block": "doomsday_decoration:guardrail[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "蛇",
+        "block": "doomsday_decoration:shelf[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "匆",
+        "block": "doomsday_decoration:shelf_3[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 20,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -47,
+          "Items": [],
+          "z": 14,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "雾",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "忠",
+        "block": "refurbished_furniture:white_toilet[facing\u003deast]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 26,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -28,
+          "z": 16,
+          "id": "refurbished_furniture:toilet"
+        }
+      },
+      {
+        "char": "玻",
+        "block": "minecraft:dark_oak_door[facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "庙",
+        "block": "doomsday_decoration:cart_2[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "骚",
+        "block": "refurbished_furniture:white_basin[facing\u003deast]",
+        "tag": {
+          "FluidTank": {
+            "FluidTank": {
+              "Amount": 0,
+              "FluidName": "minecraft:empty"
+            }
+          },
+          "x": 25,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 2,
+          "z": 15,
+          "id": "refurbished_furniture:basin"
+        }
+      },
+      {
+        "char": "ӌ",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "滴",
+        "block": "doomsday_decoration:carton_3[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 28,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 77,
+          "Items": [],
+          "z": 15,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "尸",
+        "block": "doomsday_decoration:carton[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 20,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -45,
+          "Items": [],
+          "z": 14,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "咪",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "弊",
+        "block": "minecraft:dark_oak_door[facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "系",
+        "block": "doomsday_decoration:carton[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 26,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -57,
+          "Items": [],
+          "z": 18,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "点",
+        "block": "doomsday_decoration:roundlamps[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "黄",
+        "block": "minecraft:white_wall_banner[facing\u003dwest]",
+        "tag": {
+          "x": 24,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 129,
+          "z": 16,
+          "id": "minecraft:banner",
+          "Patterns": []
+        }
+      },
+      {
+        "char": "袭",
+        "block": "doomsday_decoration:carton_3[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 18,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -45,
+          "Items": [],
+          "z": 15,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "果",
+        "block": "doomsday_decoration:pottedplant[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "倾",
+        "block": "doomsday_decoration:officedrawers_1[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 37,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 2,
+          "Items": [],
+          "z": 4,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "牵",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dnorth,left\u003dtrue,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 31,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 2,
+          "Items": [],
+          "z": 4,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "岂",
+        "block": "refurbished_furniture:oak_drawer[facing\u003dnorth,left\u003dfalse,open\u003dfalse,right\u003dtrue]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 20,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 92,
+          "Items": [],
+          "z": 11,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "令",
+        "block": "doomsday_decoration:officedrawers_1[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 18,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 77,
+          "Items": [],
+          "z": 28,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "深",
+        "block": "minecraft:birch_door[facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "息",
+        "block": "doomsday_decoration:officedrawers_2[facing\u003deast,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 18,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 17,
+          "Items": [],
+          "z": 7,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "Ӌ",
+        "block": "refurbished_furniture:white_kitchen_drawer[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 34,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 67,
+          "Items": [],
+          "z": 25,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "ӑ",
+        "block": "refurbished_furniture:white_kitchen_cabinetry[facing\u003dwest,shape\u003ddefault]"
+      },
+      {
+        "char": "Ӎ",
+        "block": "refurbished_furniture:white_kitchen_cabinetry[facing\u003deast,shape\u003ddefault]"
+      },
+      {
+        "char": "k",
+        "block": "doomsday_decoration:office_chair[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "m",
+        "block": "doomsday_decoration:office_chair[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ж",
+        "block": "refurbished_furniture:white_kitchen_drawer[facing\u003dwest,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 35,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 77,
+          "Items": [],
+          "z": 26,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "顶",
+        "block": "refurbished_furniture:oak_table[east\u003dtrue,north\u003dfalse,south\u003dtrue,west\u003dfalse]"
+      },
+      {
+        "char": "银",
+        "block": "refurbished_furniture:oak_table[east\u003dfalse,north\u003dfalse,south\u003dtrue,west\u003dtrue]"
+      },
+      {
+        "char": "尼",
+        "block": "refurbished_furniture:oak_table[east\u003dtrue,north\u003dtrue,south\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "玉",
+        "block": "refurbished_furniture:oak_table[east\u003dfalse,north\u003dtrue,south\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "h",
+        "block": "doomsday_decoration:ladder_1[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "o",
+        "block": "doomsday_decoration:office_chair[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "陵",
+        "block": "doomsday_decoration:trashcan_3[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 18,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -13,
+          "Items": [],
+          "z": 14,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "锐",
+        "block": "doomsday_decoration:trashcan_2[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 19,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": 2,
+          "Items": [],
+          "z": 14,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "愉",
+        "block": "minecraft:dark_oak_door[facing\u003dwest,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "嫌",
+        "block": "doomsday_decoration:fire_extinguisher[facing\u003deast,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "ee  ee  ee  ee  ",
+      "cccccccccccccccc",
+      "cdbbdbbbdaaadaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "cdaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "cdbbbbbbdddddbbb",
+      "cbbbbbbbdldldbbb",
+      "cbbbbbbbdldldbbb"
+    ],
+    [
+      "                ",
+      "                ",
+      "  ee  ee  ee  ee",
+      "cccccccccccccccc",
+      "cdaadaaadaaadaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "cdaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "cdbbb洒洒洒ddddd洒洒洒",
+      "c蛇a匆baaa雾忠da玻aaa",
+      "caa庙baaa骚ӌd滴daaa"
+    ],
+    [
+      "                ",
+      "                ",
+      "  ee  ee  ee  ee",
+      "cccccccccccccccc",
+      "cdaadaaadaaadaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "cdaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "cdbbbaaadddddaaa",
+      "caa尸baaa咪ada弊aaa",
+      "c系aabaaaaӌdadaaa"
+    ],
+    [
+      "                ",
+      "                ",
+      "  ee  ee  ee  ee",
+      "cccccccccccccccc",
+      "cdaadaaadaaadaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "cdaa点aaa点aaa点aaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaaaaaaaa",
+      "cdbbbaaadddddaaa",
+      "caa尸baa黄ӌadadaaa",
+      "c袭aaba点黄ӌadadaaa"
+    ],
+    [
+      "                ",
+      "                ",
+      "ee  ee  ee  ee  ",
+      "cccccccccccccccc",
+      "cdbbdbbbdbbbdbbb",
+      "cbbbbbbbbbbbbbbb",
+      "cbbbbbbbbbbbbbbb",
+      "cbbbbbbbbbbbbbbb",
+      "cdbbbbbbbbbbbbbb",
+      "cbbbbbbbbbbbbbbb",
+      "cbbbbbbbbbbbbbbb",
+      "cbbbbbbbbbbbbbbb",
+      "cbbbbbbbbbbbbbbb",
+      "cdbbbbbbdddddbbb",
+      "cbbbbbbbdbdldbbb",
+      "cbbbbbbbdbdldbbb"
+    ],
+    [
+      "                ",
+      "                ",
+      "ee  ee  ee  ee  ",
+      "cccccccccccccccc",
+      "cda果daaada果倾d果牵岂",
+      "c令aabaaaaaaaaaaa",
+      "c令aa深aaaaaaaaaaa",
+      "c息aabbaaӋӑaaaӍӑa",
+      "cdaaabakӋӑmakӋЖm",
+      "ck顶银mbaaӍЖaaaӋЖa",
+      "ck尼玉mbcccccccccc",
+      "ca牵岂abhhhhhhhhhh",
+      "caaoabaaaaaaaaaa",
+      "cdbbbbaadddddaaa",
+      "c陵锐aaaaa雾忠da愉aaa",
+      "caaaaaaa骚ӌd滴d嫌aa"
+    ]
+  ]
+}

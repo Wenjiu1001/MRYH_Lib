@@ -1,0 +1,136 @@
+{
+  "profession": "car:gas_station_attendant",
+  "removeOtherTrades": true,
+  "maxTrades": 2,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "car:canola",
+        "amount": 20,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 16,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "car:gas_station_attendant_money_for_canola"
+    },
+    {
+      "offer": {
+        "itemKey": "car:asphalt",
+        "amount": 4,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 16,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 16,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "car:gas_station_attendant_asphalt_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "car:painter_yellow",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 8,
+        "priceModifier": 0
+      },
+      "tradeExp": 3,
+      "maxUses": 8,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "car:gas_station_attendant_painter_yellow_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "car:wrench",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 16,
+        "priceModifier": 0
+      },
+      "tradeExp": 6,
+      "maxUses": 3,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "car:gas_station_attendant_wrench_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "car:canister",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 18,
+        "priceModifier": 0
+      },
+      "tradeExp": 8,
+      "maxUses": 3,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "car:gas_station_attendant_canister_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "car:repair_kit",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 24,
+        "priceModifier": 0
+      },
+      "tradeExp": 8,
+      "maxUses": 3,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "car:gas_station_attendant_repair_kit_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "car:battery",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 32,
+        "priceModifier": 0
+      },
+      "tradeExp": 12,
+      "maxUses": 3,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "car:gas_station_attendant_battery_for_money"
+    }
+  ]
+}

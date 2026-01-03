@@ -1,0 +1,413 @@
+{
+  "profession": "spacecatcustomprofessions:panzerdivision",
+  "removeOtherTrades": true,
+  "maxTrades": 2,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:plastic",
+        "amount": 15,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 16,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "spacecatcustomprofessions:panzerdivision_money_for_plastic"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:iron_ingot",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 3,
+        "priceModifier": 0
+      },
+      "tradeExp": 1,
+      "maxUses": 12,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "spacecatcustomprofessions:panzerdivision_iron_ingot_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:armorplate",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 10,
+        "priceModifier": 0
+      },
+      "tradeExp": 1,
+      "maxUses": 12,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "spacecatcustomprofessions:panzerdivision_armorplate_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:polyesterthread",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 5,
+        "priceModifier": 0
+      },
+      "tradeExp": 1,
+      "maxUses": 12,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "spacecatcustomprofessions:panzerdivision_polyesterthread_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:turtle_helmet",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 6,
+        "priceModifier": 0
+      },
+      "tradeExp": 1,
+      "maxUses": 5,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "spacecatcustomprofessions:panzerdivision_turtle_helmet_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:kevlarthread",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 4,
+        "priceModifier": 0
+      },
+      "tradeExp": 10,
+      "maxUses": 6,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "spacecatcustomprofessions:panzerdivision_kevlarthread_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:diamond_chestplate",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 5,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "spacecatcustomprofessions:panzerdivision_diamond_chestplate_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:diamond_leggings",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 5,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "spacecatcustomprofessions:panzerdivision_diamond_leggings_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "create:netherite_diving_helmet",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "tradeExp": 20,
+      "maxUses": 4,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "spacecatcustomprofessions:panzerdivision_netherite_diving_helmet_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "create:netherite_backtank",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 3,
+        "priceModifier": 0
+      },
+      "tradeExp": 20,
+      "maxUses": 4,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "spacecatcustomprofessions:panzerdivision_netherite_backtank_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:netherite_leggings",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 3,
+        "priceModifier": 0
+      },
+      "tradeExp": 20,
+      "maxUses": 4,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "spacecatcustomprofessions:panzerdivision_netherite_leggings_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "create:netherite_diving_boots",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "tradeExp": 20,
+      "maxUses": 4,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "spacecatcustomprofessions:panzerdivision_netherite_diving_boots_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "artifacts:pocket_piston",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 20,
+      "maxUses": 1,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "spacecatcustomprofessions:panzerdivision_pocket_piston_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:civilian_body_vest_chestplate",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0,Enchantments:[{id:\"minecraft:protection\",lvl:2s}]}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 4,
+        "priceModifier": 0
+      },
+      "tradeExp": 15,
+      "maxUses": 3,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "spacecatcustomprofessions:panzerdivision_civilian_body_vest_chestplate_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:bulletproof_vest_chestplate",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0,Enchantments:[{id:\"spore:unwavering_nature\",lvl:1s}]}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 5,
+        "priceModifier": 0
+      },
+      "tradeExp": 15,
+      "maxUses": 3,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "spacecatcustomprofessions:panzerdivision_bulletproof_vest_chestplate_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:diamond",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 5,
+        "priceModifier": 0
+      },
+      "tradeExp": 7,
+      "maxUses": 10,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "spacecatcustomprofessions:panzerdivision_diamond_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "apocalypsenow:military_bulletprooft_vest_chestplate",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0,Enchantments:[{id:\"minecraft:projectile_protection\",lvl:4s},{id:\"minecraft:respiration\",lvl:2s}]}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money_block",
+        "amount": 5,
+        "priceModifier": 0
+      },
+      "tradeExp": 30,
+      "maxUses": 3,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "spacecatcustomprofessions:panzerdivision_military_bulletprooft_vest_chestplate_for_money_block"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:netherite_upgrade_smithing_template",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 23,
+        "priceModifier": 0
+      },
+      "tradeExp": 30,
+      "maxUses": 3,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "spacecatcustomprofessions:panzerdivision_netherite_upgrade_smithing_template_for_money"
+    },
+    {
+      "offer": {
+        "itemKey": "undead_revamp2:bostroxset_helmet",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 20,
+        "priceModifier": 0
+      },
+      "additionalRequest": {
+        "itemKey": "undead_revamp2:bostroxingot",
+        "amount": 3,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 2,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "spacecatcustomprofessions:panzerdivision_bostroxset_helmet_for_money_and_bostroxingot"
+    },
+    {
+      "offer": {
+        "itemKey": "undead_revamp2:bostroxset_boots",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 20,
+        "priceModifier": 0
+      },
+      "additionalRequest": {
+        "itemKey": "undead_revamp2:bostroxingot",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 2,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "spacecatcustomprofessions:panzerdivision_bostroxset_boots_for_money_and_bostroxingot"
+    },
+    {
+      "offer": {
+        "itemKey": "undead_revamp2:bostroxset_chestplate",
+        "amount": 1,
+        "priceModifier": 0,
+        "advancedNBTData": "{Damage:0}"
+      },
+      "request": {
+        "itemKey": "apocalypsenow:money",
+        "amount": 20,
+        "priceModifier": 0
+      },
+      "additionalRequest": {
+        "itemKey": "undead_revamp2:bostroxingot",
+        "amount": 5,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 2,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "spacecatcustomprofessions:panzerdivision_bostroxset_chestplate_for_money_and_bostroxingot"
+    }
+  ]
+}

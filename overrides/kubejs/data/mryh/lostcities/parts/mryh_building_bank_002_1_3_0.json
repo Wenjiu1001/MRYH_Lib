@@ -1,0 +1,283 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:light_gray_concrete"
+      },
+      {
+        "char": "战",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {
+              "id": "apocalypsenow:walker_25"
+            }
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "551s",
+          "x": 352,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": 21,
+          "z": -381,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "欲",
+        "loot": "mryh:chest_loot_bank",
+        "block": "apocalypsenow:safe[facing\u003deast]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 344,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -58,
+          "Items": [],
+          "z": -351,
+          "id": "apocalypsenow:safe"
+        }
+      },
+      {
+        "char": "忆",
+        "block": "doomsday_decoration:officedrawers_1[facing\u003dnorth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 347,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -52,
+          "Items": [],
+          "z": -350,
+          "id": "doomsday_addon:container"
+        }
+      },
+      {
+        "char": "x",
+        "block": "immersiveengineering:sheetmetal_iron"
+      },
+      {
+        "char": "l",
+        "block": "doomsday_decoration:ladder_1[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "i",
+        "block": "create:framed_glass_trapdoor[facing\u003deast,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "洲",
+        "block": "create:framed_glass_door[facing\u003deast,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": 355,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -52,
+          "z": -345,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "乖",
+        "block": "doomsday_decoration:door_2[facing\u003dwest,half\u003dlower,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "厌",
+        "block": "create:framed_glass_door[facing\u003deast,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]",
+        "tag": {
+          "x": 339,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -58,
+          "z": -345,
+          "id": "create:sliding_door"
+        }
+      },
+      {
+        "char": "q",
+        "block": "minecraft:lime_terracotta"
+      },
+      {
+        "char": "耶",
+        "block": "minecraft:smooth_quartz_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "疯",
+        "block": "doomsday_decoration:door_2[facing\u003dwest,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "晓",
+        "block": "create:framed_glass_door[facing\u003deast,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "丢",
+        "block": "doomsday_decoration:door_2[facing\u003dwest,half\u003dupper,hinge\u003dleft,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "赢",
+        "block": "create:framed_glass_door[facing\u003deast,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse,visible\u003dtrue]"
+      },
+      {
+        "char": "警",
+        "block": "minecraft:iron_block"
+      },
+      {
+        "char": "t",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "p",
+        "block": "minecraft:smooth_quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbccccbbb",
+      "bbbbbbbbbbbbcbbb",
+      "bbbbbbbbbbbbcbbb",
+      "bbbbbbbbbbbbcbbb",
+      "bbbbbbbbcccccbbb",
+      "bbbbbbbbbbbbbbcc",
+      "bbbbbbbbbbbbbbcb",
+      "bbbbbbbbbbbbbbcc",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "战bbaaabb欲aaaaaaa",
+      "abbaaabb欲aaaaaaa",
+      "忆bbaaabbxaaaaaaa",
+      "bbbbbbbbxaaaaaaa",
+      "bbbbbbbbxaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "aa 洲aaaaaaaaaaaa",
+      "aa乖厌aaaaaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "qqqqqqqqqxxqqqqq",
+      "cccccccccxxccccc",
+      "耶aaaaaaaaaaaaaaa",
+      "耶aaaaaaaaaaaaaaa",
+      "耶aaaaaaaaaaaaaaa",
+      "cccccccccccccccc",
+      "cccccccccccccccc"
+    ],
+    [
+      "abbaaabb欲aaaaaaa",
+      "abbaaabbxaaaaaaa",
+      "abbaaabbxaaaaaaa",
+      "bbbbbbbb欲aaaaaaa",
+      "bbbbbbbb欲aaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "aa疯晓aaaaaaaaaaaa",
+      "aa丢赢aaaaaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "qqqqqqqqx警警xqqqq",
+      "ccccccccxxxxcccc",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "cccccccccccccccc",
+      "cccccccccccccccc"
+    ],
+    [
+      "abbaaabbaaaaaaaa",
+      "abbaaabbaaaaaaaa",
+      "abbaaabbaaaaaaaa",
+      "bbbbbbbbaaaaaaaa",
+      "bbbbbbbbaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "bbbbbbbbx警警xbbbb",
+      "bbbbbbbbxxxxbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "abbaaabbaaaaaaaa",
+      "abbaaabbaaaaaaaa",
+      "abbaaabbaaaaaaaa",
+      "bbbbbbbbaaaaaaaa",
+      "bbbbbbbbaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "aaliaaaaaaaaaaaa",
+      "bbbbbbbbbxxbbbbb",
+      "bbbbbbbbbxxbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ],
+    [
+      "abbaaabbaataaaaa",
+      "abbaaabbaataaaaa",
+      "abbaaabbaaaaaaaa",
+      "bbbbbbbbpppppppp",
+      "bbbbbbbbpppppppp",
+      "aaliaaaaaaaaaaaa",
+      "aaliataaaataaaaa",
+      "aaliataaaataaaaa",
+      "aaliaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "bbbbbbbbbbbbbbbb",
+      "bbbbbbbbbbbbbbbb"
+    ]
+  ]
+}

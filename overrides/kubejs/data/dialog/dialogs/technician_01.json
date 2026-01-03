@@ -1,0 +1,95 @@
+{
+  "id": "technician_01",
+  "title": "technician_01",
+  "description": "A simple dialog",
+  "start": "start",
+  "entries": [
+    {
+      "id": "start",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list02.1"
+      },
+      "next": "001"
+    },
+    {
+      "id": "001",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list02.2"
+      },
+      "next": "002"
+    },
+    {
+      "id": "002",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list02.3"
+      },
+      "next": "003"
+    },
+    {
+      "id": "003",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list02.4"
+      },
+      "next": "004"
+    },
+    {
+      "id": "004",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list02.5"
+      },
+      "next": "005"
+    },
+    {
+      "id": "005",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list02.6"
+      },
+      "next": "006"
+    },
+    {
+      "id": "006",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list02.7"
+      },
+      "next": "end"
+    },
+    {
+      "id": "end",
+      "speaker": {
+        "translate": "mryh.dialog.technician.speaker.system",
+        "color": "red"
+      },
+      "text": {
+        "translate": "mryh.dialog.technician.entry.list02.8"
+      }
+    }
+  ]
+}

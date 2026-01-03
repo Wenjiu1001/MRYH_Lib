@@ -1,0 +1,495 @@
+{
+  "style": "desert",
+  "inherit": "citystyle_config",
+  "buildingsettings": {
+    "maxfloors": 35,
+    "maxcellars": 25,
+    "buildingchance": 0.4
+  },
+  "streetblocks": {
+    "border": "y",
+    "wall": "w",
+    "street": "S",
+    "streetbase": "b",
+    "streetvariant": "B",
+    "parts": {
+      "all": [
+        "mryh:mryh_town_street_all"
+      ],
+      "t": [
+        "mryh:mryh_town_street_t"
+      ],
+      "straight": [
+        "mryh:mryh_town_street_straight"
+      ],
+      "bend": [
+        "mryh:mryh_town_street_bend"
+      ],
+      "end": [
+        "mryh:mryh_town_street_end"
+      ],
+      "none": [
+        "mryh:mryh_town_street_none"
+      ],
+      "full": [
+        "mryh:mryh_town_street_full"
+      ]
+    }
+  },
+  "parkblocks": {
+    "elevation": "x"
+  },
+  "corridorblocks": {
+    "roof": "~",
+    "glass": "~"
+  },
+  "railblocks": {
+    "railmain": "~"
+  },
+  "sphereblocks": {
+    "glass": "Z",
+    "border": "9",
+    "inner": "b"
+  },
+  "selectors": {
+    "buildings": [
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_01_east_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_01_east_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_01_north_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_01_north_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_01_south_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_01_south_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_01_west_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_01_west_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_02_east_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_02_east_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_02_north_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_02_north_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_02_south_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_02_south_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_02_west_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_02_west_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_03_east_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_03_east_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_03_north_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_03_north_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_03_south_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_03_south_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_03_west_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_03_west_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_04_east_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_04_east_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_04_north_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_04_north_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_04_south_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_04_south_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_04_west_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_04_west_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_07_east_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_07_east_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_07_north_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_07_north_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_07_south_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_07_south_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_07_west_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_07_west_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_08_east_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_08_east_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_08_north_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_08_north_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_08_south_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_08_south_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_08_west_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_08_west_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_09_east_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_09_east_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_09_north_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_09_north_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_09_south_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_09_south_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_09_west_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_09_west_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_10_east_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_10_east_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_10_north_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_10_north_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_10_south_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_10_south_break_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_10_west_all_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_10_west_break_0_0"
+      }
+    ],
+    "multibuildings": [
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_05_east_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_05_north_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_05_north_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_05_south_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_05_south_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_05_west_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_05_west_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_06_east_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_06_east_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_06_north_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_06_north_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_06_south_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_06_south_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_06_west_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_06_west_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_11_east_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_11_east_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_11_north_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_11_north_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_11_south_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_11_south_break"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_11_west_all"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:mryh_building_township_dn_11_west_break"
+      }
+    ],
+    "bridges": [
+      {
+        "factor": 0.5,
+        "value": "bridge_open"
+      },
+      {
+        "factor": 0.5,
+        "value": "bridge_covered"
+      }
+    ],
+    "fronts": [],
+    "stairs": [
+      {
+        "factor": 0.01,
+        "value": "mryh:stair"
+      }
+    ],
+    "fountains": [
+      {
+        "factor": 10,
+        "value": "mryh:park_5_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_8_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_11_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_12_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_14_0_0_0"
+      }
+    ],
+    "parks": [
+      {
+        "factor": 10,
+        "value": "mryh:park_1_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_2_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_3_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_4_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_6_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_7_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_9_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_10_0_0_0"
+      },
+      {
+        "factor": 10,
+        "value": "mryh:park_13_0_0_0"
+      }
+    ],
+    "raildungeons": [
+      {
+        "factor": 1.0,
+        "value": "rail_dungeon1"
+      },
+      {
+        "factor": 1.0,
+        "value": "rail_dungeon2"
+      }
+    ]
+  }
+}

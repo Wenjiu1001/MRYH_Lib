@@ -1,0 +1,220 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "c",
+        "block": "minecraft:blue_stained_glass"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "n",
+        "block": "minecraft:sea_lantern"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:gray_terracotta"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:polished_andesite"
+      },
+      {
+        "char": "活",
+        "block": "minecraft:quartz_stairs[facing\u003dnorth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "j",
+        "block": "minecraft:quartz_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "走",
+        "block": "minecraft:quartz_stairs[facing\u003dwest,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "般",
+        "block": "minecraft:iron_door[facing\u003dsouth,half\u003dlower,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "研",
+        "block": "minecraft:white_stained_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "改",
+        "block": "minecraft:stone_button[face\u003dwall,facing\u003dnorth,powered\u003dfalse]"
+      },
+      {
+        "char": "海",
+        "block": "minecraft:iron_door[facing\u003dsouth,half\u003dupper,hinge\u003dright,open\u003dfalse,powered\u003dfalse]"
+      },
+      {
+        "char": "独",
+        "block": "minecraft:stone_button[face\u003dwall,facing\u003dsouth,powered\u003dfalse]"
+      },
+      {
+        "char": "ӧ",
+        "mob": "mryh:mryh_easymobs",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "592s",
+          "x": -206,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -117,
+          "z": 562,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "ҍ",
+        "block": "minecraft:daylight_detector[inverted\u003dfalse,power\u003d14]",
+        "tag": {
+          "x": -204,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -62,
+          "z": 588,
+          "id": "minecraft:daylight_detector"
+        }
+      },
+      {
+        "char": "照",
+        "block": "minecraft:iron_trapdoor[facing\u003dnorth,half\u003dbottom,open\u003dfalse,powered\u003dfalse,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "caanaaaanaaaanaa",
+      "caaaaaaaaaaaaaaa",
+      "caaaaaaaaabbabbi",
+      "caaaaaaaaabaaabi",
+      "caaaaaaaaab b活bi",
+      "caanaaaanab b bi",
+      "caaaaaaaaab   bi",
+      "caaaaaaaaabbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "baaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "caanaaaanaaaanaa",
+      "caaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "baaaaaaaaaaaaaaa",
+      "jbaccabacccccccc"
+    ],
+    [
+      "aaanaaaanaaaanaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaabbabbi",
+      "aaaaaaaaaaba走 bi",
+      "aaaaaaaaaabab bi",
+      "aaanaaaanab b bi",
+      "aaaaaaaaaab   bi",
+      "aaaaaaaaaabbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaanaaaanaaaanaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      " jjjjjjjjjjjjjjj",
+      " jjjjjjjjjjj jjj",
+      " jjjjjjjjjbb般bbb",
+      " jjjjjjjjjb   bb",
+      " jjjjjjjjjb研b bb",
+      " jjjjjjjjjb b bb",
+      " jjjjjjjjjb   bb",
+      " jjjjjjjjjbbbbbb",
+      " jjjjjjjjjjjjjjj",
+      " jjjjjjjjjjjjjjj",
+      " jjjaaaaaaajjjjj",
+      " jjjaaaaaaajjjjj",
+      " jjjaaaaaaajjjjj",
+      " jjjjjjjjjjjjjjj",
+      " jjjjjjjjjjjjjjj",
+      "                "
+    ],
+    [
+      "                ",
+      "           改    ",
+      "          bb海bbb",
+      "          b独  bb",
+      "          b n bb",
+      "          b b bb",
+      "          bӧ  bb",
+      "          bbbbbb",
+      "                ",
+      "                ",
+      "    ҍҍҍҍҍҍҍ     ",
+      "    ҍҍҍҍҍҍҍ     ",
+      "    ҍҍҍҍҍҍҍ     ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "          jjjjjj",
+      "          jjjjjj",
+      "          jaaajj",
+      "          jaaajj",
+      "          jaaajj",
+      "          jjjjjj",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ],
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "            照   ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "xsize": 16,
+  "zsize": 16,
+  "palette": {
+    "palette": [
+      {
+        "char": " ",
+        "block": "minecraft:air"
+      },
+      {
+        "char": "i",
+        "block": "minecraft:grass_block[snowy\u003dfalse]"
+      },
+      {
+        "char": "b",
+        "block": "minecraft:white_concrete"
+      },
+      {
+        "char": "d",
+        "block": "minecraft:quartz_block"
+      },
+      {
+        "char": "Ϣ",
+        "block": "minecraft:quartz_slab[type\u003dbottom,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϟ",
+        "block": "minecraft:quartz_stairs[facing\u003dsouth,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "h",
+        "block": "biomesoplenty:flesh"
+      },
+      {
+        "char": "Ѫ",
+        "block": "minecraft:quartz_stairs[facing\u003deast,half\u003dbottom,shape\u003dstraight,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϟ",
+        "block": "biomesoplenty:porous_flesh"
+      },
+      {
+        "char": "a",
+        "block": "minecraft:structure_void"
+      },
+      {
+        "char": "Η",
+        "block": "minecraft:spawner",
+        "tag": {
+          "MaxNearbyEntities": "6s",
+          "RequiredPlayerRange": "16s",
+          "SpawnCount": "4s",
+          "SpawnData": {
+            "entity": {}
+          },
+          "MaxSpawnDelay": "800s",
+          "Delay": "187s",
+          "x": 71,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "z": 106,
+          "id": "minecraft:mob_spawner",
+          "SpawnRange": "4s",
+          "MinSpawnDelay": "200s",
+          "SpawnPotentials": []
+        }
+      },
+      {
+        "char": "Ϙ",
+        "loot": "mryh:chest_loot_mall",
+        "block": "refurbished_furniture:oak_crate[open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 35,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -58,
+          "Items": [],
+          "z": 124,
+          "id": "refurbished_furniture:crate"
+        }
+      },
+      {
+        "char": "年",
+        "block": "refurbished_furniture:birch_kitchen_cabinetry[facing\u003deast,shape\u003ddefault]"
+      },
+      {
+        "char": "哪",
+        "block": "minecraft:ochre_froglight[axis\u003dy]"
+      },
+      {
+        "char": "敢",
+        "loot": "mryh:chest_loot_public_kitchen",
+        "block": "zombie_extreme:vending_machine[facing\u003dnorth]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 36,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 113,
+          "id": "zombie_extreme:vending_machine"
+        }
+      },
+      {
+        "char": "e",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "Ϝ",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dfalse,south\u003dfalse,waterlogged\u003dfalse,west\u003dtrue]"
+      },
+      {
+        "char": "大",
+        "block": "doomsday_decoration:glassshards[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϛ",
+        "block": "minecraft:composter[level\u003d0]"
+      },
+      {
+        "char": "Θ",
+        "block": "supplementaries:ash[layers\u003d1]"
+      },
+      {
+        "char": "Ι",
+        "block": "minecraft:bookshelf"
+      },
+      {
+        "char": "ӑ",
+        "block": "refurbished_furniture:birch_kitchen_cabinetry[facing\u003dwest,shape\u003ddefault]"
+      },
+      {
+        "char": "ӌ",
+        "block": "refurbished_furniture:birch_chair[facing\u003dwest,tucked\u003dfalse]"
+      },
+      {
+        "char": "ѿ",
+        "loot": "mryh:chest_loot_mall",
+        "block": "refurbished_furniture:birch_kitchen_drawer[facing\u003deast,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 39,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 119,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "ҳ",
+        "block": "doomsday_decoration:blood[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "云",
+        "block": "doomsday_decoration:bookpile[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "相",
+        "loot": "mryh:chest_loot_mall",
+        "block": "refurbished_furniture:birch_drawer[facing\u003dwest,left\u003dfalse,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 45,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 119,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "舍",
+        "block": "doomsday_decoration:woodenpallets[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "我",
+        "block": "supplementaries:ash[layers\u003d2]"
+      },
+      {
+        "char": "制",
+        "block": "supplementaries:ash[layers\u003d5]"
+      },
+      {
+        "char": "法",
+        "block": "doomsday_decoration:redbrick[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "选",
+        "block": "doomsday_decoration:hollowbrick[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "顺",
+        "block": "supplementaries:ash[layers\u003d8]"
+      },
+      {
+        "char": "设",
+        "loot": "mryh:chest_loot_mall",
+        "block": "refurbished_furniture:birch_drawer[facing\u003deast,left\u003dfalse,open\u003dfalse,right\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 47,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "1b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 118,
+          "id": "refurbished_furniture:drawer"
+        }
+      },
+      {
+        "char": "候",
+        "block": "doomsday_decoration:blood[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "才",
+        "block": "biomesoplenty:pus_bubble"
+      },
+      {
+        "char": "麽",
+        "block": "supplementaries:ash[layers\u003d3]"
+      },
+      {
+        "char": "区",
+        "block": "supplementaries:ash[layers\u003d4]"
+      },
+      {
+        "char": "白",
+        "block": "zombie_extreme:shelf[facing\u003deast]"
+      },
+      {
+        "char": "抓",
+        "loot": "mryh:chest_loot_mall",
+        "block": "apocalypsenow:iron_locker[facing\u003dsouth,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 38,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 121,
+          "id": "apocalypsenow:iron_locker"
+        }
+      },
+      {
+        "char": "问",
+        "block": "biomesoplenty:eyebulb[half\u003dlower]"
+      },
+      {
+        "char": "Ӕ",
+        "block": "biomesoplenty:hair"
+      },
+      {
+        "char": "带",
+        "loot": "mryh:chest_loot_mall",
+        "block": "apocalypsenow:iron_locker[facing\u003dwest,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 40,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 124,
+          "id": "apocalypsenow:iron_locker"
+        }
+      },
+      {
+        "char": "章",
+        "block": "refurbished_furniture:oak_chair[facing\u003deast,tucked\u003dfalse]"
+      },
+      {
+        "char": "ү",
+        "loot": "mryh:chest_loot_mall",
+        "block": "refurbished_furniture:birch_kitchen_drawer[facing\u003dsouth,open\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 43,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Items": [],
+          "z": 124,
+          "id": "refurbished_furniture:kitchen_drawer"
+        }
+      },
+      {
+        "char": "ӕ",
+        "block": "refurbished_furniture:birch_kitchen_cabinetry[facing\u003dsouth,shape\u003ddefault]"
+      },
+      {
+        "char": "棒",
+        "block": "doomsday_decoration:sign[facing\u003dnorth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "y",
+        "block": "minecraft:flowering_azalea_leaves[distance\u003d7,persistent\u003dtrue,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "流",
+        "block": "doomsday_decoration:bookpile_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "应",
+        "block": "doomsday_decoration:dummymodel[facing\u003dwest]"
+      },
+      {
+        "char": "远",
+        "block": "minecraft:white_wall_banner[facing\u003dnorth]",
+        "tag": {
+          "x": 36,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -58,
+          "z": 119,
+          "id": "minecraft:banner",
+          "Patterns": []
+        }
+      },
+      {
+        "char": "凰",
+        "block": "zombie_extreme:cash_register[facing\u003dwest]"
+      },
+      {
+        "char": "激",
+        "block": "doomsday_decoration:remains_33[facing\u003deast]"
+      },
+      {
+        "char": "钱",
+        "block": "supplementaries:bamboo_spikes[facing\u003dup,tipped\u003dtrue,waterlogged\u003dfalse]",
+        "tag": {
+          "LastTicked": "0L",
+          "Potion": "apocalypsenow:bleeding",
+          "x": 59,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -59,
+          "Charges": 16,
+          "z": 92,
+          "id": "supplementaries:bamboo_spikes"
+        }
+      },
+      {
+        "char": "g",
+        "block": "minecraft:quartz_slab[type\u003dtop,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "没",
+        "block": "biomesoplenty:eyebulb[half\u003dupper]"
+      },
+      {
+        "char": "造",
+        "block": "zombie_extreme:shelf[facing\u003dnorth]"
+      },
+      {
+        "char": "等",
+        "block": "doomsday_decoration:bookpile_2[facing\u003dsouth,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "只",
+        "block": "biomesoplenty:flesh_tendons[age\u003d19]"
+      },
+      {
+        "char": "写",
+        "block": "zombie_extreme:shelf[facing\u003dwest]"
+      },
+      {
+        "char": "解",
+        "loot": "mryh:chest_loot_mall",
+        "block": "minecraft:chest[facing\u003deast,type\u003dsingle,waterlogged\u003dfalse]",
+        "tag": {
+          "ForgeData": {
+            "LockFlag": "1b"
+          },
+          "x": 35,
+          "ForgeCaps": {
+            "improvedmobs:opened_flag": {
+              "HasBeenOpened": "0b"
+            }
+          },
+          "y": -47,
+          "Items": [],
+          "z": 116,
+          "id": "minecraft:chest"
+        }
+      },
+      {
+        "char": "兄",
+        "block": "biomesoplenty:flesh_tendons[age\u003d0]"
+      },
+      {
+        "char": "状",
+        "block": "doomsday_decoration:remains_7[facing\u003dwest]"
+      },
+      {
+        "char": "ҵ",
+        "block": "biomesoplenty:flesh_tendons_strand"
+      },
+      {
+        "char": "Ұ",
+        "block": "minecraft:spruce_trapdoor[facing\u003dwest,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ҋ",
+        "block": "minecraft:spruce_trapdoor[facing\u003deast,half\u003dbottom,open\u003dtrue,powered\u003dfalse,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϙ",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ѐ",
+        "block": "doomsday_decoration:shutter_5[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϩ",
+        "block": "create:framed_glass_pane[east\u003dtrue,north\u003dfalse,south\u003dtrue,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "ϩ",
+        "block": "create:framed_glass_pane[east\u003dfalse,north\u003dtrue,south\u003dfalse,waterlogged\u003dfalse,west\u003dfalse]"
+      },
+      {
+        "char": "҉",
+        "block": "doomsday_decoration:fluorescentlamp_2[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ϥ",
+        "block": "doomsday_decoration:fluorescentlamp_3[facing\u003dwest,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "ϭ",
+        "block": "doomsday_decoration:fluorescentlamp_1[facing\u003deast,waterlogged\u003dfalse]"
+      },
+      {
+        "char": "Ӌ",
+        "block": "minecraft:lantern[hanging\u003dtrue,waterlogged\u003dfalse]"
+      }
+    ]
+  },
+  "slices": [
+    [
+      "iibbbbbbbbbbbbbd",
+      "iibbbbbbbbbbdddd",
+      "iibbbbbbdddddbbb",
+      "iibbbbbbbbbbbbbb",
+      "iibbbbbbbbbbbbbb",
+      "iibbbbbbbbbϢϟbbb",
+      "iibbbhbbbϟbbbbbb",
+      "iibbbbbbbbhѪbbbb",
+      "iibbbbbbbhѪbbbbb",
+      "iibbbbbbbhhhϞbbb",
+      "iibbbbbbbbϞbbbbb",
+      "iibbbbbbbbbbbbbb",
+      "iibbbbbbbbbbbbbb",
+      "iibbbbbbbbbbbbbb",
+      "iiiiiiiiiiiiiiii",
+      "iiiiiiiiiiiiiiii"
+    ],
+    [
+      "aabΗϘa年aaaaaaaaa",
+      "aab哪敢aaaaaaaaaaa",
+      "aabdddddeeϜaaa大a",
+      "aabϚaaaaaΘΘaΙӑaa",
+      "aabaaaӌѿaҳΘ云Ι相a舍",
+      "aabaaaaѿa我制aaҳaa",
+      "aabahaӌѿaa我ҳ法选顺设",
+      "aabϚaahѿahaa年相制候",
+      "aabdadϞda才aΘa麽区我",
+      "aab白aa抓daa问ҳӔaaa",
+      "aabaaaϘddhaϞddad",
+      "aabϘaaaϘ带daa章daa",
+      "aabΗϘϘaa带dүүӕdүү",
+      "aabbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aabϘaa棒aaaaaaaaa",
+      "aabyaaaaaaaaaaaa",
+      "aabdddddeeϜaaaaa",
+      "aabyaaaaaaaa流aaa",
+      "aabaaaaaaaaaΙ法aa",
+      "aabaaaaaaaaaaaaa",
+      "aabaaaaaaaaaaa我应",
+      "aaby远aa凰aaaa激钱aa",
+      "aabdgdhdaaaaaaaa",
+      "aabaaaadaa没aaaaa",
+      "aabaaaaddhadddad",
+      "aabaaaaaadaaadaa",
+      "aabϘ造aaaadaaadaa",
+      "aabbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aabaaaaaaaaaaaaa",
+      "aabyaaaaaaaaaaaa",
+      "aabdddddeϜaaaaaa",
+      "aabyaaaaaaaaaaaa",
+      "aabaaaaaaaaa等aaa",
+      "aabaaaaaaaaaaaaa",
+      "aabaaaaaaaaaaaaa",
+      "aabyaaaaaaaaaaaa",
+      "aabdddhhaaaaaaaa",
+      "aabaaaad只aaaaaaa",
+      "aabaaaaddhgdddgd",
+      "aabaaaaaadaaadaa",
+      "aab造aaaa写daaadaa",
+      "aabbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aabaaaaaaaaaaaaa",
+      "aab解aaaaaaaaaaaa",
+      "aabdddddeϜaaaaaa",
+      "aabaaaaaaaaaaaaa",
+      "aabaaaaaaaaaaaaa",
+      "aabaaaaaaaaaaaaa",
+      "aabaaaaaaaaaaaaa",
+      "aabaaaa兄aaaaaaa状",
+      "aabddddhaaaaaaaa",
+      "aabaaaaϞҵaaaaaaa",
+      "aabaaaadhhdddddd",
+      "aabaaaaaadaaҰϚҊa",
+      "aabaaaaaadaaҰΗҊa",
+      "aabbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ],
+    [
+      "aabaϙaϙѐaaaaaaaϨ",
+      "aabaaaaѐaaaaaaaϩ",
+      "aabdddddeϜaaaaaa",
+      "aabaaaaaaaaaaaaa",
+      "aabaa҉aaaaaaaaaa",
+      "aabaaϤaaaaaaaaaa",
+      "aabaaϭaaaaaaaaaa",
+      "aabaaaΗha҉aaaaaa",
+      "aabdddddaϭaaaaaa",
+      "aabaaaahҵaaaaaaa",
+      "aabaaaadhdgggggg",
+      "aabaaaaaӋdhaaaaa",
+      "aabaaaaaadaaaaaa",
+      "aabbbbbbbbbbbbbb",
+      "aaaaaaaaaaaaaaaa",
+      "aaaaaaaaaaaaaaaa"
+    ]
+  ]
+}
